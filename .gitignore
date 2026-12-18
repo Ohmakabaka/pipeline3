@@ -1,0 +1,16 @@
+/.cache/
+/.venv/
+/dataset/
+/dataset_merged/
+/positive/
+/negative/
+/artifacts/*.npz
+/artifacts/*.npy
+/artifacts/*.joblib
+/figures/*
+!/figures/pipeline.png
+/output/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.env
