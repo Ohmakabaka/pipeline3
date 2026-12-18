@@ -1,0 +1,21 @@
+group,filename,y_true,outcome,pred_dinov2,pred_clip,prob_dinov2,prob_clip,review_note
+A  Shared false negatives: both models wrong (y=1),positive_014.jpg,1,both_wrong,0,0,0.01545121879201774,0.002162878453791492,Prominent stone tower on a ridge in daylight; both scores near zero.
+A  Shared false negatives: both models wrong (y=1),positive_018.jpg,1,both_wrong,0,0,0.17372970020660233,0.05874326199374327,Bright open plain covered by rows of upright standing stones.
+A  Shared false negatives: both models wrong (y=1),positive_042.jpg,1,both_wrong,0,0,0.28100489806851797,0.2886282530737257,Masonry on shadowed pinnacles; low contrast and rock-coloured.
+A  Shared false negatives: both models wrong (y=1),positive_051.jpg,1,both_wrong,0,0,0.08003375718444793,0.14507590467030726,Small structure silhouette on a dark ridge.
+A  Shared false negatives: both models wrong (y=1),positive_052.jpg,1,both_wrong,0,0,0.016336049742404345,0.3206092401173781,Dark rubble-like wall; very low positive scores.
+B  CLIP-only correct positives: DINOv2 wrong (y=1),positive_002.jpg,1,clip_only_correct,0,1,0.3903103920753581,0.9736338513180653,Large wall / cliff-side dwelling with a strong masonry outline.
+B  CLIP-only correct positives: DINOv2 wrong (y=1),positive_010.jpg,1,clip_only_correct,0,1,0.1830884218790368,0.9184633445712755,Circular stone foundation on an open plain.
+B  CLIP-only correct positives: DINOv2 wrong (y=1),positive_015.jpg,1,clip_only_correct,0,1,0.32858281323418626,0.9951405146783372,White and red stupa / chorten complex.
+B  CLIP-only correct positives: DINOv2 wrong (y=1),positive_030.jpg,1,clip_only_correct,0,1,0.09834102092596837,0.9586756282674425,Dark stone wall on a shaded slope.
+B  CLIP-only correct positives: DINOv2 wrong (y=1),positive_050.jpg,1,clip_only_correct,0,1,0.020351081551743345,0.9350356431493425,Ruin silhouette against a snow mountain and blue sky.
+C  DINOv2-only correct negatives: CLIP wrong (y=0),negative_001.jpg,0,dino_only_correct,0,1,0.07787084772039712,0.9738097194211053,Natural rock pillar that resembles a built tower.
+C  DINOv2-only correct negatives: CLIP wrong (y=0),negative_012.jpg,0,dino_only_correct,0,1,0.3098521030289653,0.9713958255436533,Plain covered with loose rounded stones.
+C  DINOv2-only correct negatives: CLIP wrong (y=0),negative_016.jpg,0,dino_only_correct,0,1,0.11213167321440883,0.598464239889751,Natural rock face with pale mineral streaks.
+C  DINOv2-only correct negatives: CLIP wrong (y=0),negative_031.jpg,0,dino_only_correct,0,1,0.23207198944958793,0.9470641396183287,Loose boulder / rubble heap on a slope.
+C  DINOv2-only correct negatives: CLIP wrong (y=0),negative_036.jpg,0,dino_only_correct,0,1,0.10311201293311166,0.7925227510141768,Stone-strewn alluvial slope; rubble texture.
+D  Shared false positives (first two) and both-correct controls,negative_007.jpg,0,both_wrong,1,1,0.7234332762130246,0.6264478913615485,Close-up rounded boulder pile; shared false positive.
+D  Shared false positives (first two) and both-correct controls,negative_043.jpg,0,both_wrong,1,1,0.5608438338408875,0.9979854973753635,Cave mouth with green railings and gate; boundary case for label adjudication.
+D  Shared false positives (first two) and both-correct controls,positive_011.jpg,1,both_correct,1,1,0.9852568632975741,0.9998129368629324,Substantial stacked stone wall with clear masonry courses.
+D  Shared false positives (first two) and both-correct controls,positive_023.jpg,1,both_correct,1,1,0.9990183088104012,0.9999961684209845,Stone ruin with wall-like stacked blocks.
+D  Shared false positives (first two) and both-correct controls,negative_045.jpg,0,both_correct,0,0,0.004654167809087958,0.06471412839576698,Open desert valley with distant mountains; no built structure.

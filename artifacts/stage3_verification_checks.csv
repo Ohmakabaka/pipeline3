@@ -1,0 +1,8 @@
+check,passed
+paired personal table: 107 unique originals,True
+outcome counts agree with model predictions and total 107,True
+DINOv2 positive predictions are a subset of CLIP predictions,True
+paired confusion counts reproduce Stage 2 summary (personal),True
+image descriptors finite and in valid ranges,True
+"representative case grid: 20 verified cases, four groups of five",True
+Stage 3 tables and figures exist on disk,True

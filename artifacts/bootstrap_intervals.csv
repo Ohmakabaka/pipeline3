@@ -1,0 +1,9 @@
+quantity,group,model,domain,estimate,ci_low,ci_high,unit,n_bootstrap,seed
+Balanced accuracy | DINOv2 | ImageNet test,balanced_accuracy,DINOv2,ImageNet test,96.82659932659932,95.3281776094276,98.1480429292929,percent,2000,156
+Balanced accuracy | DINOv2 | Personal external test,balanced_accuracy,DINOv2,Personal external test,67.93906810035843,60.98297491039426,74.39068100358423,percent,2000,156
+Balanced accuracy | CLIP | ImageNet test,balanced_accuracy,CLIP,ImageNet test,96.83080808080808,95.33670033670035,98.31649831649831,percent,2000,156
+Balanced accuracy | CLIP | Personal external test,balanced_accuracy,CLIP,Personal external test,62.34767025089606,53.15412186379929,71.4336917562724,percent,2000,156
+Generalization gap | DINOv2 | ImageNet - Personal,generalization_gap,DINOv2,ImageNet test - Personal external test,28.887531226240903,22.375274926686213,36.00598389812099,percentage points,2000,156
+Generalization gap | CLIP | ImageNet - Personal,generalization_gap,CLIP,ImageNet test - Personal external test,34.483137829912025,25.462368985554473,44.0342436461388,percentage points,2000,156
+Model difference | DINOv2 - CLIP | ImageNet test,model_difference,DINOv2 - CLIP,ImageNet test,-0.004208754208756549,-1.67939814814816,1.6625631313131333,percentage points,2000,156
+Model difference | DINOv2 - CLIP | Personal external test,model_difference,DINOv2 - CLIP,Personal external test,5.591397849462365,-3.604390681003572,15.37634408602151,percentage points,2000,156

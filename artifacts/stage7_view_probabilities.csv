@@ -1,0 +1,2353 @@
+domain,model,filename,y_true,view,prob_positive
+Personal external test,DINOv2,negative_001.jpg,0,full,0.07787084772039712
+Personal external test,DINOv2,negative_002.jpg,0,full,0.2355582983318417
+Personal external test,DINOv2,negative_003.jpg,0,full,0.03578998020741788
+Personal external test,DINOv2,negative_004.jpg,0,full,0.06559636584294898
+Personal external test,DINOv2,negative_005.jpg,0,full,0.015220149172320964
+Personal external test,DINOv2,negative_006.jpg,0,full,0.08681812841100711
+Personal external test,DINOv2,negative_007.jpg,0,full,0.7234332762130246
+Personal external test,DINOv2,negative_008.jpg,0,full,0.3027014302818023
+Personal external test,DINOv2,negative_009.jpg,0,full,0.4221142511697728
+Personal external test,DINOv2,negative_010.jpg,0,full,0.4464911905116656
+Personal external test,DINOv2,negative_011.jpg,0,full,0.19784374603667146
+Personal external test,DINOv2,negative_012.jpg,0,full,0.3098521030289653
+Personal external test,DINOv2,negative_013.jpg,0,full,0.351007490108533
+Personal external test,DINOv2,negative_014.jpg,0,full,0.13460160823803466
+Personal external test,DINOv2,negative_015.jpg,0,full,0.05143728285546887
+Personal external test,DINOv2,negative_016.jpg,0,full,0.11213167321440883
+Personal external test,DINOv2,negative_017.jpg,0,full,0.23214815698830393
+Personal external test,DINOv2,negative_018.jpg,0,full,0.15337218097962135
+Personal external test,DINOv2,negative_019.jpg,0,full,0.10999342192077677
+Personal external test,DINOv2,negative_020.jpg,0,full,0.1672769662414481
+Personal external test,DINOv2,negative_021.jpg,0,full,0.028762256267861826
+Personal external test,DINOv2,negative_022.jpg,0,full,0.08679202561733187
+Personal external test,DINOv2,negative_023.jpg,0,full,0.051919617595299346
+Personal external test,DINOv2,negative_024.jpg,0,full,0.13768694953853858
+Personal external test,DINOv2,negative_025.jpg,0,full,0.019434733700342828
+Personal external test,DINOv2,negative_026.jpg,0,full,0.008101121594828951
+Personal external test,DINOv2,negative_027.jpg,0,full,0.008191105675058829
+Personal external test,DINOv2,negative_028.jpg,0,full,0.018376021609639907
+Personal external test,DINOv2,negative_029.jpg,0,full,0.026068156992860334
+Personal external test,DINOv2,negative_030.jpg,0,full,0.051079664390779475
+Personal external test,DINOv2,negative_031.jpg,0,full,0.23207198944958793
+Personal external test,DINOv2,negative_032.jpg,0,full,0.011214572034123012
+Personal external test,DINOv2,negative_033.jpg,0,full,0.0884203041419402
+Personal external test,DINOv2,negative_034.jpg,0,full,0.033124729524723145
+Personal external test,DINOv2,negative_035.jpg,0,full,0.060677042853811744
+Personal external test,DINOv2,negative_036.jpg,0,full,0.10311201293311166
+Personal external test,DINOv2,negative_037.jpg,0,full,0.16592819678209644
+Personal external test,DINOv2,negative_038.jpg,0,full,0.03741626679764127
+Personal external test,DINOv2,negative_039.jpg,0,full,0.04193181593045601
+Personal external test,DINOv2,negative_040.jpg,0,full,0.010406394721965036
+Personal external test,DINOv2,negative_041.jpg,0,full,0.060962571953254885
+Personal external test,DINOv2,negative_042.jpg,0,full,0.28121134294986094
+Personal external test,DINOv2,negative_043.jpg,0,full,0.5608438338408875
+Personal external test,DINOv2,negative_044.jpg,0,full,0.037347675184582554
+Personal external test,DINOv2,negative_045.jpg,0,full,0.004654167809087958
+Personal external test,DINOv2,positive_001.jpg,1,full,0.2851118550066952
+Personal external test,DINOv2,positive_002.jpg,1,full,0.3903103920753581
+Personal external test,DINOv2,positive_003.jpg,1,full,0.9691835286237952
+Personal external test,DINOv2,positive_004.jpg,1,full,0.6599261172683337
+Personal external test,DINOv2,positive_005.jpg,1,full,0.34965183241063363
+Personal external test,DINOv2,positive_006.jpg,1,full,0.895032538862288
+Personal external test,DINOv2,positive_007.jpg,1,full,0.4031529604248188
+Personal external test,DINOv2,positive_008.jpg,1,full,0.1949361006520744
+Personal external test,DINOv2,positive_009.jpg,1,full,0.4752570636462888
+Personal external test,DINOv2,positive_010.jpg,1,full,0.1830884218790368
+Personal external test,DINOv2,positive_011.jpg,1,full,0.9852568632975741
+Personal external test,DINOv2,positive_012.jpg,1,full,0.999268930840769
+Personal external test,DINOv2,positive_013.jpg,1,full,0.9894038261879535
+Personal external test,DINOv2,positive_014.jpg,1,full,0.01545121879201774
+Personal external test,DINOv2,positive_015.jpg,1,full,0.32858281323418626
+Personal external test,DINOv2,positive_016.jpg,1,full,0.8936422061818962
+Personal external test,DINOv2,positive_017.jpg,1,full,0.22301068772425853
+Personal external test,DINOv2,positive_018.jpg,1,full,0.17372970020660233
+Personal external test,DINOv2,positive_019.jpg,1,full,0.9915706238717101
+Personal external test,DINOv2,positive_020.jpg,1,full,0.9961789950228263
+Personal external test,DINOv2,positive_021.jpg,1,full,0.8908468619524438
+Personal external test,DINOv2,positive_022.jpg,1,full,0.9163905082408664
+Personal external test,DINOv2,positive_023.jpg,1,full,0.9990183088104012
+Personal external test,DINOv2,positive_024.jpg,1,full,0.4093147225606247
+Personal external test,DINOv2,positive_025.jpg,1,full,0.2787422411337012
+Personal external test,DINOv2,positive_026.jpg,1,full,0.6223782528502093
+Personal external test,DINOv2,positive_027.jpg,1,full,0.7800900609103334
+Personal external test,DINOv2,positive_028.jpg,1,full,0.09138165849224585
+Personal external test,DINOv2,positive_029.jpg,1,full,0.43166201073390464
+Personal external test,DINOv2,positive_030.jpg,1,full,0.09834102092596837
+Personal external test,DINOv2,positive_031.jpg,1,full,0.8459765110728931
+Personal external test,DINOv2,positive_032.jpg,1,full,0.8453695878977773
+Personal external test,DINOv2,positive_033.jpg,1,full,0.9756074193826291
+Personal external test,DINOv2,positive_034.jpg,1,full,0.9963288506728436
+Personal external test,DINOv2,positive_035.jpg,1,full,0.08114997872321433
+Personal external test,DINOv2,positive_036.jpg,1,full,0.26798674779898357
+Personal external test,DINOv2,positive_037.jpg,1,full,0.7280184984422088
+Personal external test,DINOv2,positive_038.jpg,1,full,0.21754597129412076
+Personal external test,DINOv2,positive_039.jpg,1,full,0.9679268495913
+Personal external test,DINOv2,positive_040.jpg,1,full,0.9576127312086357
+Personal external test,DINOv2,positive_041.jpg,1,full,0.22584035548087208
+Personal external test,DINOv2,positive_042.jpg,1,full,0.28100489806851797
+Personal external test,DINOv2,positive_043.jpg,1,full,0.915128167043029
+Personal external test,DINOv2,positive_044.jpg,1,full,0.06373448070069841
+Personal external test,DINOv2,positive_045.jpg,1,full,0.6046382511521475
+Personal external test,DINOv2,positive_046.jpg,1,full,0.19034518434788164
+Personal external test,DINOv2,positive_047.jpg,1,full,0.05723742916192714
+Personal external test,DINOv2,positive_048.jpg,1,full,0.2028763909093713
+Personal external test,DINOv2,positive_049.jpg,1,full,0.18504856143006787
+Personal external test,DINOv2,positive_050.jpg,1,full,0.020351081551743345
+Personal external test,DINOv2,positive_051.jpg,1,full,0.08003375718444793
+Personal external test,DINOv2,positive_052.jpg,1,full,0.016336049742404345
+Personal external test,DINOv2,positive_053.jpg,1,full,0.013679821099742587
+Personal external test,DINOv2,positive_054.jpg,1,full,0.02939132915993303
+Personal external test,DINOv2,positive_055.jpg,1,full,0.03431402328276714
+Personal external test,DINOv2,positive_056.jpg,1,full,0.4102488777108172
+Personal external test,DINOv2,positive_057.jpg,1,full,0.1063570369087727
+Personal external test,DINOv2,positive_058.jpg,1,full,0.5401355256131468
+Personal external test,DINOv2,positive_059.jpg,1,full,0.37642926824869716
+Personal external test,DINOv2,positive_060.jpg,1,full,0.20221686902389546
+Personal external test,DINOv2,positive_061.jpg,1,full,0.2669280525776761
+Personal external test,DINOv2,positive_062.jpg,1,full,0.62151960712364
+Personal external test,DINOv2,negative_001.jpg,0,center,0.2539531786112581
+Personal external test,DINOv2,negative_002.jpg,0,center,0.05391337425517298
+Personal external test,DINOv2,negative_003.jpg,0,center,0.01556984173370223
+Personal external test,DINOv2,negative_004.jpg,0,center,0.08619478317876343
+Personal external test,DINOv2,negative_005.jpg,0,center,0.07517391814044307
+Personal external test,DINOv2,negative_006.jpg,0,center,0.21362845106761436
+Personal external test,DINOv2,negative_007.jpg,0,center,0.9862609375546296
+Personal external test,DINOv2,negative_008.jpg,0,center,0.6463190980778433
+Personal external test,DINOv2,negative_009.jpg,0,center,0.6615198273042329
+Personal external test,DINOv2,negative_010.jpg,0,center,0.8138237738918629
+Personal external test,DINOv2,negative_011.jpg,0,center,0.3696420910867478
+Personal external test,DINOv2,negative_012.jpg,0,center,0.7696108782254734
+Personal external test,DINOv2,negative_013.jpg,0,center,0.2550573406172598
+Personal external test,DINOv2,negative_014.jpg,0,center,0.4417564512616766
+Personal external test,DINOv2,negative_015.jpg,0,center,0.0635178472576779
+Personal external test,DINOv2,negative_016.jpg,0,center,0.08140079838701139
+Personal external test,DINOv2,negative_017.jpg,0,center,0.1205139208869144
+Personal external test,DINOv2,negative_018.jpg,0,center,0.1824073712299311
+Personal external test,DINOv2,negative_019.jpg,0,center,0.29443450891659595
+Personal external test,DINOv2,negative_020.jpg,0,center,0.3160628469584075
+Personal external test,DINOv2,negative_021.jpg,0,center,0.020294531534895018
+Personal external test,DINOv2,negative_022.jpg,0,center,0.13869634621979882
+Personal external test,DINOv2,negative_023.jpg,0,center,0.05061142318611882
+Personal external test,DINOv2,negative_024.jpg,0,center,0.057260150934037204
+Personal external test,DINOv2,negative_025.jpg,0,center,0.02058042788955989
+Personal external test,DINOv2,negative_026.jpg,0,center,0.011488628548707148
+Personal external test,DINOv2,negative_027.jpg,0,center,0.01597843415114531
+Personal external test,DINOv2,negative_028.jpg,0,center,0.1345705198455345
+Personal external test,DINOv2,negative_029.jpg,0,center,0.03061004371324773
+Personal external test,DINOv2,negative_030.jpg,0,center,0.02328874462875664
+Personal external test,DINOv2,negative_031.jpg,0,center,0.7325984723505189
+Personal external test,DINOv2,negative_032.jpg,0,center,0.013840523692157946
+Personal external test,DINOv2,negative_033.jpg,0,center,0.256274293297123
+Personal external test,DINOv2,negative_034.jpg,0,center,0.07289343617736165
+Personal external test,DINOv2,negative_035.jpg,0,center,0.09088814945324772
+Personal external test,DINOv2,negative_036.jpg,0,center,0.15555472739663143
+Personal external test,DINOv2,negative_037.jpg,0,center,0.06928403101259452
+Personal external test,DINOv2,negative_038.jpg,0,center,0.0074599226017753794
+Personal external test,DINOv2,negative_039.jpg,0,center,0.135480283162633
+Personal external test,DINOv2,negative_040.jpg,0,center,0.005756515528729748
+Personal external test,DINOv2,negative_041.jpg,0,center,0.06572423454861309
+Personal external test,DINOv2,negative_042.jpg,0,center,0.3931788717657469
+Personal external test,DINOv2,negative_043.jpg,0,center,0.24974439844788995
+Personal external test,DINOv2,negative_044.jpg,0,center,0.012770265112923364
+Personal external test,DINOv2,negative_045.jpg,0,center,0.0027121944889031877
+Personal external test,DINOv2,positive_001.jpg,1,center,0.1689084538971481
+Personal external test,DINOv2,positive_002.jpg,1,center,0.41500197557643304
+Personal external test,DINOv2,positive_003.jpg,1,center,0.9970604121598199
+Personal external test,DINOv2,positive_004.jpg,1,center,0.90997553984553
+Personal external test,DINOv2,positive_005.jpg,1,center,0.8478152454827339
+Personal external test,DINOv2,positive_006.jpg,1,center,0.9729501018212031
+Personal external test,DINOv2,positive_007.jpg,1,center,0.9709549123759803
+Personal external test,DINOv2,positive_008.jpg,1,center,0.10154269713999137
+Personal external test,DINOv2,positive_009.jpg,1,center,0.4018452740843344
+Personal external test,DINOv2,positive_010.jpg,1,center,0.5028635726187707
+Personal external test,DINOv2,positive_011.jpg,1,center,0.9995898721630296
+Personal external test,DINOv2,positive_012.jpg,1,center,0.9998804843924537
+Personal external test,DINOv2,positive_013.jpg,1,center,0.9988509382372532
+Personal external test,DINOv2,positive_014.jpg,1,center,0.05622719975221689
+Personal external test,DINOv2,positive_015.jpg,1,center,0.7248885419183745
+Personal external test,DINOv2,positive_016.jpg,1,center,0.9905618458357397
+Personal external test,DINOv2,positive_017.jpg,1,center,0.04450900487503728
+Personal external test,DINOv2,positive_018.jpg,1,center,0.7231895807193478
+Personal external test,DINOv2,positive_019.jpg,1,center,0.9977790967456256
+Personal external test,DINOv2,positive_020.jpg,1,center,0.9978751397216559
+Personal external test,DINOv2,positive_021.jpg,1,center,0.9609875114743074
+Personal external test,DINOv2,positive_022.jpg,1,center,0.9374043729293549
+Personal external test,DINOv2,positive_023.jpg,1,center,0.9996247050439508
+Personal external test,DINOv2,positive_024.jpg,1,center,0.4067802210685662
+Personal external test,DINOv2,positive_025.jpg,1,center,0.21135105052319303
+Personal external test,DINOv2,positive_026.jpg,1,center,0.41883991092652684
+Personal external test,DINOv2,positive_027.jpg,1,center,0.8169978905475116
+Personal external test,DINOv2,positive_028.jpg,1,center,0.44163066924066047
+Personal external test,DINOv2,positive_029.jpg,1,center,0.3827839411286021
+Personal external test,DINOv2,positive_030.jpg,1,center,0.254962439210402
+Personal external test,DINOv2,positive_031.jpg,1,center,0.9327934713581936
+Personal external test,DINOv2,positive_032.jpg,1,center,0.9886666442884899
+Personal external test,DINOv2,positive_033.jpg,1,center,0.9956648937850323
+Personal external test,DINOv2,positive_034.jpg,1,center,0.9990677255008076
+Personal external test,DINOv2,positive_035.jpg,1,center,0.5946617244483281
+Personal external test,DINOv2,positive_036.jpg,1,center,0.6257775691144205
+Personal external test,DINOv2,positive_037.jpg,1,center,0.7546334721815322
+Personal external test,DINOv2,positive_038.jpg,1,center,0.5715386532206728
+Personal external test,DINOv2,positive_039.jpg,1,center,0.9942834338131056
+Personal external test,DINOv2,positive_040.jpg,1,center,0.9788230267084991
+Personal external test,DINOv2,positive_041.jpg,1,center,0.29743694304220386
+Personal external test,DINOv2,positive_042.jpg,1,center,0.7825012555611734
+Personal external test,DINOv2,positive_043.jpg,1,center,0.9628893514645772
+Personal external test,DINOv2,positive_044.jpg,1,center,0.6240653053810986
+Personal external test,DINOv2,positive_045.jpg,1,center,0.10240295172689347
+Personal external test,DINOv2,positive_046.jpg,1,center,0.6841311599484019
+Personal external test,DINOv2,positive_047.jpg,1,center,0.11870140835206029
+Personal external test,DINOv2,positive_048.jpg,1,center,0.6361370475900852
+Personal external test,DINOv2,positive_049.jpg,1,center,0.47509979731679997
+Personal external test,DINOv2,positive_050.jpg,1,center,0.2073693445043362
+Personal external test,DINOv2,positive_051.jpg,1,center,0.09903308463743449
+Personal external test,DINOv2,positive_052.jpg,1,center,0.03758067988995173
+Personal external test,DINOv2,positive_053.jpg,1,center,0.11527440633040713
+Personal external test,DINOv2,positive_054.jpg,1,center,0.025423593611238592
+Personal external test,DINOv2,positive_055.jpg,1,center,0.2368734374077661
+Personal external test,DINOv2,positive_056.jpg,1,center,0.7074373471813712
+Personal external test,DINOv2,positive_057.jpg,1,center,0.7109192964799617
+Personal external test,DINOv2,positive_058.jpg,1,center,0.8345859891907224
+Personal external test,DINOv2,positive_059.jpg,1,center,0.5722575126630512
+Personal external test,DINOv2,positive_060.jpg,1,center,0.2764293071392758
+Personal external test,DINOv2,positive_061.jpg,1,center,0.3344293290370775
+Personal external test,DINOv2,positive_062.jpg,1,center,0.7806139435656563
+Personal external test,DINOv2,negative_001.jpg,0,tl,0.13231068685298028
+Personal external test,DINOv2,negative_002.jpg,0,tl,0.02552398288558993
+Personal external test,DINOv2,negative_003.jpg,0,tl,0.005155075967187568
+Personal external test,DINOv2,negative_004.jpg,0,tl,0.04871167175153634
+Personal external test,DINOv2,negative_005.jpg,0,tl,0.025061696040503356
+Personal external test,DINOv2,negative_006.jpg,0,tl,0.06313747715689588
+Personal external test,DINOv2,negative_007.jpg,0,tl,0.8439367763489862
+Personal external test,DINOv2,negative_008.jpg,0,tl,0.18843270739440665
+Personal external test,DINOv2,negative_009.jpg,0,tl,0.6603960827668437
+Personal external test,DINOv2,negative_010.jpg,0,tl,0.46426982698132063
+Personal external test,DINOv2,negative_011.jpg,0,tl,0.14632496268762823
+Personal external test,DINOv2,negative_012.jpg,0,tl,0.22899230750908614
+Personal external test,DINOv2,negative_013.jpg,0,tl,0.10505562655195197
+Personal external test,DINOv2,negative_014.jpg,0,tl,0.2800317525208046
+Personal external test,DINOv2,negative_015.jpg,0,tl,0.12144280975753852
+Personal external test,DINOv2,negative_016.jpg,0,tl,0.061448343769094985
+Personal external test,DINOv2,negative_017.jpg,0,tl,0.10859858428023812
+Personal external test,DINOv2,negative_018.jpg,0,tl,0.2900054627906256
+Personal external test,DINOv2,negative_019.jpg,0,tl,0.6565990703290778
+Personal external test,DINOv2,negative_020.jpg,0,tl,0.07750702357244042
+Personal external test,DINOv2,negative_021.jpg,0,tl,0.08824744194904408
+Personal external test,DINOv2,negative_022.jpg,0,tl,0.04601936475330875
+Personal external test,DINOv2,negative_023.jpg,0,tl,0.023560466525058162
+Personal external test,DINOv2,negative_024.jpg,0,tl,0.10459812048563864
+Personal external test,DINOv2,negative_025.jpg,0,tl,0.047010423949207986
+Personal external test,DINOv2,negative_026.jpg,0,tl,0.0066308611314949166
+Personal external test,DINOv2,negative_027.jpg,0,tl,0.01824017581366197
+Personal external test,DINOv2,negative_028.jpg,0,tl,0.15009449621748036
+Personal external test,DINOv2,negative_029.jpg,0,tl,0.02408821319479261
+Personal external test,DINOv2,negative_030.jpg,0,tl,0.027281260964088394
+Personal external test,DINOv2,negative_031.jpg,0,tl,0.8555045522266532
+Personal external test,DINOv2,negative_032.jpg,0,tl,0.009768991463993983
+Personal external test,DINOv2,negative_033.jpg,0,tl,0.09930016185502377
+Personal external test,DINOv2,negative_034.jpg,0,tl,0.12066063132917354
+Personal external test,DINOv2,negative_035.jpg,0,tl,0.3776903223372288
+Personal external test,DINOv2,negative_036.jpg,0,tl,0.08815350832096992
+Personal external test,DINOv2,negative_037.jpg,0,tl,0.08318592295322362
+Personal external test,DINOv2,negative_038.jpg,0,tl,0.014596836952342799
+Personal external test,DINOv2,negative_039.jpg,0,tl,0.25930746901094676
+Personal external test,DINOv2,negative_040.jpg,0,tl,0.010400193311805368
+Personal external test,DINOv2,negative_041.jpg,0,tl,0.07613395057729032
+Personal external test,DINOv2,negative_042.jpg,0,tl,0.22980797823860563
+Personal external test,DINOv2,negative_043.jpg,0,tl,0.20028323230468542
+Personal external test,DINOv2,negative_044.jpg,0,tl,0.014082643471636931
+Personal external test,DINOv2,negative_045.jpg,0,tl,0.0030880073826238807
+Personal external test,DINOv2,positive_001.jpg,1,tl,0.13218600136763134
+Personal external test,DINOv2,positive_002.jpg,1,tl,0.4989315803813479
+Personal external test,DINOv2,positive_003.jpg,1,tl,0.8689591376400388
+Personal external test,DINOv2,positive_004.jpg,1,tl,0.8145095120438662
+Personal external test,DINOv2,positive_005.jpg,1,tl,0.49650194693110516
+Personal external test,DINOv2,positive_006.jpg,1,tl,0.8617698518937642
+Personal external test,DINOv2,positive_007.jpg,1,tl,0.8939575653825546
+Personal external test,DINOv2,positive_008.jpg,1,tl,0.8489530592524538
+Personal external test,DINOv2,positive_009.jpg,1,tl,0.35554874543832654
+Personal external test,DINOv2,positive_010.jpg,1,tl,0.20104914123260614
+Personal external test,DINOv2,positive_011.jpg,1,tl,0.993096462876272
+Personal external test,DINOv2,positive_012.jpg,1,tl,0.9954210133117541
+Personal external test,DINOv2,positive_013.jpg,1,tl,0.9988544208386748
+Personal external test,DINOv2,positive_014.jpg,1,tl,0.2509376020165251
+Personal external test,DINOv2,positive_015.jpg,1,tl,0.23476081744500188
+Personal external test,DINOv2,positive_016.jpg,1,tl,0.5529868815531724
+Personal external test,DINOv2,positive_017.jpg,1,tl,0.0069182807767734725
+Personal external test,DINOv2,positive_018.jpg,1,tl,0.2660560006014859
+Personal external test,DINOv2,positive_019.jpg,1,tl,0.9987965207128459
+Personal external test,DINOv2,positive_020.jpg,1,tl,0.9958464350151257
+Personal external test,DINOv2,positive_021.jpg,1,tl,0.987538133655795
+Personal external test,DINOv2,positive_022.jpg,1,tl,0.6633569314988161
+Personal external test,DINOv2,positive_023.jpg,1,tl,0.9934472066998181
+Personal external test,DINOv2,positive_024.jpg,1,tl,0.33856323075419803
+Personal external test,DINOv2,positive_025.jpg,1,tl,0.3204420096904876
+Personal external test,DINOv2,positive_026.jpg,1,tl,0.15059992945062972
+Personal external test,DINOv2,positive_027.jpg,1,tl,0.6542754819491083
+Personal external test,DINOv2,positive_028.jpg,1,tl,0.5812584265507802
+Personal external test,DINOv2,positive_029.jpg,1,tl,0.03700702175880758
+Personal external test,DINOv2,positive_030.jpg,1,tl,0.06585207200602097
+Personal external test,DINOv2,positive_031.jpg,1,tl,0.8764207461362449
+Personal external test,DINOv2,positive_032.jpg,1,tl,0.9302620013932724
+Personal external test,DINOv2,positive_033.jpg,1,tl,0.9564830701836211
+Personal external test,DINOv2,positive_034.jpg,1,tl,0.9960456182987347
+Personal external test,DINOv2,positive_035.jpg,1,tl,0.09287224376485562
+Personal external test,DINOv2,positive_036.jpg,1,tl,0.5127150572877143
+Personal external test,DINOv2,positive_037.jpg,1,tl,0.4251715544535394
+Personal external test,DINOv2,positive_038.jpg,1,tl,0.3579129257340225
+Personal external test,DINOv2,positive_039.jpg,1,tl,0.99089382582894
+Personal external test,DINOv2,positive_040.jpg,1,tl,0.918913766608041
+Personal external test,DINOv2,positive_041.jpg,1,tl,0.06925181659231924
+Personal external test,DINOv2,positive_042.jpg,1,tl,0.9299087158870577
+Personal external test,DINOv2,positive_043.jpg,1,tl,0.4833257500294202
+Personal external test,DINOv2,positive_044.jpg,1,tl,0.16213240640950038
+Personal external test,DINOv2,positive_045.jpg,1,tl,0.45407062098411216
+Personal external test,DINOv2,positive_046.jpg,1,tl,0.5102689864097175
+Personal external test,DINOv2,positive_047.jpg,1,tl,0.022253816383036685
+Personal external test,DINOv2,positive_048.jpg,1,tl,0.8356343889906676
+Personal external test,DINOv2,positive_049.jpg,1,tl,0.06130004699297017
+Personal external test,DINOv2,positive_050.jpg,1,tl,0.22757027665882612
+Personal external test,DINOv2,positive_051.jpg,1,tl,0.04407306704292519
+Personal external test,DINOv2,positive_052.jpg,1,tl,0.007990297581297332
+Personal external test,DINOv2,positive_053.jpg,1,tl,0.07492020761839949
+Personal external test,DINOv2,positive_054.jpg,1,tl,0.05307290331407634
+Personal external test,DINOv2,positive_055.jpg,1,tl,0.4771083704935889
+Personal external test,DINOv2,positive_056.jpg,1,tl,0.08862905262785607
+Personal external test,DINOv2,positive_057.jpg,1,tl,0.5187423026660788
+Personal external test,DINOv2,positive_058.jpg,1,tl,0.6615012980539592
+Personal external test,DINOv2,positive_059.jpg,1,tl,0.19124767672914314
+Personal external test,DINOv2,positive_060.jpg,1,tl,0.02686267883337769
+Personal external test,DINOv2,positive_061.jpg,1,tl,0.37621406589707374
+Personal external test,DINOv2,positive_062.jpg,1,tl,0.9583817499482182
+Personal external test,DINOv2,negative_001.jpg,0,tr,0.05850539524298339
+Personal external test,DINOv2,negative_002.jpg,0,tr,0.0673436817771509
+Personal external test,DINOv2,negative_003.jpg,0,tr,0.0019556872580465392
+Personal external test,DINOv2,negative_004.jpg,0,tr,0.029549969697119344
+Personal external test,DINOv2,negative_005.jpg,0,tr,0.036743570551462386
+Personal external test,DINOv2,negative_006.jpg,0,tr,0.25323684006852
+Personal external test,DINOv2,negative_007.jpg,0,tr,0.524696181207644
+Personal external test,DINOv2,negative_008.jpg,0,tr,0.20520514639953738
+Personal external test,DINOv2,negative_009.jpg,0,tr,0.35049554362955154
+Personal external test,DINOv2,negative_010.jpg,0,tr,0.6337468476715592
+Personal external test,DINOv2,negative_011.jpg,0,tr,0.2770423827677357
+Personal external test,DINOv2,negative_012.jpg,0,tr,0.1690058118825047
+Personal external test,DINOv2,negative_013.jpg,0,tr,0.24029375189805072
+Personal external test,DINOv2,negative_014.jpg,0,tr,0.15518497351155752
+Personal external test,DINOv2,negative_015.jpg,0,tr,0.06960319456920093
+Personal external test,DINOv2,negative_016.jpg,0,tr,0.08285372989863916
+Personal external test,DINOv2,negative_017.jpg,0,tr,0.08999860138501717
+Personal external test,DINOv2,negative_018.jpg,0,tr,0.08616669384616472
+Personal external test,DINOv2,negative_019.jpg,0,tr,0.0979508092654127
+Personal external test,DINOv2,negative_020.jpg,0,tr,0.15171825285160329
+Personal external test,DINOv2,negative_021.jpg,0,tr,0.014621735029836701
+Personal external test,DINOv2,negative_022.jpg,0,tr,0.03967940553667375
+Personal external test,DINOv2,negative_023.jpg,0,tr,0.0501902361956173
+Personal external test,DINOv2,negative_024.jpg,0,tr,0.10028811866993062
+Personal external test,DINOv2,negative_025.jpg,0,tr,0.06319381736309514
+Personal external test,DINOv2,negative_026.jpg,0,tr,0.012367584779138695
+Personal external test,DINOv2,negative_027.jpg,0,tr,0.00925652250234853
+Personal external test,DINOv2,negative_028.jpg,0,tr,0.017491953269586476
+Personal external test,DINOv2,negative_029.jpg,0,tr,0.05112555060332418
+Personal external test,DINOv2,negative_030.jpg,0,tr,0.023458312209674915
+Personal external test,DINOv2,negative_031.jpg,0,tr,0.7384350705825784
+Personal external test,DINOv2,negative_032.jpg,0,tr,0.014545315827805182
+Personal external test,DINOv2,negative_033.jpg,0,tr,0.1837025006662847
+Personal external test,DINOv2,negative_034.jpg,0,tr,0.11966637101421514
+Personal external test,DINOv2,negative_035.jpg,0,tr,0.35981732031301933
+Personal external test,DINOv2,negative_036.jpg,0,tr,0.017367490210292408
+Personal external test,DINOv2,negative_037.jpg,0,tr,0.09102300027164693
+Personal external test,DINOv2,negative_038.jpg,0,tr,0.012041433955844855
+Personal external test,DINOv2,negative_039.jpg,0,tr,0.28976702318932124
+Personal external test,DINOv2,negative_040.jpg,0,tr,0.023385151873816158
+Personal external test,DINOv2,negative_041.jpg,0,tr,0.0420158027327129
+Personal external test,DINOv2,negative_042.jpg,0,tr,0.594770684079103
+Personal external test,DINOv2,negative_043.jpg,0,tr,0.8011960794471213
+Personal external test,DINOv2,negative_044.jpg,0,tr,0.00976685584610851
+Personal external test,DINOv2,negative_045.jpg,0,tr,0.001811923919756077
+Personal external test,DINOv2,positive_001.jpg,1,tr,0.09190549958450302
+Personal external test,DINOv2,positive_002.jpg,1,tr,0.3247948557501573
+Personal external test,DINOv2,positive_003.jpg,1,tr,0.8886181882215195
+Personal external test,DINOv2,positive_004.jpg,1,tr,0.8533195314134313
+Personal external test,DINOv2,positive_005.jpg,1,tr,0.7892663027175976
+Personal external test,DINOv2,positive_006.jpg,1,tr,0.9485256078905355
+Personal external test,DINOv2,positive_007.jpg,1,tr,0.7308184017814108
+Personal external test,DINOv2,positive_008.jpg,1,tr,0.13224085472781733
+Personal external test,DINOv2,positive_009.jpg,1,tr,0.6225980789183393
+Personal external test,DINOv2,positive_010.jpg,1,tr,0.052873296619500826
+Personal external test,DINOv2,positive_011.jpg,1,tr,0.9944291469323265
+Personal external test,DINOv2,positive_012.jpg,1,tr,0.9995258154323016
+Personal external test,DINOv2,positive_013.jpg,1,tr,0.9721875581565562
+Personal external test,DINOv2,positive_014.jpg,1,tr,0.4173709059793417
+Personal external test,DINOv2,positive_015.jpg,1,tr,0.42338233173058143
+Personal external test,DINOv2,positive_016.jpg,1,tr,0.8460950799365087
+Personal external test,DINOv2,positive_017.jpg,1,tr,0.004348435459215631
+Personal external test,DINOv2,positive_018.jpg,1,tr,0.604644000124249
+Personal external test,DINOv2,positive_019.jpg,1,tr,0.9990811693516762
+Personal external test,DINOv2,positive_020.jpg,1,tr,0.996936843977479
+Personal external test,DINOv2,positive_021.jpg,1,tr,0.9736133707120188
+Personal external test,DINOv2,positive_022.jpg,1,tr,0.8852954598335471
+Personal external test,DINOv2,positive_023.jpg,1,tr,0.9992632256042081
+Personal external test,DINOv2,positive_024.jpg,1,tr,0.7058116200220784
+Personal external test,DINOv2,positive_025.jpg,1,tr,0.5588157415284131
+Personal external test,DINOv2,positive_026.jpg,1,tr,0.3845194220189191
+Personal external test,DINOv2,positive_027.jpg,1,tr,0.8730383786590012
+Personal external test,DINOv2,positive_028.jpg,1,tr,0.22592897528722114
+Personal external test,DINOv2,positive_029.jpg,1,tr,0.06460986511130172
+Personal external test,DINOv2,positive_030.jpg,1,tr,0.07861725205691175
+Personal external test,DINOv2,positive_031.jpg,1,tr,0.9580503169809598
+Personal external test,DINOv2,positive_032.jpg,1,tr,0.7286517017288423
+Personal external test,DINOv2,positive_033.jpg,1,tr,0.9919381532588061
+Personal external test,DINOv2,positive_034.jpg,1,tr,0.723038036206293
+Personal external test,DINOv2,positive_035.jpg,1,tr,0.14560150791831866
+Personal external test,DINOv2,positive_036.jpg,1,tr,0.09613074231136684
+Personal external test,DINOv2,positive_037.jpg,1,tr,0.11022605248064689
+Personal external test,DINOv2,positive_038.jpg,1,tr,0.19476273636590447
+Personal external test,DINOv2,positive_039.jpg,1,tr,0.8074401187782906
+Personal external test,DINOv2,positive_040.jpg,1,tr,0.9832591420054342
+Personal external test,DINOv2,positive_041.jpg,1,tr,0.17770256364165554
+Personal external test,DINOv2,positive_042.jpg,1,tr,0.9323258945869678
+Personal external test,DINOv2,positive_043.jpg,1,tr,0.749256465548658
+Personal external test,DINOv2,positive_044.jpg,1,tr,0.7632738092941967
+Personal external test,DINOv2,positive_045.jpg,1,tr,0.06532137289754172
+Personal external test,DINOv2,positive_046.jpg,1,tr,0.051952823661716684
+Personal external test,DINOv2,positive_047.jpg,1,tr,0.021480963596166667
+Personal external test,DINOv2,positive_048.jpg,1,tr,0.6134083027901925
+Personal external test,DINOv2,positive_049.jpg,1,tr,0.41089486208115916
+Personal external test,DINOv2,positive_050.jpg,1,tr,0.19929227526682922
+Personal external test,DINOv2,positive_051.jpg,1,tr,0.06683026262986055
+Personal external test,DINOv2,positive_052.jpg,1,tr,0.03856831315938481
+Personal external test,DINOv2,positive_053.jpg,1,tr,0.07536040348939635
+Personal external test,DINOv2,positive_054.jpg,1,tr,0.061621205539322925
+Personal external test,DINOv2,positive_055.jpg,1,tr,0.553318119701162
+Personal external test,DINOv2,positive_056.jpg,1,tr,0.23017580340907381
+Personal external test,DINOv2,positive_057.jpg,1,tr,0.2539846545867125
+Personal external test,DINOv2,positive_058.jpg,1,tr,0.33962563037814286
+Personal external test,DINOv2,positive_059.jpg,1,tr,0.6939191631036953
+Personal external test,DINOv2,positive_060.jpg,1,tr,0.022820248257061956
+Personal external test,DINOv2,positive_061.jpg,1,tr,0.26224448921723137
+Personal external test,DINOv2,positive_062.jpg,1,tr,0.913597880885827
+Personal external test,DINOv2,negative_001.jpg,0,bl,0.20619940985233667
+Personal external test,DINOv2,negative_002.jpg,0,bl,0.33528536742535575
+Personal external test,DINOv2,negative_003.jpg,0,bl,0.04890689965627693
+Personal external test,DINOv2,negative_004.jpg,0,bl,0.5963395622843801
+Personal external test,DINOv2,negative_005.jpg,0,bl,0.0645309180294396
+Personal external test,DINOv2,negative_006.jpg,0,bl,0.3650800962775597
+Personal external test,DINOv2,negative_007.jpg,0,bl,0.9879728292364581
+Personal external test,DINOv2,negative_008.jpg,0,bl,0.6795575482935222
+Personal external test,DINOv2,negative_009.jpg,0,bl,0.6439821269665089
+Personal external test,DINOv2,negative_010.jpg,0,bl,0.8548626424956318
+Personal external test,DINOv2,negative_011.jpg,0,bl,0.3909297825208254
+Personal external test,DINOv2,negative_012.jpg,0,bl,0.6044647763271139
+Personal external test,DINOv2,negative_013.jpg,0,bl,0.46406542363772957
+Personal external test,DINOv2,negative_014.jpg,0,bl,0.3505205077213153
+Personal external test,DINOv2,negative_015.jpg,0,bl,0.053470877661426365
+Personal external test,DINOv2,negative_016.jpg,0,bl,0.21853656073161082
+Personal external test,DINOv2,negative_017.jpg,0,bl,0.08691148211749009
+Personal external test,DINOv2,negative_018.jpg,0,bl,0.3242888049029108
+Personal external test,DINOv2,negative_019.jpg,0,bl,0.3023705792398602
+Personal external test,DINOv2,negative_020.jpg,0,bl,0.23868083668955262
+Personal external test,DINOv2,negative_021.jpg,0,bl,0.032144381635373066
+Personal external test,DINOv2,negative_022.jpg,0,bl,0.29577240348463263
+Personal external test,DINOv2,negative_023.jpg,0,bl,0.0313450512369891
+Personal external test,DINOv2,negative_024.jpg,0,bl,0.0634525624302887
+Personal external test,DINOv2,negative_025.jpg,0,bl,0.06339291820088096
+Personal external test,DINOv2,negative_026.jpg,0,bl,0.027321119011267735
+Personal external test,DINOv2,negative_027.jpg,0,bl,0.03358760308288987
+Personal external test,DINOv2,negative_028.jpg,0,bl,0.407904128843206
+Personal external test,DINOv2,negative_029.jpg,0,bl,0.006916788170490372
+Personal external test,DINOv2,negative_030.jpg,0,bl,0.039105717324748594
+Personal external test,DINOv2,negative_031.jpg,0,bl,0.43640595324873593
+Personal external test,DINOv2,negative_032.jpg,0,bl,0.008344981885404931
+Personal external test,DINOv2,negative_033.jpg,0,bl,0.12610061007663345
+Personal external test,DINOv2,negative_034.jpg,0,bl,0.016215025029532256
+Personal external test,DINOv2,negative_035.jpg,0,bl,0.0745227225866274
+Personal external test,DINOv2,negative_036.jpg,0,bl,0.685579734867937
+Personal external test,DINOv2,negative_037.jpg,0,bl,0.044857059165641755
+Personal external test,DINOv2,negative_038.jpg,0,bl,0.03205943977080599
+Personal external test,DINOv2,negative_039.jpg,0,bl,0.07467725671239882
+Personal external test,DINOv2,negative_040.jpg,0,bl,0.008043823296005361
+Personal external test,DINOv2,negative_041.jpg,0,bl,0.03153487374216884
+Personal external test,DINOv2,negative_042.jpg,0,bl,0.23873809510653457
+Personal external test,DINOv2,negative_043.jpg,0,bl,0.6176384260639317
+Personal external test,DINOv2,negative_044.jpg,0,bl,0.015362192806271617
+Personal external test,DINOv2,negative_045.jpg,0,bl,0.007472170505465963
+Personal external test,DINOv2,positive_001.jpg,1,bl,0.6538674209448345
+Personal external test,DINOv2,positive_002.jpg,1,bl,0.15507924792290267
+Personal external test,DINOv2,positive_003.jpg,1,bl,0.9993493641536177
+Personal external test,DINOv2,positive_004.jpg,1,bl,0.887691663398296
+Personal external test,DINOv2,positive_005.jpg,1,bl,0.9834643483602528
+Personal external test,DINOv2,positive_006.jpg,1,bl,0.9907156378009889
+Personal external test,DINOv2,positive_007.jpg,1,bl,0.9586140206267556
+Personal external test,DINOv2,positive_008.jpg,1,bl,0.2029032482149649
+Personal external test,DINOv2,positive_009.jpg,1,bl,0.29948945728660004
+Personal external test,DINOv2,positive_010.jpg,1,bl,0.8932887701898694
+Personal external test,DINOv2,positive_011.jpg,1,bl,0.9995075867254728
+Personal external test,DINOv2,positive_012.jpg,1,bl,0.9997085477173354
+Personal external test,DINOv2,positive_013.jpg,1,bl,0.998443202920918
+Personal external test,DINOv2,positive_014.jpg,1,bl,0.0585693987789485
+Personal external test,DINOv2,positive_015.jpg,1,bl,0.6284210384754771
+Personal external test,DINOv2,positive_016.jpg,1,bl,0.8691720775286984
+Personal external test,DINOv2,positive_017.jpg,1,bl,0.37180787384776526
+Personal external test,DINOv2,positive_018.jpg,1,bl,0.5147232285679965
+Personal external test,DINOv2,positive_019.jpg,1,bl,0.997637674118124
+Personal external test,DINOv2,positive_020.jpg,1,bl,0.9717794210128581
+Personal external test,DINOv2,positive_021.jpg,1,bl,0.5567109576480855
+Personal external test,DINOv2,positive_022.jpg,1,bl,0.9994330849695291
+Personal external test,DINOv2,positive_023.jpg,1,bl,0.9993355100884247
+Personal external test,DINOv2,positive_024.jpg,1,bl,0.49300315638809866
+Personal external test,DINOv2,positive_025.jpg,1,bl,0.1174051064587371
+Personal external test,DINOv2,positive_026.jpg,1,bl,0.4958987467354472
+Personal external test,DINOv2,positive_027.jpg,1,bl,0.731691483346115
+Personal external test,DINOv2,positive_028.jpg,1,bl,0.3166437163376136
+Personal external test,DINOv2,positive_029.jpg,1,bl,0.1641793923316981
+Personal external test,DINOv2,positive_030.jpg,1,bl,0.46204301396952696
+Personal external test,DINOv2,positive_031.jpg,1,bl,0.42154346108516855
+Personal external test,DINOv2,positive_032.jpg,1,bl,0.9960416918814238
+Personal external test,DINOv2,positive_033.jpg,1,bl,0.9903668392358275
+Personal external test,DINOv2,positive_034.jpg,1,bl,0.9997905997810599
+Personal external test,DINOv2,positive_035.jpg,1,bl,0.3049487736902886
+Personal external test,DINOv2,positive_036.jpg,1,bl,0.8054377724193462
+Personal external test,DINOv2,positive_037.jpg,1,bl,0.9626362285542016
+Personal external test,DINOv2,positive_038.jpg,1,bl,0.39020591591210463
+Personal external test,DINOv2,positive_039.jpg,1,bl,0.999562778586374
+Personal external test,DINOv2,positive_040.jpg,1,bl,0.9843150204454452
+Personal external test,DINOv2,positive_041.jpg,1,bl,0.18758239679556685
+Personal external test,DINOv2,positive_042.jpg,1,bl,0.33910940473129647
+Personal external test,DINOv2,positive_043.jpg,1,bl,0.9628558880077677
+Personal external test,DINOv2,positive_044.jpg,1,bl,0.04100144600406377
+Personal external test,DINOv2,positive_045.jpg,1,bl,0.7037150666462377
+Personal external test,DINOv2,positive_046.jpg,1,bl,0.2626414432375384
+Personal external test,DINOv2,positive_047.jpg,1,bl,0.043929737916160075
+Personal external test,DINOv2,positive_048.jpg,1,bl,0.8819016662514716
+Personal external test,DINOv2,positive_049.jpg,1,bl,0.32401314942476817
+Personal external test,DINOv2,positive_050.jpg,1,bl,0.1512012809898015
+Personal external test,DINOv2,positive_051.jpg,1,bl,0.06508323584679832
+Personal external test,DINOv2,positive_052.jpg,1,bl,0.009160934514195616
+Personal external test,DINOv2,positive_053.jpg,1,bl,0.010816836798123272
+Personal external test,DINOv2,positive_054.jpg,1,bl,0.026721907317303166
+Personal external test,DINOv2,positive_055.jpg,1,bl,0.4441456553447701
+Personal external test,DINOv2,positive_056.jpg,1,bl,0.5903887580728849
+Personal external test,DINOv2,positive_057.jpg,1,bl,0.6736804250143426
+Personal external test,DINOv2,positive_058.jpg,1,bl,0.9453366553355087
+Personal external test,DINOv2,positive_059.jpg,1,bl,0.530680963180064
+Personal external test,DINOv2,positive_060.jpg,1,bl,0.27945447453510297
+Personal external test,DINOv2,positive_061.jpg,1,bl,0.5150767106799616
+Personal external test,DINOv2,positive_062.jpg,1,bl,0.9041628312101686
+Personal external test,DINOv2,negative_001.jpg,0,br,0.13725552765820834
+Personal external test,DINOv2,negative_002.jpg,0,br,0.8546772099961119
+Personal external test,DINOv2,negative_003.jpg,0,br,0.05460715855231384
+Personal external test,DINOv2,negative_004.jpg,0,br,0.584957577169767
+Personal external test,DINOv2,negative_005.jpg,0,br,0.32467852401799724
+Personal external test,DINOv2,negative_006.jpg,0,br,0.4233440360836341
+Personal external test,DINOv2,negative_007.jpg,0,br,0.9620701682354763
+Personal external test,DINOv2,negative_008.jpg,0,br,0.681385132156131
+Personal external test,DINOv2,negative_009.jpg,0,br,0.5316005957460935
+Personal external test,DINOv2,negative_010.jpg,0,br,0.8671462812827093
+Personal external test,DINOv2,negative_011.jpg,0,br,0.4663732101141313
+Personal external test,DINOv2,negative_012.jpg,0,br,0.2983944389566326
+Personal external test,DINOv2,negative_013.jpg,0,br,0.5356360698797676
+Personal external test,DINOv2,negative_014.jpg,0,br,0.43865285371680923
+Personal external test,DINOv2,negative_015.jpg,0,br,0.055701535973941674
+Personal external test,DINOv2,negative_016.jpg,0,br,0.07951546365110436
+Personal external test,DINOv2,negative_017.jpg,0,br,0.09235628041999504
+Personal external test,DINOv2,negative_018.jpg,0,br,0.27650708451311223
+Personal external test,DINOv2,negative_019.jpg,0,br,0.11446574437044084
+Personal external test,DINOv2,negative_020.jpg,0,br,0.8206372526455709
+Personal external test,DINOv2,negative_021.jpg,0,br,0.012531358865319052
+Personal external test,DINOv2,negative_022.jpg,0,br,0.1629111089763825
+Personal external test,DINOv2,negative_023.jpg,0,br,0.09227758762586404
+Personal external test,DINOv2,negative_024.jpg,0,br,0.20197305692796808
+Personal external test,DINOv2,negative_025.jpg,0,br,0.016087526628472733
+Personal external test,DINOv2,negative_026.jpg,0,br,0.008647492184469419
+Personal external test,DINOv2,negative_027.jpg,0,br,0.04151694413483714
+Personal external test,DINOv2,negative_028.jpg,0,br,0.25916003176673225
+Personal external test,DINOv2,negative_029.jpg,0,br,0.11500997666562109
+Personal external test,DINOv2,negative_030.jpg,0,br,0.06991844618795638
+Personal external test,DINOv2,negative_031.jpg,0,br,0.880560626534745
+Personal external test,DINOv2,negative_032.jpg,0,br,0.07771128138095666
+Personal external test,DINOv2,negative_033.jpg,0,br,0.2160183060121663
+Personal external test,DINOv2,negative_034.jpg,0,br,0.23553980950304598
+Personal external test,DINOv2,negative_035.jpg,0,br,0.11883070153611013
+Personal external test,DINOv2,negative_036.jpg,0,br,0.7321210202967269
+Personal external test,DINOv2,negative_037.jpg,0,br,0.07390136955415681
+Personal external test,DINOv2,negative_038.jpg,0,br,0.03405468586510597
+Personal external test,DINOv2,negative_039.jpg,0,br,0.09871324013670416
+Personal external test,DINOv2,negative_040.jpg,0,br,0.00883612336389073
+Personal external test,DINOv2,negative_041.jpg,0,br,0.10652237295272463
+Personal external test,DINOv2,negative_042.jpg,0,br,0.3176820889616237
+Personal external test,DINOv2,negative_043.jpg,0,br,0.589822231874388
+Personal external test,DINOv2,negative_044.jpg,0,br,0.02019179083243266
+Personal external test,DINOv2,negative_045.jpg,0,br,0.018554832206214043
+Personal external test,DINOv2,positive_001.jpg,1,br,0.20553339382738778
+Personal external test,DINOv2,positive_002.jpg,1,br,0.573610546438647
+Personal external test,DINOv2,positive_003.jpg,1,br,0.9984505333590431
+Personal external test,DINOv2,positive_004.jpg,1,br,0.7772727758054724
+Personal external test,DINOv2,positive_005.jpg,1,br,0.9865534278633667
+Personal external test,DINOv2,positive_006.jpg,1,br,0.9565883903008303
+Personal external test,DINOv2,positive_007.jpg,1,br,0.9335188153640895
+Personal external test,DINOv2,positive_008.jpg,1,br,0.05806376313179761
+Personal external test,DINOv2,positive_009.jpg,1,br,0.5613248243679945
+Personal external test,DINOv2,positive_010.jpg,1,br,0.5973501810310349
+Personal external test,DINOv2,positive_011.jpg,1,br,0.9995140555332207
+Personal external test,DINOv2,positive_012.jpg,1,br,0.999670666313184
+Personal external test,DINOv2,positive_013.jpg,1,br,0.8641595771756644
+Personal external test,DINOv2,positive_014.jpg,1,br,0.01368928362426282
+Personal external test,DINOv2,positive_015.jpg,1,br,0.7012778596365702
+Personal external test,DINOv2,positive_016.jpg,1,br,0.9653321487005199
+Personal external test,DINOv2,positive_017.jpg,1,br,0.5954415111651397
+Personal external test,DINOv2,positive_018.jpg,1,br,0.7256861049900707
+Personal external test,DINOv2,positive_019.jpg,1,br,0.9992480714200279
+Personal external test,DINOv2,positive_020.jpg,1,br,0.8763658393639686
+Personal external test,DINOv2,positive_021.jpg,1,br,0.635298335157789
+Personal external test,DINOv2,positive_022.jpg,1,br,0.9996603731226638
+Personal external test,DINOv2,positive_023.jpg,1,br,0.9998572569066362
+Personal external test,DINOv2,positive_024.jpg,1,br,0.70994079977733
+Personal external test,DINOv2,positive_025.jpg,1,br,0.25683948235103343
+Personal external test,DINOv2,positive_026.jpg,1,br,0.5344048701061318
+Personal external test,DINOv2,positive_027.jpg,1,br,0.8902484274261413
+Personal external test,DINOv2,positive_028.jpg,1,br,0.16691505595836706
+Personal external test,DINOv2,positive_029.jpg,1,br,0.15252880275682018
+Personal external test,DINOv2,positive_030.jpg,1,br,0.6472871721022307
+Personal external test,DINOv2,positive_031.jpg,1,br,0.8002578401469073
+Personal external test,DINOv2,positive_032.jpg,1,br,0.9349904250967044
+Personal external test,DINOv2,positive_033.jpg,1,br,0.998268875599126
+Personal external test,DINOv2,positive_034.jpg,1,br,0.9987451687000968
+Personal external test,DINOv2,positive_035.jpg,1,br,0.3526307745527367
+Personal external test,DINOv2,positive_036.jpg,1,br,0.6774476768160271
+Personal external test,DINOv2,positive_037.jpg,1,br,0.741608696173808
+Personal external test,DINOv2,positive_038.jpg,1,br,0.3679985512380833
+Personal external test,DINOv2,positive_039.jpg,1,br,0.9222698532551397
+Personal external test,DINOv2,positive_040.jpg,1,br,0.9928146957113407
+Personal external test,DINOv2,positive_041.jpg,1,br,0.32953149292327844
+Personal external test,DINOv2,positive_042.jpg,1,br,0.7917644921662619
+Personal external test,DINOv2,positive_043.jpg,1,br,0.6693468143925201
+Personal external test,DINOv2,positive_044.jpg,1,br,0.28525880689265476
+Personal external test,DINOv2,positive_045.jpg,1,br,0.34257157527480964
+Personal external test,DINOv2,positive_046.jpg,1,br,0.28230544273414543
+Personal external test,DINOv2,positive_047.jpg,1,br,0.18901159930570102
+Personal external test,DINOv2,positive_048.jpg,1,br,0.28696380855268
+Personal external test,DINOv2,positive_049.jpg,1,br,0.8623187160924672
+Personal external test,DINOv2,positive_050.jpg,1,br,0.05374259280638805
+Personal external test,DINOv2,positive_051.jpg,1,br,0.056285188039113906
+Personal external test,DINOv2,positive_052.jpg,1,br,0.016229597407850304
+Personal external test,DINOv2,positive_053.jpg,1,br,0.06411647522185386
+Personal external test,DINOv2,positive_054.jpg,1,br,0.04255761060752137
+Personal external test,DINOv2,positive_055.jpg,1,br,0.3968724359361823
+Personal external test,DINOv2,positive_056.jpg,1,br,0.40922860003568917
+Personal external test,DINOv2,positive_057.jpg,1,br,0.39652771960316224
+Personal external test,DINOv2,positive_058.jpg,1,br,0.9473434411920234
+Personal external test,DINOv2,positive_059.jpg,1,br,0.931053919322449
+Personal external test,DINOv2,positive_060.jpg,1,br,0.3642456451389938
+Personal external test,DINOv2,positive_061.jpg,1,br,0.7100596906661432
+Personal external test,DINOv2,positive_062.jpg,1,br,0.8860456046867248
+Personal external test,CLIP,negative_001.jpg,0,full,0.9738097194211053
+Personal external test,CLIP,negative_002.jpg,0,full,0.5749803791423173
+Personal external test,CLIP,negative_003.jpg,0,full,0.6219397925286949
+Personal external test,CLIP,negative_004.jpg,0,full,0.4134503932677748
+Personal external test,CLIP,negative_005.jpg,0,full,0.7073206919309707
+Personal external test,CLIP,negative_006.jpg,0,full,0.8961230667733766
+Personal external test,CLIP,negative_007.jpg,0,full,0.6264478913615485
+Personal external test,CLIP,negative_008.jpg,0,full,0.7583524303064983
+Personal external test,CLIP,negative_009.jpg,0,full,0.3134310061652207
+Personal external test,CLIP,negative_010.jpg,0,full,0.12037534091147191
+Personal external test,CLIP,negative_011.jpg,0,full,0.9469165472019122
+Personal external test,CLIP,negative_012.jpg,0,full,0.9713958255436533
+Personal external test,CLIP,negative_013.jpg,0,full,0.8595046094977449
+Personal external test,CLIP,negative_014.jpg,0,full,0.8949446306516383
+Personal external test,CLIP,negative_015.jpg,0,full,0.37624149367895837
+Personal external test,CLIP,negative_016.jpg,0,full,0.598464239889751
+Personal external test,CLIP,negative_017.jpg,0,full,0.6216650113246884
+Personal external test,CLIP,negative_018.jpg,0,full,0.8771190191178572
+Personal external test,CLIP,negative_019.jpg,0,full,0.16078790145372548
+Personal external test,CLIP,negative_020.jpg,0,full,0.18758318880112265
+Personal external test,CLIP,negative_021.jpg,0,full,0.20794005940056537
+Personal external test,CLIP,negative_022.jpg,0,full,0.030466714725924902
+Personal external test,CLIP,negative_023.jpg,0,full,0.11303619771113092
+Personal external test,CLIP,negative_024.jpg,0,full,0.623566725025421
+Personal external test,CLIP,negative_025.jpg,0,full,0.16438747280999835
+Personal external test,CLIP,negative_026.jpg,0,full,0.21699123477940757
+Personal external test,CLIP,negative_027.jpg,0,full,0.1702697484426948
+Personal external test,CLIP,negative_028.jpg,0,full,0.2349728378931842
+Personal external test,CLIP,negative_029.jpg,0,full,0.7204426944022538
+Personal external test,CLIP,negative_030.jpg,0,full,0.01856314503020016
+Personal external test,CLIP,negative_031.jpg,0,full,0.9470641396183287
+Personal external test,CLIP,negative_032.jpg,0,full,0.2510367146194381
+Personal external test,CLIP,negative_033.jpg,0,full,0.17039481820120242
+Personal external test,CLIP,negative_034.jpg,0,full,0.11836115158983151
+Personal external test,CLIP,negative_035.jpg,0,full,0.7041225673343798
+Personal external test,CLIP,negative_036.jpg,0,full,0.7925227510141768
+Personal external test,CLIP,negative_037.jpg,0,full,0.07973549618646182
+Personal external test,CLIP,negative_038.jpg,0,full,0.006509741968764761
+Personal external test,CLIP,negative_039.jpg,0,full,0.5389782669244224
+Personal external test,CLIP,negative_040.jpg,0,full,0.5719988763715049
+Personal external test,CLIP,negative_041.jpg,0,full,0.034528120704520486
+Personal external test,CLIP,negative_042.jpg,0,full,0.5647906055137801
+Personal external test,CLIP,negative_043.jpg,0,full,0.9979854973753635
+Personal external test,CLIP,negative_044.jpg,0,full,0.037325773067409355
+Personal external test,CLIP,negative_045.jpg,0,full,0.0647141494101524
+Personal external test,CLIP,positive_001.jpg,1,full,0.6249774460471471
+Personal external test,CLIP,positive_002.jpg,1,full,0.9736338513180653
+Personal external test,CLIP,positive_003.jpg,1,full,0.9997121203847977
+Personal external test,CLIP,positive_004.jpg,1,full,0.9993827486582086
+Personal external test,CLIP,positive_005.jpg,1,full,0.913282630317332
+Personal external test,CLIP,positive_006.jpg,1,full,0.9604769578887025
+Personal external test,CLIP,positive_007.jpg,1,full,0.8259455758185427
+Personal external test,CLIP,positive_008.jpg,1,full,0.740598116892097
+Personal external test,CLIP,positive_009.jpg,1,full,0.7519362359834386
+Personal external test,CLIP,positive_010.jpg,1,full,0.9184633445712755
+Personal external test,CLIP,positive_011.jpg,1,full,0.9998129368629324
+Personal external test,CLIP,positive_012.jpg,1,full,0.9981160540508057
+Personal external test,CLIP,positive_013.jpg,1,full,0.9996501369565719
+Personal external test,CLIP,positive_014.jpg,1,full,0.002162878453791492
+Personal external test,CLIP,positive_015.jpg,1,full,0.9951405146783372
+Personal external test,CLIP,positive_016.jpg,1,full,0.985330504922139
+Personal external test,CLIP,positive_017.jpg,1,full,0.028428756955191304
+Personal external test,CLIP,positive_018.jpg,1,full,0.05874326199374327
+Personal external test,CLIP,positive_019.jpg,1,full,0.9998516383210302
+Personal external test,CLIP,positive_020.jpg,1,full,0.9966903020017025
+Personal external test,CLIP,positive_021.jpg,1,full,0.9637216879621706
+Personal external test,CLIP,positive_022.jpg,1,full,0.9387202404502896
+Personal external test,CLIP,positive_023.jpg,1,full,0.9999961684209845
+Personal external test,CLIP,positive_024.jpg,1,full,0.24558998041013272
+Personal external test,CLIP,positive_025.jpg,1,full,0.8297287012183637
+Personal external test,CLIP,positive_026.jpg,1,full,0.9813894204137503
+Personal external test,CLIP,positive_027.jpg,1,full,0.9347183849836966
+Personal external test,CLIP,positive_028.jpg,1,full,0.8864623522989268
+Personal external test,CLIP,positive_029.jpg,1,full,0.6847092667234275
+Personal external test,CLIP,positive_030.jpg,1,full,0.9586756282674425
+Personal external test,CLIP,positive_031.jpg,1,full,0.826881735287219
+Personal external test,CLIP,positive_032.jpg,1,full,0.6865130581137597
+Personal external test,CLIP,positive_033.jpg,1,full,0.9101059227770499
+Personal external test,CLIP,positive_034.jpg,1,full,0.9991810337161908
+Personal external test,CLIP,positive_035.jpg,1,full,0.8525354033900461
+Personal external test,CLIP,positive_036.jpg,1,full,0.3746555401682057
+Personal external test,CLIP,positive_037.jpg,1,full,0.9614758884903514
+Personal external test,CLIP,positive_038.jpg,1,full,0.9407936533096073
+Personal external test,CLIP,positive_039.jpg,1,full,0.9651764984288388
+Personal external test,CLIP,positive_040.jpg,1,full,0.9673635619755637
+Personal external test,CLIP,positive_041.jpg,1,full,0.8560372086990329
+Personal external test,CLIP,positive_042.jpg,1,full,0.2886282530737257
+Personal external test,CLIP,positive_043.jpg,1,full,0.99383689183805
+Personal external test,CLIP,positive_044.jpg,1,full,0.25901630946071935
+Personal external test,CLIP,positive_045.jpg,1,full,0.8139682225722179
+Personal external test,CLIP,positive_046.jpg,1,full,0.2686105006838799
+Personal external test,CLIP,positive_047.jpg,1,full,0.1843546010219654
+Personal external test,CLIP,positive_048.jpg,1,full,0.1936062577852279
+Personal external test,CLIP,positive_049.jpg,1,full,0.9711177330264418
+Personal external test,CLIP,positive_050.jpg,1,full,0.9350356431493425
+Personal external test,CLIP,positive_051.jpg,1,full,0.14507590467030726
+Personal external test,CLIP,positive_052.jpg,1,full,0.320609318544866
+Personal external test,CLIP,positive_053.jpg,1,full,0.1618668474125186
+Personal external test,CLIP,positive_054.jpg,1,full,0.8430540104586806
+Personal external test,CLIP,positive_055.jpg,1,full,0.6477750414258734
+Personal external test,CLIP,positive_056.jpg,1,full,0.4160616952636259
+Personal external test,CLIP,positive_057.jpg,1,full,0.8507618163604272
+Personal external test,CLIP,positive_058.jpg,1,full,0.9526623399938164
+Personal external test,CLIP,positive_059.jpg,1,full,0.5561597669290431
+Personal external test,CLIP,positive_060.jpg,1,full,0.7611614197302728
+Personal external test,CLIP,positive_061.jpg,1,full,0.13183034628478346
+Personal external test,CLIP,positive_062.jpg,1,full,0.9962613801956356
+Personal external test,CLIP,negative_001.jpg,0,center,0.9664330277627314
+Personal external test,CLIP,negative_002.jpg,0,center,0.4696736479736895
+Personal external test,CLIP,negative_003.jpg,0,center,0.5646176662892733
+Personal external test,CLIP,negative_004.jpg,0,center,0.7375230938725185
+Personal external test,CLIP,negative_005.jpg,0,center,0.8112930675553376
+Personal external test,CLIP,negative_006.jpg,0,center,0.912457933296376
+Personal external test,CLIP,negative_007.jpg,0,center,0.9951399854208838
+Personal external test,CLIP,negative_008.jpg,0,center,0.9494055990582414
+Personal external test,CLIP,negative_009.jpg,0,center,0.3165798139885989
+Personal external test,CLIP,negative_010.jpg,0,center,0.8997315714540078
+Personal external test,CLIP,negative_011.jpg,0,center,0.9606896703133521
+Personal external test,CLIP,negative_012.jpg,0,center,0.9810089030599825
+Personal external test,CLIP,negative_013.jpg,0,center,0.8161706829801306
+Personal external test,CLIP,negative_014.jpg,0,center,0.8856889945495655
+Personal external test,CLIP,negative_015.jpg,0,center,0.13156475701716724
+Personal external test,CLIP,negative_016.jpg,0,center,0.38963186028771785
+Personal external test,CLIP,negative_017.jpg,0,center,0.3025732923629789
+Personal external test,CLIP,negative_018.jpg,0,center,0.8395262449304822
+Personal external test,CLIP,negative_019.jpg,0,center,0.9147126885582747
+Personal external test,CLIP,negative_020.jpg,0,center,0.8878235617353252
+Personal external test,CLIP,negative_021.jpg,0,center,0.44982433615712364
+Personal external test,CLIP,negative_022.jpg,0,center,0.6491913879582396
+Personal external test,CLIP,negative_023.jpg,0,center,0.08188596474314982
+Personal external test,CLIP,negative_024.jpg,0,center,0.45994178360542687
+Personal external test,CLIP,negative_025.jpg,0,center,0.27308665052697956
+Personal external test,CLIP,negative_026.jpg,0,center,0.593907346291217
+Personal external test,CLIP,negative_027.jpg,0,center,0.10326376781013262
+Personal external test,CLIP,negative_028.jpg,0,center,0.916545110426114
+Personal external test,CLIP,negative_029.jpg,0,center,0.6031437297615416
+Personal external test,CLIP,negative_030.jpg,0,center,0.026920799547593105
+Personal external test,CLIP,negative_031.jpg,0,center,0.9579205431863376
+Personal external test,CLIP,negative_032.jpg,0,center,0.4464013565347574
+Personal external test,CLIP,negative_033.jpg,0,center,0.15564761545553651
+Personal external test,CLIP,negative_034.jpg,0,center,0.008791119217054551
+Personal external test,CLIP,negative_035.jpg,0,center,0.18966039361056466
+Personal external test,CLIP,negative_036.jpg,0,center,0.7881528187165322
+Personal external test,CLIP,negative_037.jpg,0,center,0.8365057217020833
+Personal external test,CLIP,negative_038.jpg,0,center,0.20056552509422235
+Personal external test,CLIP,negative_039.jpg,0,center,0.41729363237761175
+Personal external test,CLIP,negative_040.jpg,0,center,0.38485591658045276
+Personal external test,CLIP,negative_041.jpg,0,center,0.01682553173425294
+Personal external test,CLIP,negative_042.jpg,0,center,0.9126485453304014
+Personal external test,CLIP,negative_043.jpg,0,center,0.9497610256189347
+Personal external test,CLIP,negative_044.jpg,0,center,0.1673707103342209
+Personal external test,CLIP,negative_045.jpg,0,center,0.04824744474203782
+Personal external test,CLIP,positive_001.jpg,1,center,0.8412472646540151
+Personal external test,CLIP,positive_002.jpg,1,center,0.6115590759691136
+Personal external test,CLIP,positive_003.jpg,1,center,0.999811782443607
+Personal external test,CLIP,positive_004.jpg,1,center,0.9997810676398274
+Personal external test,CLIP,positive_005.jpg,1,center,0.9308477081071784
+Personal external test,CLIP,positive_006.jpg,1,center,0.7043663857615756
+Personal external test,CLIP,positive_007.jpg,1,center,0.9216838446162663
+Personal external test,CLIP,positive_008.jpg,1,center,0.9404490418460332
+Personal external test,CLIP,positive_009.jpg,1,center,0.6936424987240662
+Personal external test,CLIP,positive_010.jpg,1,center,0.9596278761148125
+Personal external test,CLIP,positive_011.jpg,1,center,0.9999490238876106
+Personal external test,CLIP,positive_012.jpg,1,center,0.9999986855815437
+Personal external test,CLIP,positive_013.jpg,1,center,0.9817754779180632
+Personal external test,CLIP,positive_014.jpg,1,center,0.013128027314392355
+Personal external test,CLIP,positive_015.jpg,1,center,0.9989949519538716
+Personal external test,CLIP,positive_016.jpg,1,center,0.9902694695671462
+Personal external test,CLIP,positive_017.jpg,1,center,0.6226451159129488
+Personal external test,CLIP,positive_018.jpg,1,center,0.34651852938435856
+Personal external test,CLIP,positive_019.jpg,1,center,0.9999772971109012
+Personal external test,CLIP,positive_020.jpg,1,center,0.9999756624992726
+Personal external test,CLIP,positive_021.jpg,1,center,0.9988705282246079
+Personal external test,CLIP,positive_022.jpg,1,center,0.9965955863098315
+Personal external test,CLIP,positive_023.jpg,1,center,0.9999354063253681
+Personal external test,CLIP,positive_024.jpg,1,center,0.9955216405695297
+Personal external test,CLIP,positive_025.jpg,1,center,0.9980821083935044
+Personal external test,CLIP,positive_026.jpg,1,center,0.9340248892456934
+Personal external test,CLIP,positive_027.jpg,1,center,0.9961663271529182
+Personal external test,CLIP,positive_028.jpg,1,center,0.9869092667147198
+Personal external test,CLIP,positive_029.jpg,1,center,0.9354667143925931
+Personal external test,CLIP,positive_030.jpg,1,center,0.7667198768849658
+Personal external test,CLIP,positive_031.jpg,1,center,0.9837827912021428
+Personal external test,CLIP,positive_032.jpg,1,center,0.9335035113537682
+Personal external test,CLIP,positive_033.jpg,1,center,0.9989349765356259
+Personal external test,CLIP,positive_034.jpg,1,center,0.9997621898612674
+Personal external test,CLIP,positive_035.jpg,1,center,0.564244558162419
+Personal external test,CLIP,positive_036.jpg,1,center,0.9143148432493302
+Personal external test,CLIP,positive_037.jpg,1,center,0.9977914658757305
+Personal external test,CLIP,positive_038.jpg,1,center,0.8795225862153583
+Personal external test,CLIP,positive_039.jpg,1,center,0.9518590724673327
+Personal external test,CLIP,positive_040.jpg,1,center,0.9922164703173715
+Personal external test,CLIP,positive_041.jpg,1,center,0.9887768704050715
+Personal external test,CLIP,positive_042.jpg,1,center,0.2779586856449916
+Personal external test,CLIP,positive_043.jpg,1,center,0.9885422802262761
+Personal external test,CLIP,positive_044.jpg,1,center,0.07032753434494261
+Personal external test,CLIP,positive_045.jpg,1,center,0.9574315324124175
+Personal external test,CLIP,positive_046.jpg,1,center,0.698754755150415
+Personal external test,CLIP,positive_047.jpg,1,center,0.12610142921749912
+Personal external test,CLIP,positive_048.jpg,1,center,0.9793903968623451
+Personal external test,CLIP,positive_049.jpg,1,center,0.9801097134068222
+Personal external test,CLIP,positive_050.jpg,1,center,0.9380235935181732
+Personal external test,CLIP,positive_051.jpg,1,center,0.03994369437908059
+Personal external test,CLIP,positive_052.jpg,1,center,0.27017894081406935
+Personal external test,CLIP,positive_053.jpg,1,center,0.21191555719288954
+Personal external test,CLIP,positive_054.jpg,1,center,0.6780098388558701
+Personal external test,CLIP,positive_055.jpg,1,center,0.6623962089866211
+Personal external test,CLIP,positive_056.jpg,1,center,0.7170600172974934
+Personal external test,CLIP,positive_057.jpg,1,center,0.8267731922134197
+Personal external test,CLIP,positive_058.jpg,1,center,0.9799716830929378
+Personal external test,CLIP,positive_059.jpg,1,center,0.845185781539574
+Personal external test,CLIP,positive_060.jpg,1,center,0.8583615348750149
+Personal external test,CLIP,positive_061.jpg,1,center,0.10520025947209173
+Personal external test,CLIP,positive_062.jpg,1,center,0.9959088331752057
+Personal external test,CLIP,negative_001.jpg,0,tl,0.7906091138396135
+Personal external test,CLIP,negative_002.jpg,0,tl,0.06364981002213478
+Personal external test,CLIP,negative_003.jpg,0,tl,0.08829721883940865
+Personal external test,CLIP,negative_004.jpg,0,tl,0.6795130153515541
+Personal external test,CLIP,negative_005.jpg,0,tl,0.16121028138258703
+Personal external test,CLIP,negative_006.jpg,0,tl,0.9891742315586528
+Personal external test,CLIP,negative_007.jpg,0,tl,0.9966838732523712
+Personal external test,CLIP,negative_008.jpg,0,tl,0.8644518759412152
+Personal external test,CLIP,negative_009.jpg,0,tl,0.2356694188358546
+Personal external test,CLIP,negative_010.jpg,0,tl,0.4259157607448547
+Personal external test,CLIP,negative_011.jpg,0,tl,0.8697274679268175
+Personal external test,CLIP,negative_012.jpg,0,tl,0.9208247158268292
+Personal external test,CLIP,negative_013.jpg,0,tl,0.966450535977543
+Personal external test,CLIP,negative_014.jpg,0,tl,0.9916797537431252
+Personal external test,CLIP,negative_015.jpg,0,tl,0.27556821501280804
+Personal external test,CLIP,negative_016.jpg,0,tl,0.5311960181030971
+Personal external test,CLIP,negative_017.jpg,0,tl,0.38025477867108826
+Personal external test,CLIP,negative_018.jpg,0,tl,0.96286316464496
+Personal external test,CLIP,negative_019.jpg,0,tl,0.4184614625460853
+Personal external test,CLIP,negative_020.jpg,0,tl,0.06412369922525489
+Personal external test,CLIP,negative_021.jpg,0,tl,0.32309277805256603
+Personal external test,CLIP,negative_022.jpg,0,tl,0.36230397686211774
+Personal external test,CLIP,negative_023.jpg,0,tl,0.06890094518833909
+Personal external test,CLIP,negative_024.jpg,0,tl,0.8941322016152462
+Personal external test,CLIP,negative_025.jpg,0,tl,0.23590749436672867
+Personal external test,CLIP,negative_026.jpg,0,tl,0.2152133292729991
+Personal external test,CLIP,negative_027.jpg,0,tl,0.144857367687809
+Personal external test,CLIP,negative_028.jpg,0,tl,0.2098782819521492
+Personal external test,CLIP,negative_029.jpg,0,tl,0.6430974432206864
+Personal external test,CLIP,negative_030.jpg,0,tl,0.004915121227096437
+Personal external test,CLIP,negative_031.jpg,0,tl,0.7855289885568751
+Personal external test,CLIP,negative_032.jpg,0,tl,0.2857874795990951
+Personal external test,CLIP,negative_033.jpg,0,tl,0.03817703832761662
+Personal external test,CLIP,negative_034.jpg,0,tl,0.000949214131632818
+Personal external test,CLIP,negative_035.jpg,0,tl,0.8929510782391423
+Personal external test,CLIP,negative_036.jpg,0,tl,0.03164397253003757
+Personal external test,CLIP,negative_037.jpg,0,tl,0.8299005050080763
+Personal external test,CLIP,negative_038.jpg,0,tl,0.008949303305645908
+Personal external test,CLIP,negative_039.jpg,0,tl,0.3254019126464615
+Personal external test,CLIP,negative_040.jpg,0,tl,0.8232457160687029
+Personal external test,CLIP,negative_041.jpg,0,tl,0.03734491366659348
+Personal external test,CLIP,negative_042.jpg,0,tl,0.6919363019078691
+Personal external test,CLIP,negative_043.jpg,0,tl,0.5429048718745668
+Personal external test,CLIP,negative_044.jpg,0,tl,0.1078514356670584
+Personal external test,CLIP,negative_045.jpg,0,tl,0.0759224717655227
+Personal external test,CLIP,positive_001.jpg,1,tl,0.027378381411688
+Personal external test,CLIP,positive_002.jpg,1,tl,0.8920412042966233
+Personal external test,CLIP,positive_003.jpg,1,tl,0.9890832890910528
+Personal external test,CLIP,positive_004.jpg,1,tl,0.9757806074565571
+Personal external test,CLIP,positive_005.jpg,1,tl,0.9853780302452315
+Personal external test,CLIP,positive_006.jpg,1,tl,0.5699111143092089
+Personal external test,CLIP,positive_007.jpg,1,tl,0.9808550917140108
+Personal external test,CLIP,positive_008.jpg,1,tl,0.9302416969054634
+Personal external test,CLIP,positive_009.jpg,1,tl,0.7019766860820051
+Personal external test,CLIP,positive_010.jpg,1,tl,0.9720135300740841
+Personal external test,CLIP,positive_011.jpg,1,tl,0.9999551615004848
+Personal external test,CLIP,positive_012.jpg,1,tl,0.9999940674304213
+Personal external test,CLIP,positive_013.jpg,1,tl,0.9999828942779011
+Personal external test,CLIP,positive_014.jpg,1,tl,0.1617940360826592
+Personal external test,CLIP,positive_015.jpg,1,tl,0.5268459691091526
+Personal external test,CLIP,positive_016.jpg,1,tl,0.9749407339766077
+Personal external test,CLIP,positive_017.jpg,1,tl,0.33669479744231506
+Personal external test,CLIP,positive_018.jpg,1,tl,0.003302259108712553
+Personal external test,CLIP,positive_019.jpg,1,tl,0.9977721920689652
+Personal external test,CLIP,positive_020.jpg,1,tl,0.999558925341839
+Personal external test,CLIP,positive_021.jpg,1,tl,0.9999720646021936
+Personal external test,CLIP,positive_022.jpg,1,tl,0.3023116597826121
+Personal external test,CLIP,positive_023.jpg,1,tl,0.9995397369888618
+Personal external test,CLIP,positive_024.jpg,1,tl,0.8657728378437662
+Personal external test,CLIP,positive_025.jpg,1,tl,0.9786520484927407
+Personal external test,CLIP,positive_026.jpg,1,tl,0.6863141746962674
+Personal external test,CLIP,positive_027.jpg,1,tl,0.9448649242307936
+Personal external test,CLIP,positive_028.jpg,1,tl,0.8103285758083018
+Personal external test,CLIP,positive_029.jpg,1,tl,0.030543596678513165
+Personal external test,CLIP,positive_030.jpg,1,tl,0.14908583637162462
+Personal external test,CLIP,positive_031.jpg,1,tl,0.9865434711317957
+Personal external test,CLIP,positive_032.jpg,1,tl,0.7534317532295324
+Personal external test,CLIP,positive_033.jpg,1,tl,0.9681882472784171
+Personal external test,CLIP,positive_034.jpg,1,tl,0.998568997550747
+Personal external test,CLIP,positive_035.jpg,1,tl,0.06728905227323366
+Personal external test,CLIP,positive_036.jpg,1,tl,0.8825138199186695
+Personal external test,CLIP,positive_037.jpg,1,tl,0.9235066339213315
+Personal external test,CLIP,positive_038.jpg,1,tl,0.7960715929143705
+Personal external test,CLIP,positive_039.jpg,1,tl,0.9412374777528766
+Personal external test,CLIP,positive_040.jpg,1,tl,0.8398571441119986
+Personal external test,CLIP,positive_041.jpg,1,tl,0.9449189411204968
+Personal external test,CLIP,positive_042.jpg,1,tl,0.28598126911698174
+Personal external test,CLIP,positive_043.jpg,1,tl,0.24464128303819663
+Personal external test,CLIP,positive_044.jpg,1,tl,0.1175469301946886
+Personal external test,CLIP,positive_045.jpg,1,tl,0.8538699240759553
+Personal external test,CLIP,positive_046.jpg,1,tl,0.8905888730676522
+Personal external test,CLIP,positive_047.jpg,1,tl,0.05374244543926828
+Personal external test,CLIP,positive_048.jpg,1,tl,0.6055397905772039
+Personal external test,CLIP,positive_049.jpg,1,tl,0.4741032457297719
+Personal external test,CLIP,positive_050.jpg,1,tl,0.7191243346900736
+Personal external test,CLIP,positive_051.jpg,1,tl,0.016583533057883
+Personal external test,CLIP,positive_052.jpg,1,tl,0.3958977538362282
+Personal external test,CLIP,positive_053.jpg,1,tl,0.17998717206571177
+Personal external test,CLIP,positive_054.jpg,1,tl,0.07139923186854684
+Personal external test,CLIP,positive_055.jpg,1,tl,0.635730008913852
+Personal external test,CLIP,positive_056.jpg,1,tl,0.3254751944002959
+Personal external test,CLIP,positive_057.jpg,1,tl,0.9737160139577741
+Personal external test,CLIP,positive_058.jpg,1,tl,0.78100975518898
+Personal external test,CLIP,positive_059.jpg,1,tl,0.42299878307671823
+Personal external test,CLIP,positive_060.jpg,1,tl,0.5134970713182161
+Personal external test,CLIP,positive_061.jpg,1,tl,0.007209989388823148
+Personal external test,CLIP,positive_062.jpg,1,tl,0.9990141644517677
+Personal external test,CLIP,negative_001.jpg,0,tr,0.21966024159678238
+Personal external test,CLIP,negative_002.jpg,0,tr,0.3083593930848254
+Personal external test,CLIP,negative_003.jpg,0,tr,0.145852655457803
+Personal external test,CLIP,negative_004.jpg,0,tr,0.6434978165426681
+Personal external test,CLIP,negative_005.jpg,0,tr,0.8134450016999355
+Personal external test,CLIP,negative_006.jpg,0,tr,0.9585232613646746
+Personal external test,CLIP,negative_007.jpg,0,tr,0.9565762252268387
+Personal external test,CLIP,negative_008.jpg,0,tr,0.945506572622808
+Personal external test,CLIP,negative_009.jpg,0,tr,0.07986347887930931
+Personal external test,CLIP,negative_010.jpg,0,tr,0.09891643023885509
+Personal external test,CLIP,negative_011.jpg,0,tr,0.49201270225029753
+Personal external test,CLIP,negative_012.jpg,0,tr,0.36041978140342584
+Personal external test,CLIP,negative_013.jpg,0,tr,0.6151082635579879
+Personal external test,CLIP,negative_014.jpg,0,tr,0.8883436040347685
+Personal external test,CLIP,negative_015.jpg,0,tr,0.165397870428696
+Personal external test,CLIP,negative_016.jpg,0,tr,0.5463874287874217
+Personal external test,CLIP,negative_017.jpg,0,tr,0.5122378411356404
+Personal external test,CLIP,negative_018.jpg,0,tr,0.7684470620837128
+Personal external test,CLIP,negative_019.jpg,0,tr,0.8690870897556454
+Personal external test,CLIP,negative_020.jpg,0,tr,0.4825406023579114
+Personal external test,CLIP,negative_021.jpg,0,tr,0.4018838309159463
+Personal external test,CLIP,negative_022.jpg,0,tr,0.3528928846422798
+Personal external test,CLIP,negative_023.jpg,0,tr,0.032436776839101275
+Personal external test,CLIP,negative_024.jpg,0,tr,0.9575428939838762
+Personal external test,CLIP,negative_025.jpg,0,tr,0.5298102276131159
+Personal external test,CLIP,negative_026.jpg,0,tr,0.32940278153943864
+Personal external test,CLIP,negative_027.jpg,0,tr,0.26307715422984124
+Personal external test,CLIP,negative_028.jpg,0,tr,0.35666324723538123
+Personal external test,CLIP,negative_029.jpg,0,tr,0.3443048303135125
+Personal external test,CLIP,negative_030.jpg,0,tr,0.07843303489672168
+Personal external test,CLIP,negative_031.jpg,0,tr,0.8600005530081053
+Personal external test,CLIP,negative_032.jpg,0,tr,0.46739419065474697
+Personal external test,CLIP,negative_033.jpg,0,tr,0.21268943905534293
+Personal external test,CLIP,negative_034.jpg,0,tr,0.2235673572163205
+Personal external test,CLIP,negative_035.jpg,0,tr,0.8836251325394587
+Personal external test,CLIP,negative_036.jpg,0,tr,0.030285711162563733
+Personal external test,CLIP,negative_037.jpg,0,tr,0.5751570323070466
+Personal external test,CLIP,negative_038.jpg,0,tr,0.026712398492769313
+Personal external test,CLIP,negative_039.jpg,0,tr,0.2729421654404278
+Personal external test,CLIP,negative_040.jpg,0,tr,0.7388855624710514
+Personal external test,CLIP,negative_041.jpg,0,tr,0.014920876835052372
+Personal external test,CLIP,negative_042.jpg,0,tr,0.6835128425645626
+Personal external test,CLIP,negative_043.jpg,0,tr,0.5736537290410868
+Personal external test,CLIP,negative_044.jpg,0,tr,0.6205340851345434
+Personal external test,CLIP,negative_045.jpg,0,tr,0.04725299797196479
+Personal external test,CLIP,positive_001.jpg,1,tr,0.32726118609400023
+Personal external test,CLIP,positive_002.jpg,1,tr,0.5252387576081312
+Personal external test,CLIP,positive_003.jpg,1,tr,0.990037014586105
+Personal external test,CLIP,positive_004.jpg,1,tr,0.9971951772855576
+Personal external test,CLIP,positive_005.jpg,1,tr,0.5302857760272636
+Personal external test,CLIP,positive_006.jpg,1,tr,0.8896939905721558
+Personal external test,CLIP,positive_007.jpg,1,tr,0.5181504608232728
+Personal external test,CLIP,positive_008.jpg,1,tr,0.830614890797548
+Personal external test,CLIP,positive_009.jpg,1,tr,0.9309907699719403
+Personal external test,CLIP,positive_010.jpg,1,tr,0.9532784544675024
+Personal external test,CLIP,positive_011.jpg,1,tr,0.9995018190366205
+Personal external test,CLIP,positive_012.jpg,1,tr,0.9999887451381329
+Personal external test,CLIP,positive_013.jpg,1,tr,0.9945044368311241
+Personal external test,CLIP,positive_014.jpg,1,tr,0.604512368474247
+Personal external test,CLIP,positive_015.jpg,1,tr,0.9688559216618179
+Personal external test,CLIP,positive_016.jpg,1,tr,0.9938836882109523
+Personal external test,CLIP,positive_017.jpg,1,tr,0.9360426981503478
+Personal external test,CLIP,positive_018.jpg,1,tr,0.019286138418129022
+Personal external test,CLIP,positive_019.jpg,1,tr,0.999520330128213
+Personal external test,CLIP,positive_020.jpg,1,tr,0.9999808587381611
+Personal external test,CLIP,positive_021.jpg,1,tr,0.9947556489506686
+Personal external test,CLIP,positive_022.jpg,1,tr,0.9868144741409374
+Personal external test,CLIP,positive_023.jpg,1,tr,0.9999986196944354
+Personal external test,CLIP,positive_024.jpg,1,tr,0.8219010937459308
+Personal external test,CLIP,positive_025.jpg,1,tr,0.9337051212019712
+Personal external test,CLIP,positive_026.jpg,1,tr,0.569361095053513
+Personal external test,CLIP,positive_027.jpg,1,tr,0.9509842289684713
+Personal external test,CLIP,positive_028.jpg,1,tr,0.70518510267331
+Personal external test,CLIP,positive_029.jpg,1,tr,0.016181496593672844
+Personal external test,CLIP,positive_030.jpg,1,tr,0.28771894689443855
+Personal external test,CLIP,positive_031.jpg,1,tr,0.9992660358600303
+Personal external test,CLIP,positive_032.jpg,1,tr,0.638334895413605
+Personal external test,CLIP,positive_033.jpg,1,tr,0.989171567234429
+Personal external test,CLIP,positive_034.jpg,1,tr,0.9784154533966098
+Personal external test,CLIP,positive_035.jpg,1,tr,0.2711756553678449
+Personal external test,CLIP,positive_036.jpg,1,tr,0.830000989985011
+Personal external test,CLIP,positive_037.jpg,1,tr,0.9553774069675343
+Personal external test,CLIP,positive_038.jpg,1,tr,0.6469362388774351
+Personal external test,CLIP,positive_039.jpg,1,tr,0.873587736444081
+Personal external test,CLIP,positive_040.jpg,1,tr,0.9929075240179589
+Personal external test,CLIP,positive_041.jpg,1,tr,0.9633184018905916
+Personal external test,CLIP,positive_042.jpg,1,tr,0.7950929346874775
+Personal external test,CLIP,positive_043.jpg,1,tr,0.39142077577115497
+Personal external test,CLIP,positive_044.jpg,1,tr,0.8593161181582184
+Personal external test,CLIP,positive_045.jpg,1,tr,0.685235330405998
+Personal external test,CLIP,positive_046.jpg,1,tr,0.45117302343530086
+Personal external test,CLIP,positive_047.jpg,1,tr,0.5420023572168995
+Personal external test,CLIP,positive_048.jpg,1,tr,0.9473046377957595
+Personal external test,CLIP,positive_049.jpg,1,tr,0.9968901257598818
+Personal external test,CLIP,positive_050.jpg,1,tr,0.9487227769968691
+Personal external test,CLIP,positive_051.jpg,1,tr,0.013007378619140274
+Personal external test,CLIP,positive_052.jpg,1,tr,0.6141684432989103
+Personal external test,CLIP,positive_053.jpg,1,tr,0.08446446565271318
+Personal external test,CLIP,positive_054.jpg,1,tr,0.11724698476928089
+Personal external test,CLIP,positive_055.jpg,1,tr,0.07633247744619517
+Personal external test,CLIP,positive_056.jpg,1,tr,0.23315670616067283
+Personal external test,CLIP,positive_057.jpg,1,tr,0.73509188308934
+Personal external test,CLIP,positive_058.jpg,1,tr,0.8313201841440395
+Personal external test,CLIP,positive_059.jpg,1,tr,0.9205220436088298
+Personal external test,CLIP,positive_060.jpg,1,tr,0.17004471290377898
+Personal external test,CLIP,positive_061.jpg,1,tr,0.005380738215036817
+Personal external test,CLIP,positive_062.jpg,1,tr,0.9890228553280512
+Personal external test,CLIP,negative_001.jpg,0,bl,0.6550726892205435
+Personal external test,CLIP,negative_002.jpg,0,bl,0.9451307434694257
+Personal external test,CLIP,negative_003.jpg,0,bl,0.5343397701746877
+Personal external test,CLIP,negative_004.jpg,0,bl,0.9820716843819072
+Personal external test,CLIP,negative_005.jpg,0,bl,0.8369515167976903
+Personal external test,CLIP,negative_006.jpg,0,bl,0.9594002352054577
+Personal external test,CLIP,negative_007.jpg,0,bl,0.9998285271927172
+Personal external test,CLIP,negative_008.jpg,0,bl,0.9142446951905552
+Personal external test,CLIP,negative_009.jpg,0,bl,0.3019034527323791
+Personal external test,CLIP,negative_010.jpg,0,bl,0.8426088879973492
+Personal external test,CLIP,negative_011.jpg,0,bl,0.7839282773368321
+Personal external test,CLIP,negative_012.jpg,0,bl,0.6079276934374623
+Personal external test,CLIP,negative_013.jpg,0,bl,0.748875230870918
+Personal external test,CLIP,negative_014.jpg,0,bl,0.7614891714941718
+Personal external test,CLIP,negative_015.jpg,0,bl,0.2105151301420162
+Personal external test,CLIP,negative_016.jpg,0,bl,0.8156249557804962
+Personal external test,CLIP,negative_017.jpg,0,bl,0.7826257714984768
+Personal external test,CLIP,negative_018.jpg,0,bl,0.9555898661900725
+Personal external test,CLIP,negative_019.jpg,0,bl,0.48354509601045964
+Personal external test,CLIP,negative_020.jpg,0,bl,0.10847863974906576
+Personal external test,CLIP,negative_021.jpg,0,bl,0.2826754094956767
+Personal external test,CLIP,negative_022.jpg,0,bl,0.32601277343500956
+Personal external test,CLIP,negative_023.jpg,0,bl,0.7439490101127663
+Personal external test,CLIP,negative_024.jpg,0,bl,0.4767808220048492
+Personal external test,CLIP,negative_025.jpg,0,bl,0.14052388535931915
+Personal external test,CLIP,negative_026.jpg,0,bl,0.3759993409848952
+Personal external test,CLIP,negative_027.jpg,0,bl,0.37948950281906646
+Personal external test,CLIP,negative_028.jpg,0,bl,0.2715397134025304
+Personal external test,CLIP,negative_029.jpg,0,bl,0.4193320496168263
+Personal external test,CLIP,negative_030.jpg,0,bl,0.022292622483869012
+Personal external test,CLIP,negative_031.jpg,0,bl,0.9799273135157978
+Personal external test,CLIP,negative_032.jpg,0,bl,0.604550844309976
+Personal external test,CLIP,negative_033.jpg,0,bl,0.16068105809763597
+Personal external test,CLIP,negative_034.jpg,0,bl,0.002301898372224243
+Personal external test,CLIP,negative_035.jpg,0,bl,0.819218489404589
+Personal external test,CLIP,negative_036.jpg,0,bl,0.6427794090453303
+Personal external test,CLIP,negative_037.jpg,0,bl,0.196509839227184
+Personal external test,CLIP,negative_038.jpg,0,bl,0.6228143690307009
+Personal external test,CLIP,negative_039.jpg,0,bl,0.5770584581302911
+Personal external test,CLIP,negative_040.jpg,0,bl,0.39489599327636776
+Personal external test,CLIP,negative_041.jpg,0,bl,0.06320348190494228
+Personal external test,CLIP,negative_042.jpg,0,bl,0.125022358943173
+Personal external test,CLIP,negative_043.jpg,0,bl,0.9921948781360164
+Personal external test,CLIP,negative_044.jpg,0,bl,0.004959189634020321
+Personal external test,CLIP,negative_045.jpg,0,bl,0.0028305024431730056
+Personal external test,CLIP,positive_001.jpg,1,bl,0.9942009701555484
+Personal external test,CLIP,positive_002.jpg,1,bl,0.8870444477311733
+Personal external test,CLIP,positive_003.jpg,1,bl,0.9997389630717238
+Personal external test,CLIP,positive_004.jpg,1,bl,0.9975432980516684
+Personal external test,CLIP,positive_005.jpg,1,bl,0.925272194315141
+Personal external test,CLIP,positive_006.jpg,1,bl,0.9793833499374135
+Personal external test,CLIP,positive_007.jpg,1,bl,0.9871419181032426
+Personal external test,CLIP,positive_008.jpg,1,bl,0.8745985973771239
+Personal external test,CLIP,positive_009.jpg,1,bl,0.7801163671211964
+Personal external test,CLIP,positive_010.jpg,1,bl,0.9938073563038681
+Personal external test,CLIP,positive_011.jpg,1,bl,0.9834113242329557
+Personal external test,CLIP,positive_012.jpg,1,bl,0.9993630489586188
+Personal external test,CLIP,positive_013.jpg,1,bl,0.9697706647695623
+Personal external test,CLIP,positive_014.jpg,1,bl,0.07669775087711068
+Personal external test,CLIP,positive_015.jpg,1,bl,0.9932197360813522
+Personal external test,CLIP,positive_016.jpg,1,bl,0.9931292734445615
+Personal external test,CLIP,positive_017.jpg,1,bl,0.007663140645144048
+Personal external test,CLIP,positive_018.jpg,1,bl,0.7285979876810236
+Personal external test,CLIP,positive_019.jpg,1,bl,0.9994639055445625
+Personal external test,CLIP,positive_020.jpg,1,bl,0.9994467314856798
+Personal external test,CLIP,positive_021.jpg,1,bl,0.7011177521437046
+Personal external test,CLIP,positive_022.jpg,1,bl,0.9999778292516062
+Personal external test,CLIP,positive_023.jpg,1,bl,0.9995645964444967
+Personal external test,CLIP,positive_024.jpg,1,bl,0.9960173950370992
+Personal external test,CLIP,positive_025.jpg,1,bl,0.8543289106532724
+Personal external test,CLIP,positive_026.jpg,1,bl,0.9692924711797729
+Personal external test,CLIP,positive_027.jpg,1,bl,0.9874162482960719
+Personal external test,CLIP,positive_028.jpg,1,bl,0.3167720901717444
+Personal external test,CLIP,positive_029.jpg,1,bl,0.9637259253260668
+Personal external test,CLIP,positive_030.jpg,1,bl,0.773727190912256
+Personal external test,CLIP,positive_031.jpg,1,bl,0.8739202052692698
+Personal external test,CLIP,positive_032.jpg,1,bl,0.9736845004297835
+Personal external test,CLIP,positive_033.jpg,1,bl,0.9773469028699313
+Personal external test,CLIP,positive_034.jpg,1,bl,0.9999092139727932
+Personal external test,CLIP,positive_035.jpg,1,bl,0.9216660427610822
+Personal external test,CLIP,positive_036.jpg,1,bl,0.9719888375977112
+Personal external test,CLIP,positive_037.jpg,1,bl,0.9983708045931449
+Personal external test,CLIP,positive_038.jpg,1,bl,0.8913493625049767
+Personal external test,CLIP,positive_039.jpg,1,bl,0.9760958787667892
+Personal external test,CLIP,positive_040.jpg,1,bl,0.864915641932861
+Personal external test,CLIP,positive_041.jpg,1,bl,0.9830882887826535
+Personal external test,CLIP,positive_042.jpg,1,bl,0.23349682130977809
+Personal external test,CLIP,positive_043.jpg,1,bl,0.9992333284240318
+Personal external test,CLIP,positive_044.jpg,1,bl,0.4445199831778335
+Personal external test,CLIP,positive_045.jpg,1,bl,0.9214594059859162
+Personal external test,CLIP,positive_046.jpg,1,bl,0.9780170106089409
+Personal external test,CLIP,positive_047.jpg,1,bl,0.12812549200403298
+Personal external test,CLIP,positive_048.jpg,1,bl,0.9971405410894326
+Personal external test,CLIP,positive_049.jpg,1,bl,0.4857914672290701
+Personal external test,CLIP,positive_050.jpg,1,bl,0.9355032401105268
+Personal external test,CLIP,positive_051.jpg,1,bl,0.12769364486322832
+Personal external test,CLIP,positive_052.jpg,1,bl,0.665669786377971
+Personal external test,CLIP,positive_053.jpg,1,bl,0.6917029019439737
+Personal external test,CLIP,positive_054.jpg,1,bl,0.919058924914614
+Personal external test,CLIP,positive_055.jpg,1,bl,0.6910667506614742
+Personal external test,CLIP,positive_056.jpg,1,bl,0.6570813432090825
+Personal external test,CLIP,positive_057.jpg,1,bl,0.9792109732901719
+Personal external test,CLIP,positive_058.jpg,1,bl,0.9255323896086355
+Personal external test,CLIP,positive_059.jpg,1,bl,0.9780981532072958
+Personal external test,CLIP,positive_060.jpg,1,bl,0.7790205428120279
+Personal external test,CLIP,positive_061.jpg,1,bl,0.46147997403835456
+Personal external test,CLIP,positive_062.jpg,1,bl,0.9961595157252978
+Personal external test,CLIP,negative_001.jpg,0,br,0.9775630296023762
+Personal external test,CLIP,negative_002.jpg,0,br,0.9969188550174977
+Personal external test,CLIP,negative_003.jpg,0,br,0.35816885429684814
+Personal external test,CLIP,negative_004.jpg,0,br,0.9467278951700494
+Personal external test,CLIP,negative_005.jpg,0,br,0.7955533832006251
+Personal external test,CLIP,negative_006.jpg,0,br,0.993372611284903
+Personal external test,CLIP,negative_007.jpg,0,br,0.9939758211735171
+Personal external test,CLIP,negative_008.jpg,0,br,0.9661245059900514
+Personal external test,CLIP,negative_009.jpg,0,br,0.5766583731279946
+Personal external test,CLIP,negative_010.jpg,0,br,0.9908616933522216
+Personal external test,CLIP,negative_011.jpg,0,br,0.8205092399187365
+Personal external test,CLIP,negative_012.jpg,0,br,0.3376819130585622
+Personal external test,CLIP,negative_013.jpg,0,br,0.5802796283647004
+Personal external test,CLIP,negative_014.jpg,0,br,0.9166942834182794
+Personal external test,CLIP,negative_015.jpg,0,br,0.12707217831127146
+Personal external test,CLIP,negative_016.jpg,0,br,0.5879169720816082
+Personal external test,CLIP,negative_017.jpg,0,br,0.6591501139782246
+Personal external test,CLIP,negative_018.jpg,0,br,0.6610877915246296
+Personal external test,CLIP,negative_019.jpg,0,br,0.8169434184059686
+Personal external test,CLIP,negative_020.jpg,0,br,0.9714112523956479
+Personal external test,CLIP,negative_021.jpg,0,br,0.7414481970127818
+Personal external test,CLIP,negative_022.jpg,0,br,0.6052176644244254
+Personal external test,CLIP,negative_023.jpg,0,br,0.23006824146484592
+Personal external test,CLIP,negative_024.jpg,0,br,0.22922408945190287
+Personal external test,CLIP,negative_025.jpg,0,br,0.39905680497825186
+Personal external test,CLIP,negative_026.jpg,0,br,0.4329444219320468
+Personal external test,CLIP,negative_027.jpg,0,br,0.16118290944871186
+Personal external test,CLIP,negative_028.jpg,0,br,0.8781505463329653
+Personal external test,CLIP,negative_029.jpg,0,br,0.10267725895280472
+Personal external test,CLIP,negative_030.jpg,0,br,0.5219032484266708
+Personal external test,CLIP,negative_031.jpg,0,br,0.9898965297413052
+Personal external test,CLIP,negative_032.jpg,0,br,0.41553375553239624
+Personal external test,CLIP,negative_033.jpg,0,br,0.6700750054021339
+Personal external test,CLIP,negative_034.jpg,0,br,0.020412180418985352
+Personal external test,CLIP,negative_035.jpg,0,br,0.9808779916389246
+Personal external test,CLIP,negative_036.jpg,0,br,0.959998997404263
+Personal external test,CLIP,negative_037.jpg,0,br,0.4173440658894321
+Personal external test,CLIP,negative_038.jpg,0,br,0.06838368203033009
+Personal external test,CLIP,negative_039.jpg,0,br,0.3992440528625198
+Personal external test,CLIP,negative_040.jpg,0,br,0.13297950216648277
+Personal external test,CLIP,negative_041.jpg,0,br,0.15181062551439084
+Personal external test,CLIP,negative_042.jpg,0,br,0.041054397057637665
+Personal external test,CLIP,negative_043.jpg,0,br,0.981038793770957
+Personal external test,CLIP,negative_044.jpg,0,br,0.02446145877547683
+Personal external test,CLIP,negative_045.jpg,0,br,0.02449701198761954
+Personal external test,CLIP,positive_001.jpg,1,br,0.9806109057421746
+Personal external test,CLIP,positive_002.jpg,1,br,0.9965619405808377
+Personal external test,CLIP,positive_003.jpg,1,br,0.9974592607844145
+Personal external test,CLIP,positive_004.jpg,1,br,0.9064408833483033
+Personal external test,CLIP,positive_005.jpg,1,br,0.7189882142754183
+Personal external test,CLIP,positive_006.jpg,1,br,0.9944837454671173
+Personal external test,CLIP,positive_007.jpg,1,br,0.9868998380719718
+Personal external test,CLIP,positive_008.jpg,1,br,0.964276283538689
+Personal external test,CLIP,positive_009.jpg,1,br,0.977838501285647
+Personal external test,CLIP,positive_010.jpg,1,br,0.9887494852848383
+Personal external test,CLIP,positive_011.jpg,1,br,0.9977738572879433
+Personal external test,CLIP,positive_012.jpg,1,br,0.9999245758289554
+Personal external test,CLIP,positive_013.jpg,1,br,0.8979110046948268
+Personal external test,CLIP,positive_014.jpg,1,br,0.02307424306776896
+Personal external test,CLIP,positive_015.jpg,1,br,0.9869107450579688
+Personal external test,CLIP,positive_016.jpg,1,br,0.7313486565816009
+Personal external test,CLIP,positive_017.jpg,1,br,0.9869171074913119
+Personal external test,CLIP,positive_018.jpg,1,br,0.21742626763945944
+Personal external test,CLIP,positive_019.jpg,1,br,0.9999276258024198
+Personal external test,CLIP,positive_020.jpg,1,br,0.9309182611297787
+Personal external test,CLIP,positive_021.jpg,1,br,0.9244271135186038
+Personal external test,CLIP,positive_022.jpg,1,br,0.9996592684863972
+Personal external test,CLIP,positive_023.jpg,1,br,0.999994252325248
+Personal external test,CLIP,positive_024.jpg,1,br,0.3942679437383056
+Personal external test,CLIP,positive_025.jpg,1,br,0.917013735777736
+Personal external test,CLIP,positive_026.jpg,1,br,0.9950129599050423
+Personal external test,CLIP,positive_027.jpg,1,br,0.9937435223560239
+Personal external test,CLIP,positive_028.jpg,1,br,0.5708543681506063
+Personal external test,CLIP,positive_029.jpg,1,br,0.5351854607292105
+Personal external test,CLIP,positive_030.jpg,1,br,0.9269543498699588
+Personal external test,CLIP,positive_031.jpg,1,br,0.9866944408082301
+Personal external test,CLIP,positive_032.jpg,1,br,0.9444677838835965
+Personal external test,CLIP,positive_033.jpg,1,br,0.48698086356237336
+Personal external test,CLIP,positive_034.jpg,1,br,0.9999507206222907
+Personal external test,CLIP,positive_035.jpg,1,br,0.9157949464560898
+Personal external test,CLIP,positive_036.jpg,1,br,0.7412445713476571
+Personal external test,CLIP,positive_037.jpg,1,br,0.9407065519230504
+Personal external test,CLIP,positive_038.jpg,1,br,0.6996511088169517
+Personal external test,CLIP,positive_039.jpg,1,br,0.9369906196433011
+Personal external test,CLIP,positive_040.jpg,1,br,0.9993880495843785
+Personal external test,CLIP,positive_041.jpg,1,br,0.9200801819869149
+Personal external test,CLIP,positive_042.jpg,1,br,0.6050696697263064
+Personal external test,CLIP,positive_043.jpg,1,br,0.9822899179073101
+Personal external test,CLIP,positive_044.jpg,1,br,0.5558402624546064
+Personal external test,CLIP,positive_045.jpg,1,br,0.888398152419619
+Personal external test,CLIP,positive_046.jpg,1,br,0.6147163894362963
+Personal external test,CLIP,positive_047.jpg,1,br,0.7702576217136173
+Personal external test,CLIP,positive_048.jpg,1,br,0.8456381703807291
+Personal external test,CLIP,positive_049.jpg,1,br,0.9637300202484339
+Personal external test,CLIP,positive_050.jpg,1,br,0.9552923816758694
+Personal external test,CLIP,positive_051.jpg,1,br,0.3112173079363638
+Personal external test,CLIP,positive_052.jpg,1,br,0.6359237026605069
+Personal external test,CLIP,positive_053.jpg,1,br,0.3957217440552171
+Personal external test,CLIP,positive_054.jpg,1,br,0.9527585589765518
+Personal external test,CLIP,positive_055.jpg,1,br,0.1853714684070602
+Personal external test,CLIP,positive_056.jpg,1,br,0.42218828845552125
+Personal external test,CLIP,positive_057.jpg,1,br,0.6256973973876836
+Personal external test,CLIP,positive_058.jpg,1,br,0.9619292485398093
+Personal external test,CLIP,positive_059.jpg,1,br,0.9967144366845071
+Personal external test,CLIP,positive_060.jpg,1,br,0.9948800456230397
+Personal external test,CLIP,positive_061.jpg,1,br,0.2781855972051484
+Personal external test,CLIP,positive_062.jpg,1,br,0.991912654176097
+ImageNet test,DINOv2,ILSVRC2012_val_00002532.JPEG,1,center,0.4150138963629749
+ImageNet test,DINOv2,ILSVRC2012_val_00003336.JPEG,1,center,0.9408026544348
+ImageNet test,DINOv2,ILSVRC2012_val_00004087.JPEG,0,center,0.009743880013127426
+ImageNet test,DINOv2,ILSVRC2012_val_00004470.JPEG,0,center,0.03123128873189447
+ImageNet test,DINOv2,ILSVRC2012_val_00006408.JPEG,1,center,0.9961816899374734
+ImageNet test,DINOv2,ILSVRC2012_val_00007042.JPEG,0,center,0.1626230351872779
+ImageNet test,DINOv2,ILSVRC2012_val_00008040.JPEG,1,center,0.9023317804551297
+ImageNet test,DINOv2,ILSVRC2012_val_00010068.JPEG,1,center,0.9956269947544747
+ImageNet test,DINOv2,ILSVRC2012_val_00011162.JPEG,1,center,0.998986837954638
+ImageNet test,DINOv2,ILSVRC2012_val_00011562.JPEG,1,center,0.9492920921898805
+ImageNet test,DINOv2,ILSVRC2012_val_00013282.JPEG,0,center,0.006427811294413608
+ImageNet test,DINOv2,ILSVRC2012_val_00016501.JPEG,1,center,0.9506189603037235
+ImageNet test,DINOv2,ILSVRC2012_val_00017530.JPEG,1,center,0.6569868069326978
+ImageNet test,DINOv2,ILSVRC2012_val_00019419.JPEG,1,center,0.990421565781742
+ImageNet test,DINOv2,ILSVRC2012_val_00021502.JPEG,1,center,0.9813404922868363
+ImageNet test,DINOv2,ILSVRC2012_val_00024591.JPEG,0,center,0.01273040032876385
+ImageNet test,DINOv2,ILSVRC2012_val_00025402.JPEG,1,center,0.9996341488410269
+ImageNet test,DINOv2,ILSVRC2012_val_00029132.JPEG,1,center,0.9973094047858654
+ImageNet test,DINOv2,ILSVRC2012_val_00029218.JPEG,1,center,0.8524170360217593
+ImageNet test,DINOv2,ILSVRC2012_val_00030220.JPEG,0,center,0.027888512222009113
+ImageNet test,DINOv2,ILSVRC2012_val_00032836.JPEG,1,center,0.9797994380558983
+ImageNet test,DINOv2,ILSVRC2012_val_00043298.JPEG,0,center,0.23757961166997132
+ImageNet test,DINOv2,ILSVRC2012_val_00043588.JPEG,1,center,0.9932166263809582
+ImageNet test,DINOv2,ILSVRC2012_val_00045805.JPEG,0,center,0.06035423988673088
+ImageNet test,DINOv2,ILSVRC2012_val_00047843.JPEG,0,center,0.007438196691890107
+ImageNet test,DINOv2,n03042490_10099_n03042490.JPEG,1,center,0.9889154729664691
+ImageNet test,DINOv2,n03042490_10106_n03042490.JPEG,1,center,0.9957946519930873
+ImageNet test,DINOv2,n03042490_10241_n03042490.JPEG,1,center,0.987289702244607
+ImageNet test,DINOv2,n03042490_10793_n03042490.JPEG,1,center,0.9905828023092248
+ImageNet test,DINOv2,n03042490_10808_n03042490.JPEG,1,center,0.9950302710136973
+ImageNet test,DINOv2,n03042490_10824_n03042490.JPEG,1,center,0.9565965641544963
+ImageNet test,DINOv2,n03042490_1095_n03042490.JPEG,1,center,0.9891839032902289
+ImageNet test,DINOv2,n03042490_11002_n03042490.JPEG,1,center,0.7481801547352152
+ImageNet test,DINOv2,n03042490_11045_n03042490.JPEG,1,center,0.9918098128363756
+ImageNet test,DINOv2,n03042490_11274_n03042490.JPEG,1,center,0.9993502164910893
+ImageNet test,DINOv2,n03042490_1140_n03042490.JPEG,1,center,0.999285835575762
+ImageNet test,DINOv2,n03042490_1143_n03042490.JPEG,1,center,0.9985873011096179
+ImageNet test,DINOv2,n03042490_11573_n03042490.JPEG,1,center,0.9651127150589331
+ImageNet test,DINOv2,n03042490_12222_n03042490.JPEG,1,center,0.9897060891912682
+ImageNet test,DINOv2,n03042490_1223_n03042490.JPEG,1,center,0.9231866566326898
+ImageNet test,DINOv2,n03042490_12281_n03042490.JPEG,1,center,0.9993791854562973
+ImageNet test,DINOv2,n03042490_12649_n03042490.JPEG,1,center,0.9800565285154529
+ImageNet test,DINOv2,n03042490_12765_n03042490.JPEG,1,center,0.9720128426473025
+ImageNet test,DINOv2,n03042490_13114_n03042490.JPEG,1,center,0.7580113441336299
+ImageNet test,DINOv2,n03042490_13126_n03042490.JPEG,1,center,0.9993908270177269
+ImageNet test,DINOv2,n03042490_1319_n03042490.JPEG,1,center,0.5381071358245045
+ImageNet test,DINOv2,n03042490_13454_n03042490.JPEG,1,center,0.36439113020522007
+ImageNet test,DINOv2,n03042490_13611_n03042490.JPEG,1,center,0.9880135562313773
+ImageNet test,DINOv2,n03042490_1368_n03042490.JPEG,1,center,0.9976153204097458
+ImageNet test,DINOv2,n03042490_13758_n03042490.JPEG,1,center,0.9918120547360253
+ImageNet test,DINOv2,n03042490_1379_n03042490.JPEG,1,center,0.9659984849060197
+ImageNet test,DINOv2,n03042490_1392_n03042490.JPEG,1,center,0.9907224614697643
+ImageNet test,DINOv2,n03042490_13959_n03042490.JPEG,1,center,0.9984465958850606
+ImageNet test,DINOv2,n03042490_1413_n03042490.JPEG,1,center,0.9845261421917901
+ImageNet test,DINOv2,n03042490_14432_n03042490.JPEG,1,center,0.9877124260391733
+ImageNet test,DINOv2,n03042490_14501_n03042490.JPEG,1,center,0.9926193991204039
+ImageNet test,DINOv2,n03042490_14947_n03042490.JPEG,1,center,0.8117927668050164
+ImageNet test,DINOv2,n03042490_1536_n03042490.JPEG,1,center,0.8267070424994115
+ImageNet test,DINOv2,n03042490_15555_n03042490.JPEG,1,center,0.9869350941951403
+ImageNet test,DINOv2,n03042490_1558_n03042490.JPEG,1,center,0.024316973527296528
+ImageNet test,DINOv2,n03042490_15652_n03042490.JPEG,1,center,0.9670332706814245
+ImageNet test,DINOv2,n03042490_15685_n03042490.JPEG,1,center,0.9864301936613005
+ImageNet test,DINOv2,n03042490_15719_n03042490.JPEG,1,center,0.9334937617233535
+ImageNet test,DINOv2,n03042490_1602_n03042490.JPEG,1,center,0.998029869303715
+ImageNet test,DINOv2,n03042490_1673_n03042490.JPEG,1,center,0.4074340889111562
+ImageNet test,DINOv2,n03042490_1678_n03042490.JPEG,1,center,0.9987203341898042
+ImageNet test,DINOv2,n03042490_1726_n03042490.JPEG,1,center,0.9869632252292069
+ImageNet test,DINOv2,n03042490_1880_n03042490.JPEG,1,center,0.9962546529089225
+ImageNet test,DINOv2,n03042490_1974_n03042490.JPEG,1,center,0.9396794870913124
+ImageNet test,DINOv2,n03042490_2027_n03042490.JPEG,1,center,0.9931244100628495
+ImageNet test,DINOv2,n03042490_2061_n03042490.JPEG,1,center,0.9908753617370655
+ImageNet test,DINOv2,n03042490_2073_n03042490.JPEG,1,center,0.9926949896586515
+ImageNet test,DINOv2,n03042490_2171_n03042490.JPEG,1,center,0.9721008631346776
+ImageNet test,DINOv2,n03042490_2196_n03042490.JPEG,1,center,0.9691650946498808
+ImageNet test,DINOv2,n03042490_2202_n03042490.JPEG,1,center,0.981603094488845
+ImageNet test,DINOv2,n03042490_243_n03042490.JPEG,1,center,0.9899411854441242
+ImageNet test,DINOv2,n03042490_2479_n03042490.JPEG,1,center,0.9982217080395775
+ImageNet test,DINOv2,n03042490_2554_n03042490.JPEG,1,center,0.912911833838533
+ImageNet test,DINOv2,n03042490_2958_n03042490.JPEG,1,center,0.9978880827273474
+ImageNet test,DINOv2,n03042490_3041_n03042490.JPEG,1,center,0.9945202439032678
+ImageNet test,DINOv2,n03042490_3077_n03042490.JPEG,1,center,0.9759566118189279
+ImageNet test,DINOv2,n03042490_3152_n03042490.JPEG,1,center,0.9945500198782397
+ImageNet test,DINOv2,n03042490_3165_n03042490.JPEG,1,center,0.9800374001740276
+ImageNet test,DINOv2,n03042490_3255_n03042490.JPEG,1,center,0.9989597872161268
+ImageNet test,DINOv2,n03042490_3274_n03042490.JPEG,1,center,0.9917389751851899
+ImageNet test,DINOv2,n03042490_3294_n03042490.JPEG,1,center,0.9951066460703698
+ImageNet test,DINOv2,n03042490_3432_n03042490.JPEG,1,center,0.9782876774155886
+ImageNet test,DINOv2,n03042490_3546_n03042490.JPEG,1,center,0.9707930790276854
+ImageNet test,DINOv2,n03042490_3556_n03042490.JPEG,1,center,0.9711614498691719
+ImageNet test,DINOv2,n03042490_3634_n03042490.JPEG,1,center,0.9871321268138105
+ImageNet test,DINOv2,n03042490_3750_n03042490.JPEG,1,center,0.9936427210837921
+ImageNet test,DINOv2,n03042490_3781_n03042490.JPEG,1,center,0.9987159131635492
+ImageNet test,DINOv2,n03042490_37_n03042490.JPEG,1,center,0.9909177740552252
+ImageNet test,DINOv2,n03042490_3863_n03042490.JPEG,1,center,0.9278900115233778
+ImageNet test,DINOv2,n03042490_3953_n03042490.JPEG,1,center,0.3599171783019195
+ImageNet test,DINOv2,n03042490_4044_n03042490.JPEG,1,center,0.7214779228524648
+ImageNet test,DINOv2,n03042490_4084_n03042490.JPEG,1,center,0.9864952461957264
+ImageNet test,DINOv2,n03042490_416_n03042490.JPEG,1,center,0.998432716294236
+ImageNet test,DINOv2,n03042490_4346_n03042490.JPEG,1,center,0.883057210036081
+ImageNet test,DINOv2,n03042490_4448_n03042490.JPEG,1,center,0.9833099902446528
+ImageNet test,DINOv2,n03042490_4520_n03042490.JPEG,1,center,0.9864978317162811
+ImageNet test,DINOv2,n03042490_4691_n03042490.JPEG,1,center,0.995865524589003
+ImageNet test,DINOv2,n03042490_4783_n03042490.JPEG,1,center,0.9980446212247573
+ImageNet test,DINOv2,n03042490_4784_n03042490.JPEG,1,center,0.9842704656957978
+ImageNet test,DINOv2,n03042490_5072_n03042490.JPEG,1,center,0.9964782567949964
+ImageNet test,DINOv2,n03042490_5231_n03042490.JPEG,1,center,0.9994281678734109
+ImageNet test,DINOv2,n03042490_5439_n03042490.JPEG,1,center,0.994859192677035
+ImageNet test,DINOv2,n03042490_5540_n03042490.JPEG,1,center,0.7629603135325354
+ImageNet test,DINOv2,n03042490_5543_n03042490.JPEG,1,center,0.7589498149919457
+ImageNet test,DINOv2,n03042490_5805_n03042490.JPEG,1,center,0.9216423062973583
+ImageNet test,DINOv2,n03042490_5869_n03042490.JPEG,1,center,0.9950497024519677
+ImageNet test,DINOv2,n03042490_5928_n03042490.JPEG,1,center,0.9925627794578058
+ImageNet test,DINOv2,n03042490_5993_n03042490.JPEG,1,center,0.7961335620255703
+ImageNet test,DINOv2,n03042490_6135_n03042490.JPEG,1,center,0.9996541797662432
+ImageNet test,DINOv2,n03042490_6388_n03042490.JPEG,1,center,0.9888107551900724
+ImageNet test,DINOv2,n03042490_6434_n03042490.JPEG,1,center,0.3555262962029704
+ImageNet test,DINOv2,n03042490_6450_n03042490.JPEG,1,center,0.93497849722047
+ImageNet test,DINOv2,n03042490_6479_n03042490.JPEG,1,center,0.9586419531302081
+ImageNet test,DINOv2,n03042490_663_n03042490.JPEG,1,center,0.9921132172845539
+ImageNet test,DINOv2,n03042490_673_n03042490.JPEG,1,center,0.9865269971450392
+ImageNet test,DINOv2,n03042490_683_n03042490.JPEG,1,center,0.9998578619154833
+ImageNet test,DINOv2,n03042490_6874_n03042490.JPEG,1,center,0.9932998545962034
+ImageNet test,DINOv2,n03042490_7025_n03042490.JPEG,1,center,0.895401869600481
+ImageNet test,DINOv2,n03042490_7027_n03042490.JPEG,1,center,0.9703020834626858
+ImageNet test,DINOv2,n03042490_7079_n03042490.JPEG,1,center,0.9953754731803575
+ImageNet test,DINOv2,n03042490_7200_n03042490.JPEG,1,center,0.9801533054611998
+ImageNet test,DINOv2,n03042490_724_n03042490.JPEG,1,center,0.9947043741058009
+ImageNet test,DINOv2,n03042490_7569_n03042490.JPEG,1,center,0.9864496597841875
+ImageNet test,DINOv2,n03042490_7581_n03042490.JPEG,1,center,0.9899648681916148
+ImageNet test,DINOv2,n03042490_7583_n03042490.JPEG,1,center,0.9826242697477416
+ImageNet test,DINOv2,n03042490_7851_n03042490.JPEG,1,center,0.9959971318571295
+ImageNet test,DINOv2,n03042490_793_n03042490.JPEG,1,center,0.9826304506176325
+ImageNet test,DINOv2,n03042490_8072_n03042490.JPEG,1,center,0.9993428059885887
+ImageNet test,DINOv2,n03042490_8114_n03042490.JPEG,1,center,0.9990927702576893
+ImageNet test,DINOv2,n03042490_8127_n03042490.JPEG,1,center,0.9991034200621439
+ImageNet test,DINOv2,n03042490_8196_n03042490.JPEG,1,center,0.9876281633042836
+ImageNet test,DINOv2,n03042490_8228_n03042490.JPEG,1,center,0.9923281188830388
+ImageNet test,DINOv2,n03042490_8255_n03042490.JPEG,1,center,0.9978415525995497
+ImageNet test,DINOv2,n03042490_8405_n03042490.JPEG,1,center,0.9984063985950912
+ImageNet test,DINOv2,n03042490_8461_n03042490.JPEG,1,center,0.9921184889058215
+ImageNet test,DINOv2,n03042490_850_n03042490.JPEG,1,center,0.9898835231621345
+ImageNet test,DINOv2,n03042490_8523_n03042490.JPEG,1,center,0.11275748254358267
+ImageNet test,DINOv2,n03042490_858_n03042490.JPEG,1,center,0.9039578792902424
+ImageNet test,DINOv2,n03042490_8636_n03042490.JPEG,1,center,0.9821773203206702
+ImageNet test,DINOv2,n03042490_8690_n03042490.JPEG,1,center,0.7572313362746218
+ImageNet test,DINOv2,n03042490_8740_n03042490.JPEG,1,center,0.965151799097323
+ImageNet test,DINOv2,n03042490_8767_n03042490.JPEG,1,center,0.7790067723620991
+ImageNet test,DINOv2,n03042490_8840_n03042490.JPEG,1,center,0.9738320593406908
+ImageNet test,DINOv2,n03042490_9051_n03042490.JPEG,1,center,0.9826745101048538
+ImageNet test,DINOv2,n03042490_963_n03042490.JPEG,1,center,0.9589851328317199
+ImageNet test,DINOv2,n03042490_973_n03042490.JPEG,1,center,0.9742233335523469
+ImageNet test,DINOv2,n03042490_9886_n03042490.JPEG,1,center,0.9923562407409396
+ImageNet test,DINOv2,n03042490_9996_n03042490.JPEG,1,center,0.9864139073137395
+ImageNet test,DINOv2,n04326547_10050_n04326547.JPEG,1,center,0.9995447385328279
+ImageNet test,DINOv2,n04326547_10175_n04326547.JPEG,1,center,0.9980460440883242
+ImageNet test,DINOv2,n04326547_10502_n04326547.JPEG,1,center,0.9992396934331181
+ImageNet test,DINOv2,n04326547_10656_n04326547.JPEG,1,center,0.5375325929686412
+ImageNet test,DINOv2,n04326547_10675_n04326547.JPEG,1,center,0.9975228226974476
+ImageNet test,DINOv2,n04326547_11060_n04326547.JPEG,1,center,0.9981486876059904
+ImageNet test,DINOv2,n04326547_11268_n04326547.JPEG,1,center,0.7060639022313872
+ImageNet test,DINOv2,n04326547_11480_n04326547.JPEG,1,center,0.9913384769991677
+ImageNet test,DINOv2,n04326547_11670_n04326547.JPEG,1,center,0.9997695528030356
+ImageNet test,DINOv2,n04326547_11762_n04326547.JPEG,1,center,0.9972747917629524
+ImageNet test,DINOv2,n04326547_1202_n04326547.JPEG,1,center,0.9978959587276911
+ImageNet test,DINOv2,n04326547_1207_n04326547.JPEG,1,center,0.9984678412437442
+ImageNet test,DINOv2,n04326547_12132_n04326547.JPEG,1,center,0.21016709401689104
+ImageNet test,DINOv2,n04326547_12162_n04326547.JPEG,1,center,0.05742632031261564
+ImageNet test,DINOv2,n04326547_12179_n04326547.JPEG,1,center,0.9997710087929205
+ImageNet test,DINOv2,n04326547_12240_n04326547.JPEG,1,center,0.9967825256013787
+ImageNet test,DINOv2,n04326547_1249_n04326547.JPEG,1,center,0.9939227225641896
+ImageNet test,DINOv2,n04326547_1291_n04326547.JPEG,1,center,0.9976770636562534
+ImageNet test,DINOv2,n04326547_12932_n04326547.JPEG,1,center,0.9997108619181301
+ImageNet test,DINOv2,n04326547_13650_n04326547.JPEG,1,center,0.9994685869957257
+ImageNet test,DINOv2,n04326547_1373_n04326547.JPEG,1,center,0.998890705323812
+ImageNet test,DINOv2,n04326547_1384_n04326547.JPEG,1,center,0.8817952382075465
+ImageNet test,DINOv2,n04326547_14062_n04326547.JPEG,1,center,0.9947426571542931
+ImageNet test,DINOv2,n04326547_14234_n04326547.JPEG,1,center,0.9904807548390954
+ImageNet test,DINOv2,n04326547_1433_n04326547.JPEG,1,center,0.9812256996497797
+ImageNet test,DINOv2,n04326547_14654_n04326547.JPEG,1,center,0.9959658976232503
+ImageNet test,DINOv2,n04326547_14734_n04326547.JPEG,1,center,0.9995706131764676
+ImageNet test,DINOv2,n04326547_14834_n04326547.JPEG,1,center,0.9989655669091981
+ImageNet test,DINOv2,n04326547_14921_n04326547.JPEG,1,center,0.9820998040201321
+ImageNet test,DINOv2,n04326547_1589_n04326547.JPEG,1,center,0.9998043104671837
+ImageNet test,DINOv2,n04326547_15916_n04326547.JPEG,1,center,0.9960979099180708
+ImageNet test,DINOv2,n04326547_1603_n04326547.JPEG,1,center,0.9986438124756065
+ImageNet test,DINOv2,n04326547_1630_n04326547.JPEG,1,center,0.9886943567968175
+ImageNet test,DINOv2,n04326547_1643_n04326547.JPEG,1,center,0.5928656914453948
+ImageNet test,DINOv2,n04326547_16736_n04326547.JPEG,1,center,0.9987026936609444
+ImageNet test,DINOv2,n04326547_16924_n04326547.JPEG,1,center,0.9955424870966073
+ImageNet test,DINOv2,n04326547_17184_n04326547.JPEG,1,center,0.5005985322263402
+ImageNet test,DINOv2,n04326547_1720_n04326547.JPEG,1,center,0.9997450775684543
+ImageNet test,DINOv2,n04326547_17225_n04326547.JPEG,1,center,0.9887045921093071
+ImageNet test,DINOv2,n04326547_17309_n04326547.JPEG,1,center,0.9952225908566369
+ImageNet test,DINOv2,n04326547_1827_n04326547.JPEG,1,center,0.9989679735326331
+ImageNet test,DINOv2,n04326547_18735_n04326547.JPEG,1,center,0.997468846957207
+ImageNet test,DINOv2,n04326547_19897_n04326547.JPEG,1,center,0.9802267258074429
+ImageNet test,DINOv2,n04326547_20120_n04326547.JPEG,1,center,0.9980689970637843
+ImageNet test,DINOv2,n04326547_2093_n04326547.JPEG,1,center,0.9367886720189448
+ImageNet test,DINOv2,n04326547_21027_n04326547.JPEG,1,center,0.2922226645675574
+ImageNet test,DINOv2,n04326547_21125_n04326547.JPEG,1,center,0.572680772462698
+ImageNet test,DINOv2,n04326547_2121_n04326547.JPEG,1,center,0.9995383950494173
+ImageNet test,DINOv2,n04326547_21404_n04326547.JPEG,1,center,0.8133881003579785
+ImageNet test,DINOv2,n04326547_2153_n04326547.JPEG,1,center,0.9874155119237215
+ImageNet test,DINOv2,n04326547_21731_n04326547.JPEG,1,center,0.9998216017980317
+ImageNet test,DINOv2,n04326547_2324_n04326547.JPEG,1,center,0.5748842501379308
+ImageNet test,DINOv2,n04326547_2450_n04326547.JPEG,1,center,0.999865893214379
+ImageNet test,DINOv2,n04326547_2498_n04326547.JPEG,1,center,0.9982347135926305
+ImageNet test,DINOv2,n04326547_25140_n04326547.JPEG,1,center,0.45447722075764085
+ImageNet test,DINOv2,n04326547_26373_n04326547.JPEG,1,center,0.6752946557164187
+ImageNet test,DINOv2,n04326547_2738_n04326547.JPEG,1,center,0.9403023021544634
+ImageNet test,DINOv2,n04326547_2824_n04326547.JPEG,1,center,0.9997793108093793
+ImageNet test,DINOv2,n04326547_2915_n04326547.JPEG,1,center,0.9944209999650416
+ImageNet test,DINOv2,n04326547_2980_n04326547.JPEG,1,center,0.9988122837531278
+ImageNet test,DINOv2,n04326547_3035_n04326547.JPEG,1,center,0.9998796622817228
+ImageNet test,DINOv2,n04326547_3094_n04326547.JPEG,1,center,0.9969361120246362
+ImageNet test,DINOv2,n04326547_3236_n04326547.JPEG,1,center,0.9853310888039053
+ImageNet test,DINOv2,n04326547_3301_n04326547.JPEG,1,center,0.9992703034443033
+ImageNet test,DINOv2,n04326547_3325_n04326547.JPEG,1,center,0.9985677153060768
+ImageNet test,DINOv2,n04326547_3432_n04326547.JPEG,1,center,0.998545013620509
+ImageNet test,DINOv2,n04326547_3656_n04326547.JPEG,1,center,0.9989255705958977
+ImageNet test,DINOv2,n04326547_3764_n04326547.JPEG,1,center,0.999531516084516
+ImageNet test,DINOv2,n04326547_3782_n04326547.JPEG,1,center,0.9996297896723337
+ImageNet test,DINOv2,n04326547_3952_n04326547.JPEG,1,center,0.9998618476876321
+ImageNet test,DINOv2,n04326547_3968_n04326547.JPEG,1,center,0.999239355520556
+ImageNet test,DINOv2,n04326547_398_n04326547.JPEG,1,center,0.9996601368869213
+ImageNet test,DINOv2,n04326547_4004_n04326547.JPEG,1,center,0.7962643729789392
+ImageNet test,DINOv2,n04326547_4159_n04326547.JPEG,1,center,0.9985021551804926
+ImageNet test,DINOv2,n04326547_4421_n04326547.JPEG,1,center,0.9954343691399743
+ImageNet test,DINOv2,n04326547_4438_n04326547.JPEG,1,center,0.5732659083614896
+ImageNet test,DINOv2,n04326547_4663_n04326547.JPEG,1,center,0.9933345792810236
+ImageNet test,DINOv2,n04326547_4669_n04326547.JPEG,1,center,0.6674660301906569
+ImageNet test,DINOv2,n04326547_4781_n04326547.JPEG,1,center,0.9990528712354938
+ImageNet test,DINOv2,n04326547_5169_n04326547.JPEG,1,center,0.9998223503465618
+ImageNet test,DINOv2,n04326547_5335_n04326547.JPEG,1,center,0.9745986323149098
+ImageNet test,DINOv2,n04326547_5618_n04326547.JPEG,1,center,0.957996904012665
+ImageNet test,DINOv2,n04326547_5637_n04326547.JPEG,1,center,0.4488924571115169
+ImageNet test,DINOv2,n04326547_5793_n04326547.JPEG,1,center,0.9997137496880785
+ImageNet test,DINOv2,n04326547_5909_n04326547.JPEG,1,center,0.9982888130706711
+ImageNet test,DINOv2,n04326547_5912_n04326547.JPEG,1,center,0.9971522233243535
+ImageNet test,DINOv2,n04326547_5948_n04326547.JPEG,1,center,0.9991401261682845
+ImageNet test,DINOv2,n04326547_5956_n04326547.JPEG,1,center,0.5884989525094056
+ImageNet test,DINOv2,n04326547_610_n04326547.JPEG,1,center,0.9806997451822167
+ImageNet test,DINOv2,n04326547_6119_n04326547.JPEG,1,center,0.9665087161441517
+ImageNet test,DINOv2,n04326547_6272_n04326547.JPEG,1,center,0.9326735002674882
+ImageNet test,DINOv2,n04326547_6314_n04326547.JPEG,1,center,0.813303667037701
+ImageNet test,DINOv2,n04326547_6338_n04326547.JPEG,1,center,0.9985745670769285
+ImageNet test,DINOv2,n04326547_6382_n04326547.JPEG,1,center,0.9997250917476962
+ImageNet test,DINOv2,n04326547_6491_n04326547.JPEG,1,center,0.973572767304297
+ImageNet test,DINOv2,n04326547_6517_n04326547.JPEG,1,center,0.9063700384023048
+ImageNet test,DINOv2,n04326547_6604_n04326547.JPEG,1,center,0.9796194060515092
+ImageNet test,DINOv2,n04326547_6793_n04326547.JPEG,1,center,0.9991192645009017
+ImageNet test,DINOv2,n04326547_6824_n04326547.JPEG,1,center,0.9946359915249474
+ImageNet test,DINOv2,n04326547_6892_n04326547.JPEG,1,center,0.9928293330290393
+ImageNet test,DINOv2,n04326547_6934_n04326547.JPEG,1,center,0.1146465788418821
+ImageNet test,DINOv2,n04326547_6967_n04326547.JPEG,1,center,0.9986409502002249
+ImageNet test,DINOv2,n04326547_7034_n04326547.JPEG,1,center,0.981666529275757
+ImageNet test,DINOv2,n04326547_7168_n04326547.JPEG,1,center,0.9987900268073909
+ImageNet test,DINOv2,n04326547_7202_n04326547.JPEG,1,center,0.8396673221681954
+ImageNet test,DINOv2,n04326547_7230_n04326547.JPEG,1,center,0.12935930924614106
+ImageNet test,DINOv2,n04326547_7433_n04326547.JPEG,1,center,0.9979620823273689
+ImageNet test,DINOv2,n04326547_757_n04326547.JPEG,1,center,0.9997290428485563
+ImageNet test,DINOv2,n04326547_7583_n04326547.JPEG,1,center,0.9988877027130613
+ImageNet test,DINOv2,n04326547_7613_n04326547.JPEG,1,center,0.9986282955380233
+ImageNet test,DINOv2,n04326547_789_n04326547.JPEG,1,center,0.9932454986732071
+ImageNet test,DINOv2,n04326547_7943_n04326547.JPEG,1,center,0.9994189275586361
+ImageNet test,DINOv2,n04326547_8065_n04326547.JPEG,1,center,0.9247116774036975
+ImageNet test,DINOv2,n04326547_8084_n04326547.JPEG,1,center,0.9980514393861524
+ImageNet test,DINOv2,n04326547_8233_n04326547.JPEG,1,center,0.998207092454635
+ImageNet test,DINOv2,n04326547_824_n04326547.JPEG,1,center,0.9777317878399653
+ImageNet test,DINOv2,n04326547_826_n04326547.JPEG,1,center,0.9935674390350784
+ImageNet test,DINOv2,n04326547_8573_n04326547.JPEG,1,center,0.9831273498709161
+ImageNet test,DINOv2,n04326547_8897_n04326547.JPEG,1,center,0.9974572494540059
+ImageNet test,DINOv2,n04326547_896_n04326547.JPEG,1,center,0.9990543974768992
+ImageNet test,DINOv2,n04326547_8976_n04326547.JPEG,1,center,0.9996016843787493
+ImageNet test,DINOv2,n04326547_9469_n04326547.JPEG,1,center,0.9524556317585304
+ImageNet test,DINOv2,n04326547_9519_n04326547.JPEG,1,center,0.9997378383486976
+ImageNet test,DINOv2,n04326547_9568_n04326547.JPEG,1,center,0.9963901890535286
+ImageNet test,DINOv2,n04326547_9704_n04326547.JPEG,1,center,0.9943448605247093
+ImageNet test,DINOv2,n04326547_9714_n04326547.JPEG,1,center,0.9890385962711447
+ImageNet test,DINOv2,n09246464_10075_n09246464.JPEG,0,center,0.002184519063683448
+ImageNet test,DINOv2,n09246464_10152_n09246464.JPEG,0,center,0.0035419944580739396
+ImageNet test,DINOv2,n09246464_10281_n09246464.JPEG,0,center,0.004592544284294355
+ImageNet test,DINOv2,n09246464_10322_n09246464.JPEG,0,center,0.008872927446051962
+ImageNet test,DINOv2,n09246464_11027_n09246464.JPEG,0,center,0.4079872629255355
+ImageNet test,DINOv2,n09246464_11190_n09246464.JPEG,0,center,0.003998227901403253
+ImageNet test,DINOv2,n09246464_11234_n09246464.JPEG,0,center,0.02797949216618239
+ImageNet test,DINOv2,n09246464_11271_n09246464.JPEG,0,center,0.002304792231207204
+ImageNet test,DINOv2,n09246464_11283_n09246464.JPEG,0,center,0.017517811856696642
+ImageNet test,DINOv2,n09246464_11831_n09246464.JPEG,0,center,0.002250740742354272
+ImageNet test,DINOv2,n09246464_11893_n09246464.JPEG,0,center,0.001516464731527575
+ImageNet test,DINOv2,n09246464_11895_n09246464.JPEG,0,center,0.015446530246266998
+ImageNet test,DINOv2,n09246464_11981_n09246464.JPEG,0,center,0.9723686876512178
+ImageNet test,DINOv2,n09246464_11990_n09246464.JPEG,0,center,0.06673188259210587
+ImageNet test,DINOv2,n09246464_12043_n09246464.JPEG,0,center,0.003048451288996175
+ImageNet test,DINOv2,n09246464_12215_n09246464.JPEG,0,center,0.08449769973158969
+ImageNet test,DINOv2,n09246464_12648_n09246464.JPEG,0,center,0.0029881836056206775
+ImageNet test,DINOv2,n09246464_13296_n09246464.JPEG,0,center,0.15589947726553222
+ImageNet test,DINOv2,n09246464_13404_n09246464.JPEG,0,center,0.0028032606717415297
+ImageNet test,DINOv2,n09246464_13694_n09246464.JPEG,0,center,0.002551785264328631
+ImageNet test,DINOv2,n09246464_13723_n09246464.JPEG,0,center,0.3691509614321605
+ImageNet test,DINOv2,n09246464_1399_n09246464.JPEG,0,center,0.000775031618826535
+ImageNet test,DINOv2,n09246464_14003_n09246464.JPEG,0,center,0.0035921412425476383
+ImageNet test,DINOv2,n09246464_14015_n09246464.JPEG,0,center,0.15758924299848162
+ImageNet test,DINOv2,n09246464_14265_n09246464.JPEG,0,center,0.011825938854893794
+ImageNet test,DINOv2,n09246464_14451_n09246464.JPEG,0,center,0.005613978938759675
+ImageNet test,DINOv2,n09246464_14888_n09246464.JPEG,0,center,0.0016874092756611048
+ImageNet test,DINOv2,n09246464_15271_n09246464.JPEG,0,center,0.002226011785180599
+ImageNet test,DINOv2,n09246464_16301_n09246464.JPEG,0,center,0.18656600325240502
+ImageNet test,DINOv2,n09246464_16619_n09246464.JPEG,0,center,0.0030696741531814555
+ImageNet test,DINOv2,n09246464_16699_n09246464.JPEG,0,center,0.002575991377449074
+ImageNet test,DINOv2,n09246464_16941_n09246464.JPEG,0,center,0.016714349852861136
+ImageNet test,DINOv2,n09246464_17372_n09246464.JPEG,0,center,0.0013740448870488708
+ImageNet test,DINOv2,n09246464_17509_n09246464.JPEG,0,center,0.06491413438401951
+ImageNet test,DINOv2,n09246464_17626_n09246464.JPEG,0,center,0.012446476176324456
+ImageNet test,DINOv2,n09246464_17658_n09246464.JPEG,0,center,0.0030415903196606663
+ImageNet test,DINOv2,n09246464_18020_n09246464.JPEG,0,center,0.008243106262124246
+ImageNet test,DINOv2,n09246464_18080_n09246464.JPEG,0,center,0.15727307553623227
+ImageNet test,DINOv2,n09246464_18379_n09246464.JPEG,0,center,0.13648859381706926
+ImageNet test,DINOv2,n09246464_19751_n09246464.JPEG,0,center,0.07262381001848398
+ImageNet test,DINOv2,n09246464_20009_n09246464.JPEG,0,center,0.004607386444087829
+ImageNet test,DINOv2,n09246464_20108_n09246464.JPEG,0,center,0.13770956279126448
+ImageNet test,DINOv2,n09246464_20157_n09246464.JPEG,0,center,0.017433886100168428
+ImageNet test,DINOv2,n09246464_20181_n09246464.JPEG,0,center,0.010591523892959243
+ImageNet test,DINOv2,n09246464_20204_n09246464.JPEG,0,center,0.008849687297221897
+ImageNet test,DINOv2,n09246464_2045_n09246464.JPEG,0,center,0.03888515684574328
+ImageNet test,DINOv2,n09246464_20661_n09246464.JPEG,0,center,0.0029015659518022803
+ImageNet test,DINOv2,n09246464_21388_n09246464.JPEG,0,center,0.009000523524261268
+ImageNet test,DINOv2,n09246464_2139_n09246464.JPEG,0,center,0.05464290130203338
+ImageNet test,DINOv2,n09246464_21570_n09246464.JPEG,0,center,0.038969183392348485
+ImageNet test,DINOv2,n09246464_21766_n09246464.JPEG,0,center,0.0008072986123881576
+ImageNet test,DINOv2,n09246464_21956_n09246464.JPEG,0,center,0.00450093530571525
+ImageNet test,DINOv2,n09246464_22578_n09246464.JPEG,0,center,0.005108069186384043
+ImageNet test,DINOv2,n09246464_22965_n09246464.JPEG,0,center,0.017839793262475707
+ImageNet test,DINOv2,n09246464_23178_n09246464.JPEG,0,center,0.02180608246283803
+ImageNet test,DINOv2,n09246464_23207_n09246464.JPEG,0,center,0.005317706057310233
+ImageNet test,DINOv2,n09246464_23234_n09246464.JPEG,0,center,0.28834720610763825
+ImageNet test,DINOv2,n09246464_24073_n09246464.JPEG,0,center,0.5896923441833641
+ImageNet test,DINOv2,n09246464_24472_n09246464.JPEG,0,center,0.005059350235840387
+ImageNet test,DINOv2,n09246464_24497_n09246464.JPEG,0,center,0.7029749258045286
+ImageNet test,DINOv2,n09246464_2465_n09246464.JPEG,0,center,0.011343988504205437
+ImageNet test,DINOv2,n09246464_24859_n09246464.JPEG,0,center,0.026008229953902427
+ImageNet test,DINOv2,n09246464_25382_n09246464.JPEG,0,center,0.0008014327906881518
+ImageNet test,DINOv2,n09246464_25813_n09246464.JPEG,0,center,0.023385161466740526
+ImageNet test,DINOv2,n09246464_25817_n09246464.JPEG,0,center,0.006231435146247439
+ImageNet test,DINOv2,n09246464_2612_n09246464.JPEG,0,center,0.004559361907134488
+ImageNet test,DINOv2,n09246464_27906_n09246464.JPEG,0,center,0.0025549979230823886
+ImageNet test,DINOv2,n09246464_27924_n09246464.JPEG,0,center,0.0027198105616535314
+ImageNet test,DINOv2,n09246464_30876_n09246464.JPEG,0,center,0.0014678856856484978
+ImageNet test,DINOv2,n09246464_31478_n09246464.JPEG,0,center,0.0009152125570660449
+ImageNet test,DINOv2,n09246464_32035_n09246464.JPEG,0,center,0.004424976730589212
+ImageNet test,DINOv2,n09246464_32386_n09246464.JPEG,0,center,0.0055333483473666515
+ImageNet test,DINOv2,n09246464_32387_n09246464.JPEG,0,center,0.012800541942521938
+ImageNet test,DINOv2,n09246464_3298_n09246464.JPEG,0,center,0.012338877160887446
+ImageNet test,DINOv2,n09246464_3299_n09246464.JPEG,0,center,0.548346454597437
+ImageNet test,DINOv2,n09246464_33073_n09246464.JPEG,0,center,0.05896412544898721
+ImageNet test,DINOv2,n09246464_33303_n09246464.JPEG,0,center,0.05763096871390746
+ImageNet test,DINOv2,n09246464_33516_n09246464.JPEG,0,center,0.014709529325063772
+ImageNet test,DINOv2,n09246464_34196_n09246464.JPEG,0,center,0.018557493851411765
+ImageNet test,DINOv2,n09246464_342_n09246464.JPEG,0,center,0.013579876201414534
+ImageNet test,DINOv2,n09246464_34615_n09246464.JPEG,0,center,0.021750319091876778
+ImageNet test,DINOv2,n09246464_34903_n09246464.JPEG,0,center,0.2071650464250193
+ImageNet test,DINOv2,n09246464_35444_n09246464.JPEG,0,center,0.044596412379623654
+ImageNet test,DINOv2,n09246464_36711_n09246464.JPEG,0,center,0.4845481420197009
+ImageNet test,DINOv2,n09246464_3679_n09246464.JPEG,0,center,0.7248685777260236
+ImageNet test,DINOv2,n09246464_3681_n09246464.JPEG,0,center,0.13188784158122394
+ImageNet test,DINOv2,n09246464_3686_n09246464.JPEG,0,center,0.0010960054045096321
+ImageNet test,DINOv2,n09246464_37196_n09246464.JPEG,0,center,0.009997585091814571
+ImageNet test,DINOv2,n09246464_38362_n09246464.JPEG,0,center,0.013540882572512484
+ImageNet test,DINOv2,n09246464_38600_n09246464.JPEG,0,center,0.00950290995840332
+ImageNet test,DINOv2,n09246464_38741_n09246464.JPEG,0,center,0.35815175455033127
+ImageNet test,DINOv2,n09246464_39602_n09246464.JPEG,0,center,0.004804419468702628
+ImageNet test,DINOv2,n09246464_3991_n09246464.JPEG,0,center,0.01110803864272116
+ImageNet test,DINOv2,n09246464_41366_n09246464.JPEG,0,center,0.033793880095395495
+ImageNet test,DINOv2,n09246464_41370_n09246464.JPEG,0,center,0.023192562404262474
+ImageNet test,DINOv2,n09246464_41990_n09246464.JPEG,0,center,0.12213308414129925
+ImageNet test,DINOv2,n09246464_43102_n09246464.JPEG,0,center,0.036747745253905534
+ImageNet test,DINOv2,n09246464_45925_n09246464.JPEG,0,center,0.0017547019996554181
+ImageNet test,DINOv2,n09246464_46217_n09246464.JPEG,0,center,0.013826540837429565
+ImageNet test,DINOv2,n09246464_46361_n09246464.JPEG,0,center,0.004977800992912827
+ImageNet test,DINOv2,n09246464_4841_n09246464.JPEG,0,center,0.03662246489461589
+ImageNet test,DINOv2,n09246464_49236_n09246464.JPEG,0,center,0.007734686598987864
+ImageNet test,DINOv2,n09246464_50611_n09246464.JPEG,0,center,0.0032159175027290884
+ImageNet test,DINOv2,n09246464_5165_n09246464.JPEG,0,center,0.5686911932448772
+ImageNet test,DINOv2,n09246464_53230_n09246464.JPEG,0,center,0.007337927987320889
+ImageNet test,DINOv2,n09246464_5589_n09246464.JPEG,0,center,0.9826421503657272
+ImageNet test,DINOv2,n09246464_5780_n09246464.JPEG,0,center,0.7263603260317285
+ImageNet test,DINOv2,n09246464_5799_n09246464.JPEG,0,center,0.015875837223266135
+ImageNet test,DINOv2,n09246464_5821_n09246464.JPEG,0,center,0.00949047284516591
+ImageNet test,DINOv2,n09246464_5985_n09246464.JPEG,0,center,0.003049163927482357
+ImageNet test,DINOv2,n09246464_6003_n09246464.JPEG,0,center,0.019385713271172913
+ImageNet test,DINOv2,n09246464_6189_n09246464.JPEG,0,center,0.0010108369922206635
+ImageNet test,DINOv2,n09246464_66762_n09246464.JPEG,0,center,0.0029240369695464896
+ImageNet test,DINOv2,n09246464_69748_n09246464.JPEG,0,center,0.013316754487445036
+ImageNet test,DINOv2,n09246464_71128_n09246464.JPEG,0,center,0.26346249110862346
+ImageNet test,DINOv2,n09246464_7167_n09246464.JPEG,0,center,0.0016395295018390341
+ImageNet test,DINOv2,n09246464_71791_n09246464.JPEG,0,center,0.00529258635196939
+ImageNet test,DINOv2,n09246464_72982_n09246464.JPEG,0,center,0.10161271534310709
+ImageNet test,DINOv2,n09246464_73938_n09246464.JPEG,0,center,0.006690014834080006
+ImageNet test,DINOv2,n09246464_77687_n09246464.JPEG,0,center,0.11178558207373414
+ImageNet test,DINOv2,n09246464_79843_n09246464.JPEG,0,center,0.0036371035115641023
+ImageNet test,DINOv2,n09246464_7984_n09246464.JPEG,0,center,0.0016817402659030155
+ImageNet test,DINOv2,n09246464_8110_n09246464.JPEG,0,center,0.008026642062133394
+ImageNet test,DINOv2,n09246464_8245_n09246464.JPEG,0,center,0.049254859073162086
+ImageNet test,DINOv2,n09246464_85133_n09246464.JPEG,0,center,0.3819962273337768
+ImageNet test,DINOv2,n09246464_8547_n09246464.JPEG,0,center,0.06414270020618192
+ImageNet test,DINOv2,n09246464_8678_n09246464.JPEG,0,center,0.009094308206696064
+ImageNet test,DINOv2,n09246464_8685_n09246464.JPEG,0,center,0.0013266318744479923
+ImageNet test,DINOv2,n09246464_8765_n09246464.JPEG,0,center,0.01630182558250655
+ImageNet test,DINOv2,n09246464_88053_n09246464.JPEG,0,center,0.026905855130461367
+ImageNet test,DINOv2,n09246464_88788_n09246464.JPEG,0,center,0.00046206578097190244
+ImageNet test,DINOv2,n09246464_9035_n09246464.JPEG,0,center,0.011355888921187203
+ImageNet test,DINOv2,n09246464_90861_n09246464.JPEG,0,center,0.0034686283030615247
+ImageNet test,DINOv2,n09246464_9151_n09246464.JPEG,0,center,0.002820404491995542
+ImageNet test,DINOv2,n09246464_9185_n09246464.JPEG,0,center,0.0004262712959035464
+ImageNet test,DINOv2,n09246464_93314_n09246464.JPEG,0,center,0.0922262723716353
+ImageNet test,DINOv2,n09246464_9473_n09246464.JPEG,0,center,0.022654878948331535
+ImageNet test,DINOv2,n09246464_9995_n09246464.JPEG,0,center,0.036163648826013556
+ImageNet test,DINOv2,n09468604_10154_n09468604.JPEG,0,center,0.05815178488300003
+ImageNet test,DINOv2,n09468604_1017_n09468604.JPEG,0,center,0.018056620876212535
+ImageNet test,DINOv2,n09468604_10320_n09468604.JPEG,0,center,0.0015789641666649798
+ImageNet test,DINOv2,n09468604_11301_n09468604.JPEG,0,center,0.04487446239065695
+ImageNet test,DINOv2,n09468604_117_n09468604.JPEG,0,center,0.0077158564496417085
+ImageNet test,DINOv2,n09468604_1227_n09468604.JPEG,0,center,0.0011589253140152503
+ImageNet test,DINOv2,n09468604_1228_n09468604.JPEG,0,center,0.0005044754201888504
+ImageNet test,DINOv2,n09468604_126601_n09468604.JPEG,0,center,6.232531068872492e-05
+ImageNet test,DINOv2,n09468604_1270_n09468604.JPEG,0,center,0.004009429915505379
+ImageNet test,DINOv2,n09468604_14130_n09468604.JPEG,0,center,0.0024587613115742606
+ImageNet test,DINOv2,n09468604_1446_n09468604.JPEG,0,center,0.005757516679848494
+ImageNet test,DINOv2,n09468604_14516_n09468604.JPEG,0,center,0.006240752071735751
+ImageNet test,DINOv2,n09468604_15283_n09468604.JPEG,0,center,0.0023096250548483464
+ImageNet test,DINOv2,n09468604_15728_n09468604.JPEG,0,center,0.007698928600528666
+ImageNet test,DINOv2,n09468604_15761_n09468604.JPEG,0,center,0.016064633103192838
+ImageNet test,DINOv2,n09468604_16053_n09468604.JPEG,0,center,0.0019533255953478545
+ImageNet test,DINOv2,n09468604_16224_n09468604.JPEG,0,center,0.004571124642014529
+ImageNet test,DINOv2,n09468604_16289_n09468604.JPEG,0,center,0.00454783397984106
+ImageNet test,DINOv2,n09468604_16628_n09468604.JPEG,0,center,0.004238206170792406
+ImageNet test,DINOv2,n09468604_17147_n09468604.JPEG,0,center,0.0006288295171028595
+ImageNet test,DINOv2,n09468604_17164_n09468604.JPEG,0,center,0.014753795976318769
+ImageNet test,DINOv2,n09468604_17442_n09468604.JPEG,0,center,0.020083857996735344
+ImageNet test,DINOv2,n09468604_18414_n09468604.JPEG,0,center,0.002406818592645911
+ImageNet test,DINOv2,n09468604_18448_n09468604.JPEG,0,center,0.009391568344948198
+ImageNet test,DINOv2,n09468604_18945_n09468604.JPEG,0,center,0.0006828339909793824
+ImageNet test,DINOv2,n09468604_19788_n09468604.JPEG,0,center,0.04590450229507199
+ImageNet test,DINOv2,n09468604_20029_n09468604.JPEG,0,center,0.01356008921510647
+ImageNet test,DINOv2,n09468604_20324_n09468604.JPEG,0,center,0.012009738035120947
+ImageNet test,DINOv2,n09468604_21132_n09468604.JPEG,0,center,0.08668260205127401
+ImageNet test,DINOv2,n09468604_21589_n09468604.JPEG,0,center,0.004663474092125007
+ImageNet test,DINOv2,n09468604_22435_n09468604.JPEG,0,center,0.025428411537213928
+ImageNet test,DINOv2,n09468604_22643_n09468604.JPEG,0,center,0.00419474882554973
+ImageNet test,DINOv2,n09468604_22951_n09468604.JPEG,0,center,0.0014341109817133533
+ImageNet test,DINOv2,n09468604_23259_n09468604.JPEG,0,center,0.0011657610501673015
+ImageNet test,DINOv2,n09468604_23646_n09468604.JPEG,0,center,0.09999758359986916
+ImageNet test,DINOv2,n09468604_23813_n09468604.JPEG,0,center,0.007123986960628048
+ImageNet test,DINOv2,n09468604_25498_n09468604.JPEG,0,center,0.002530950028892284
+ImageNet test,DINOv2,n09468604_25771_n09468604.JPEG,0,center,0.015946357989661913
+ImageNet test,DINOv2,n09468604_27147_n09468604.JPEG,0,center,0.00033374184284056424
+ImageNet test,DINOv2,n09468604_27323_n09468604.JPEG,0,center,0.0018060779098302059
+ImageNet test,DINOv2,n09468604_27727_n09468604.JPEG,0,center,0.02486688828152546
+ImageNet test,DINOv2,n09468604_27741_n09468604.JPEG,0,center,0.015953592049411984
+ImageNet test,DINOv2,n09468604_30477_n09468604.JPEG,0,center,0.002848562748989419
+ImageNet test,DINOv2,n09468604_30559_n09468604.JPEG,0,center,0.0031633981777095736
+ImageNet test,DINOv2,n09468604_31832_n09468604.JPEG,0,center,0.003416711662157822
+ImageNet test,DINOv2,n09468604_32135_n09468604.JPEG,0,center,0.0016997634802755422
+ImageNet test,DINOv2,n09468604_33050_n09468604.JPEG,0,center,0.0008212504346352474
+ImageNet test,DINOv2,n09468604_33112_n09468604.JPEG,0,center,0.0002786223082219928
+ImageNet test,DINOv2,n09468604_336_n09468604.JPEG,0,center,0.0022943523583264557
+ImageNet test,DINOv2,n09468604_35087_n09468604.JPEG,0,center,0.016131706679229082
+ImageNet test,DINOv2,n09468604_3509_n09468604.JPEG,0,center,0.006370004376309032
+ImageNet test,DINOv2,n09468604_35938_n09468604.JPEG,0,center,0.006868636802677391
+ImageNet test,DINOv2,n09468604_35985_n09468604.JPEG,0,center,0.00569701644868406
+ImageNet test,DINOv2,n09468604_36761_n09468604.JPEG,0,center,0.008350060356803978
+ImageNet test,DINOv2,n09468604_36764_n09468604.JPEG,0,center,0.0032368996258647924
+ImageNet test,DINOv2,n09468604_37803_n09468604.JPEG,0,center,0.003178596962416038
+ImageNet test,DINOv2,n09468604_381_n09468604.JPEG,0,center,0.007932256798066478
+ImageNet test,DINOv2,n09468604_40602_n09468604.JPEG,0,center,0.0006204480471593167
+ImageNet test,DINOv2,n09468604_43429_n09468604.JPEG,0,center,0.002169877089598398
+ImageNet test,DINOv2,n09468604_44631_n09468604.JPEG,0,center,0.015871895896965298
+ImageNet test,DINOv2,n09468604_46566_n09468604.JPEG,0,center,0.0025597022213188153
+ImageNet test,DINOv2,n09468604_47076_n09468604.JPEG,0,center,0.0004371681410173962
+ImageNet test,DINOv2,n09468604_4718_n09468604.JPEG,0,center,0.0028055373341848142
+ImageNet test,DINOv2,n09468604_48139_n09468604.JPEG,0,center,0.0035674541159697237
+ImageNet test,DINOv2,n09468604_49046_n09468604.JPEG,0,center,0.05411520886920928
+ImageNet test,DINOv2,n09468604_49077_n09468604.JPEG,0,center,0.0033764385554137352
+ImageNet test,DINOv2,n09468604_49987_n09468604.JPEG,0,center,0.004195288735843216
+ImageNet test,DINOv2,n09468604_52425_n09468604.JPEG,0,center,0.0006705939653938804
+ImageNet test,DINOv2,n09468604_5259_n09468604.JPEG,0,center,0.00017032910392066186
+ImageNet test,DINOv2,n09468604_5270_n09468604.JPEG,0,center,0.007338870518007827
+ImageNet test,DINOv2,n09468604_53113_n09468604.JPEG,0,center,0.0085412741402238
+ImageNet test,DINOv2,n09468604_54093_n09468604.JPEG,0,center,0.002656859464777694
+ImageNet test,DINOv2,n09468604_54551_n09468604.JPEG,0,center,0.0027310766861828872
+ImageNet test,DINOv2,n09468604_55156_n09468604.JPEG,0,center,0.00018030084517993742
+ImageNet test,DINOv2,n09468604_57181_n09468604.JPEG,0,center,0.005116001635872284
+ImageNet test,DINOv2,n09468604_57709_n09468604.JPEG,0,center,0.055058468401894975
+ImageNet test,DINOv2,n09468604_57734_n09468604.JPEG,0,center,0.0279171146888076
+ImageNet test,DINOv2,n09468604_57817_n09468604.JPEG,0,center,0.0016080446412122557
+ImageNet test,DINOv2,n09468604_58089_n09468604.JPEG,0,center,0.00092410037215905
+ImageNet test,DINOv2,n09468604_59193_n09468604.JPEG,0,center,0.0021343964877724646
+ImageNet test,DINOv2,n09468604_59348_n09468604.JPEG,0,center,0.005342675739772221
+ImageNet test,DINOv2,n09468604_6007_n09468604.JPEG,0,center,0.0009365709005756718
+ImageNet test,DINOv2,n09468604_607_n09468604.JPEG,0,center,0.0867671006036615
+ImageNet test,DINOv2,n09468604_61717_n09468604.JPEG,0,center,0.000412536496281579
+ImageNet test,DINOv2,n09468604_632_n09468604.JPEG,0,center,0.021204658221869344
+ImageNet test,DINOv2,n09468604_64379_n09468604.JPEG,0,center,0.0050308022007599824
+ImageNet test,DINOv2,n09468604_65813_n09468604.JPEG,0,center,0.002950642295370966
+ImageNet test,DINOv2,n09468604_66908_n09468604.JPEG,0,center,0.01256944825745126
+ImageNet test,DINOv2,n09468604_67301_n09468604.JPEG,0,center,0.0008311529911096507
+ImageNet test,DINOv2,n09468604_68804_n09468604.JPEG,0,center,0.07970904353862023
+ImageNet test,DINOv2,n09468604_69176_n09468604.JPEG,0,center,0.0038742718716279715
+ImageNet test,DINOv2,n09468604_70059_n09468604.JPEG,0,center,0.0029803790689741753
+ImageNet test,DINOv2,n09468604_70072_n09468604.JPEG,0,center,0.025439617236265734
+ImageNet test,DINOv2,n09468604_71927_n09468604.JPEG,0,center,0.007780146544229343
+ImageNet test,DINOv2,n09468604_73016_n09468604.JPEG,0,center,0.056049461342521936
+ImageNet test,DINOv2,n09468604_734_n09468604.JPEG,0,center,0.006837065813724497
+ImageNet test,DINOv2,n09468604_7454_n09468604.JPEG,0,center,0.00445663137754921
+ImageNet test,DINOv2,n09468604_7525_n09468604.JPEG,0,center,0.0874376420305974
+ImageNet test,DINOv2,n09468604_7588_n09468604.JPEG,0,center,0.003449572328787042
+ImageNet test,DINOv2,n09468604_76400_n09468604.JPEG,0,center,0.00030926663211964205
+ImageNet test,DINOv2,n09468604_7692_n09468604.JPEG,0,center,0.0007998764847206033
+ImageNet test,DINOv2,n09468604_7809_n09468604.JPEG,0,center,0.32202056343134144
+ImageNet test,DINOv2,n09468604_78919_n09468604.JPEG,0,center,0.0004184340592566648
+ImageNet test,DINOv2,n09468604_79947_n09468604.JPEG,0,center,0.007056879462239576
+ImageNet test,DINOv2,n09468604_817_n09468604.JPEG,0,center,0.0031433197243117277
+ImageNet test,DINOv2,n09468604_8265_n09468604.JPEG,0,center,0.00016093596383947196
+ImageNet test,DINOv2,n09468604_83450_n09468604.JPEG,0,center,0.0024259140104024276
+ImageNet test,DINOv2,n09468604_83958_n09468604.JPEG,0,center,0.0008880973277565123
+ImageNet test,DINOv2,n09468604_85690_n09468604.JPEG,0,center,0.0002513058119967324
+ImageNet test,DINOv2,n09468604_85852_n09468604.JPEG,0,center,0.022852134147283026
+ImageNet test,DINOv2,n09468604_8635_n09468604.JPEG,0,center,0.013763913005943384
+ImageNet test,DINOv2,n09468604_88053_n09468604.JPEG,0,center,0.008247559343230777
+ImageNet test,DINOv2,n09468604_88070_n09468604.JPEG,0,center,0.004355422687799067
+ImageNet test,DINOv2,n09468604_88073_n09468604.JPEG,0,center,0.005748672237082657
+ImageNet test,DINOv2,n09468604_9703_n09468604.JPEG,0,center,0.0006452999564404006
+ImageNet test,DINOv2,n09468604_9856_n09468604.JPEG,0,center,0.026602547097229957
+ImageNet test,DINOv2,n09468604_988_n09468604.JPEG,0,center,0.005935529192685336
+ImageNet test,CLIP,ILSVRC2012_val_00002532.JPEG,1,center,0.9972714299783826
+ImageNet test,CLIP,ILSVRC2012_val_00003336.JPEG,1,center,0.9960084603054603
+ImageNet test,CLIP,ILSVRC2012_val_00004087.JPEG,0,center,0.0005534444467120368
+ImageNet test,CLIP,ILSVRC2012_val_00004470.JPEG,0,center,0.04424083929355693
+ImageNet test,CLIP,ILSVRC2012_val_00006408.JPEG,1,center,0.9999820255850208
+ImageNet test,CLIP,ILSVRC2012_val_00007042.JPEG,0,center,0.00034373640635792255
+ImageNet test,CLIP,ILSVRC2012_val_00008040.JPEG,1,center,0.41179549494900763
+ImageNet test,CLIP,ILSVRC2012_val_00010068.JPEG,1,center,0.9263029440600642
+ImageNet test,CLIP,ILSVRC2012_val_00011162.JPEG,1,center,0.9999821520552666
+ImageNet test,CLIP,ILSVRC2012_val_00011562.JPEG,1,center,0.9095611666890565
+ImageNet test,CLIP,ILSVRC2012_val_00013282.JPEG,0,center,0.0001680975413799168
+ImageNet test,CLIP,ILSVRC2012_val_00016501.JPEG,1,center,0.23873977840013483
+ImageNet test,CLIP,ILSVRC2012_val_00017530.JPEG,1,center,0.0005083873285848828
+ImageNet test,CLIP,ILSVRC2012_val_00019419.JPEG,1,center,0.9690966158238827
+ImageNet test,CLIP,ILSVRC2012_val_00021502.JPEG,1,center,0.9997123118094315
+ImageNet test,CLIP,ILSVRC2012_val_00024591.JPEG,0,center,0.00014571826300306966
+ImageNet test,CLIP,ILSVRC2012_val_00025402.JPEG,1,center,0.9996570756017559
+ImageNet test,CLIP,ILSVRC2012_val_00029132.JPEG,1,center,0.9999894883847449
+ImageNet test,CLIP,ILSVRC2012_val_00029218.JPEG,1,center,0.9656454796274586
+ImageNet test,CLIP,ILSVRC2012_val_00030220.JPEG,0,center,0.006864127802005875
+ImageNet test,CLIP,ILSVRC2012_val_00032836.JPEG,1,center,0.971766383801302
+ImageNet test,CLIP,ILSVRC2012_val_00043298.JPEG,0,center,0.355921465156768
+ImageNet test,CLIP,ILSVRC2012_val_00043588.JPEG,1,center,0.7868052503474466
+ImageNet test,CLIP,ILSVRC2012_val_00045805.JPEG,0,center,0.014949919803857603
+ImageNet test,CLIP,ILSVRC2012_val_00047843.JPEG,0,center,0.000993254784394353
+ImageNet test,CLIP,n03042490_10099_n03042490.JPEG,1,center,0.918020447706153
+ImageNet test,CLIP,n03042490_10106_n03042490.JPEG,1,center,0.9990358452318465
+ImageNet test,CLIP,n03042490_10241_n03042490.JPEG,1,center,0.9982404758746263
+ImageNet test,CLIP,n03042490_10793_n03042490.JPEG,1,center,0.9666795119570971
+ImageNet test,CLIP,n03042490_10808_n03042490.JPEG,1,center,0.9970050342220204
+ImageNet test,CLIP,n03042490_10824_n03042490.JPEG,1,center,0.999591495108007
+ImageNet test,CLIP,n03042490_1095_n03042490.JPEG,1,center,0.9957489778508962
+ImageNet test,CLIP,n03042490_11002_n03042490.JPEG,1,center,0.9920288044262585
+ImageNet test,CLIP,n03042490_11045_n03042490.JPEG,1,center,0.9983216935638146
+ImageNet test,CLIP,n03042490_11274_n03042490.JPEG,1,center,0.9988003920962832
+ImageNet test,CLIP,n03042490_1140_n03042490.JPEG,1,center,0.8986160409051316
+ImageNet test,CLIP,n03042490_1143_n03042490.JPEG,1,center,0.9805928575782958
+ImageNet test,CLIP,n03042490_11573_n03042490.JPEG,1,center,0.9999738472243818
+ImageNet test,CLIP,n03042490_12222_n03042490.JPEG,1,center,0.8924362607847837
+ImageNet test,CLIP,n03042490_1223_n03042490.JPEG,1,center,0.990227491763046
+ImageNet test,CLIP,n03042490_12281_n03042490.JPEG,1,center,0.9998493574848923
+ImageNet test,CLIP,n03042490_12649_n03042490.JPEG,1,center,0.9970695878588441
+ImageNet test,CLIP,n03042490_12765_n03042490.JPEG,1,center,0.9989253428579982
+ImageNet test,CLIP,n03042490_13114_n03042490.JPEG,1,center,0.5459992262713153
+ImageNet test,CLIP,n03042490_13126_n03042490.JPEG,1,center,0.9998045243941883
+ImageNet test,CLIP,n03042490_1319_n03042490.JPEG,1,center,0.9253530509337405
+ImageNet test,CLIP,n03042490_13454_n03042490.JPEG,1,center,0.8926883008755124
+ImageNet test,CLIP,n03042490_13611_n03042490.JPEG,1,center,0.9907550867332587
+ImageNet test,CLIP,n03042490_1368_n03042490.JPEG,1,center,0.9996288628760699
+ImageNet test,CLIP,n03042490_13758_n03042490.JPEG,1,center,0.9990833335517207
+ImageNet test,CLIP,n03042490_1379_n03042490.JPEG,1,center,0.9961145470195548
+ImageNet test,CLIP,n03042490_1392_n03042490.JPEG,1,center,0.9999820656626222
+ImageNet test,CLIP,n03042490_13959_n03042490.JPEG,1,center,0.9663341107169868
+ImageNet test,CLIP,n03042490_1413_n03042490.JPEG,1,center,0.9834971211125572
+ImageNet test,CLIP,n03042490_14432_n03042490.JPEG,1,center,0.979909602554505
+ImageNet test,CLIP,n03042490_14501_n03042490.JPEG,1,center,0.9999806701043642
+ImageNet test,CLIP,n03042490_14947_n03042490.JPEG,1,center,0.9990426720365333
+ImageNet test,CLIP,n03042490_1536_n03042490.JPEG,1,center,0.6942571947885987
+ImageNet test,CLIP,n03042490_15555_n03042490.JPEG,1,center,0.9831671878711135
+ImageNet test,CLIP,n03042490_1558_n03042490.JPEG,1,center,0.052195245804511584
+ImageNet test,CLIP,n03042490_15652_n03042490.JPEG,1,center,0.9814484425624163
+ImageNet test,CLIP,n03042490_15685_n03042490.JPEG,1,center,0.9937445283518563
+ImageNet test,CLIP,n03042490_15719_n03042490.JPEG,1,center,0.9995802989400844
+ImageNet test,CLIP,n03042490_1602_n03042490.JPEG,1,center,0.9998254503116789
+ImageNet test,CLIP,n03042490_1673_n03042490.JPEG,1,center,0.009944765879153945
+ImageNet test,CLIP,n03042490_1678_n03042490.JPEG,1,center,0.9951294378783487
+ImageNet test,CLIP,n03042490_1726_n03042490.JPEG,1,center,0.9997416565439294
+ImageNet test,CLIP,n03042490_1880_n03042490.JPEG,1,center,0.9989376429620951
+ImageNet test,CLIP,n03042490_1974_n03042490.JPEG,1,center,0.9855084569624188
+ImageNet test,CLIP,n03042490_2027_n03042490.JPEG,1,center,0.998565694967544
+ImageNet test,CLIP,n03042490_2061_n03042490.JPEG,1,center,0.9991857030618071
+ImageNet test,CLIP,n03042490_2073_n03042490.JPEG,1,center,0.9998095355806852
+ImageNet test,CLIP,n03042490_2171_n03042490.JPEG,1,center,0.998384352579134
+ImageNet test,CLIP,n03042490_2196_n03042490.JPEG,1,center,0.9701269578772831
+ImageNet test,CLIP,n03042490_2202_n03042490.JPEG,1,center,0.9952911308134411
+ImageNet test,CLIP,n03042490_243_n03042490.JPEG,1,center,0.9998417556681739
+ImageNet test,CLIP,n03042490_2479_n03042490.JPEG,1,center,0.9571135057193217
+ImageNet test,CLIP,n03042490_2554_n03042490.JPEG,1,center,0.6378503841578089
+ImageNet test,CLIP,n03042490_2958_n03042490.JPEG,1,center,0.9772838159020765
+ImageNet test,CLIP,n03042490_3041_n03042490.JPEG,1,center,0.9911052944651403
+ImageNet test,CLIP,n03042490_3077_n03042490.JPEG,1,center,0.9974441787568022
+ImageNet test,CLIP,n03042490_3152_n03042490.JPEG,1,center,0.9989653932795902
+ImageNet test,CLIP,n03042490_3165_n03042490.JPEG,1,center,0.9987382902960618
+ImageNet test,CLIP,n03042490_3255_n03042490.JPEG,1,center,0.9311257724931515
+ImageNet test,CLIP,n03042490_3274_n03042490.JPEG,1,center,0.9952994302242955
+ImageNet test,CLIP,n03042490_3294_n03042490.JPEG,1,center,0.9672142250596119
+ImageNet test,CLIP,n03042490_3432_n03042490.JPEG,1,center,0.9999985556021871
+ImageNet test,CLIP,n03042490_3546_n03042490.JPEG,1,center,0.9997640360916071
+ImageNet test,CLIP,n03042490_3556_n03042490.JPEG,1,center,0.9999143972066611
+ImageNet test,CLIP,n03042490_3634_n03042490.JPEG,1,center,0.9916746185136913
+ImageNet test,CLIP,n03042490_3750_n03042490.JPEG,1,center,0.9987961250956385
+ImageNet test,CLIP,n03042490_3781_n03042490.JPEG,1,center,0.9999956146143782
+ImageNet test,CLIP,n03042490_37_n03042490.JPEG,1,center,0.9848978277106032
+ImageNet test,CLIP,n03042490_3863_n03042490.JPEG,1,center,0.9980249287276636
+ImageNet test,CLIP,n03042490_3953_n03042490.JPEG,1,center,0.046717084436413765
+ImageNet test,CLIP,n03042490_4044_n03042490.JPEG,1,center,0.8411427340415417
+ImageNet test,CLIP,n03042490_4084_n03042490.JPEG,1,center,0.9752579054950974
+ImageNet test,CLIP,n03042490_416_n03042490.JPEG,1,center,0.9990611809684297
+ImageNet test,CLIP,n03042490_4346_n03042490.JPEG,1,center,0.8160066459573895
+ImageNet test,CLIP,n03042490_4448_n03042490.JPEG,1,center,0.9989423014989108
+ImageNet test,CLIP,n03042490_4520_n03042490.JPEG,1,center,0.9973096930648421
+ImageNet test,CLIP,n03042490_4691_n03042490.JPEG,1,center,0.9809597004427287
+ImageNet test,CLIP,n03042490_4783_n03042490.JPEG,1,center,0.9931092154095394
+ImageNet test,CLIP,n03042490_4784_n03042490.JPEG,1,center,0.9861536952389033
+ImageNet test,CLIP,n03042490_5072_n03042490.JPEG,1,center,0.9985094630292661
+ImageNet test,CLIP,n03042490_5231_n03042490.JPEG,1,center,0.9993201835911161
+ImageNet test,CLIP,n03042490_5439_n03042490.JPEG,1,center,0.9912052763861534
+ImageNet test,CLIP,n03042490_5540_n03042490.JPEG,1,center,0.9838884610993152
+ImageNet test,CLIP,n03042490_5543_n03042490.JPEG,1,center,0.8687634741167831
+ImageNet test,CLIP,n03042490_5805_n03042490.JPEG,1,center,0.9996763342228431
+ImageNet test,CLIP,n03042490_5869_n03042490.JPEG,1,center,0.9639564320863149
+ImageNet test,CLIP,n03042490_5928_n03042490.JPEG,1,center,0.9908953940534726
+ImageNet test,CLIP,n03042490_5993_n03042490.JPEG,1,center,0.9573483590513536
+ImageNet test,CLIP,n03042490_6135_n03042490.JPEG,1,center,0.9992782479813836
+ImageNet test,CLIP,n03042490_6388_n03042490.JPEG,1,center,0.920384708763527
+ImageNet test,CLIP,n03042490_6434_n03042490.JPEG,1,center,0.2166991353386414
+ImageNet test,CLIP,n03042490_6450_n03042490.JPEG,1,center,0.9998834918852029
+ImageNet test,CLIP,n03042490_6479_n03042490.JPEG,1,center,0.9845855881447647
+ImageNet test,CLIP,n03042490_663_n03042490.JPEG,1,center,0.26237026093220706
+ImageNet test,CLIP,n03042490_673_n03042490.JPEG,1,center,0.9968262503877716
+ImageNet test,CLIP,n03042490_683_n03042490.JPEG,1,center,0.9999969580862262
+ImageNet test,CLIP,n03042490_6874_n03042490.JPEG,1,center,0.9973280669413925
+ImageNet test,CLIP,n03042490_7025_n03042490.JPEG,1,center,0.9988984121926927
+ImageNet test,CLIP,n03042490_7027_n03042490.JPEG,1,center,0.8910093455720617
+ImageNet test,CLIP,n03042490_7079_n03042490.JPEG,1,center,0.9865757690136345
+ImageNet test,CLIP,n03042490_7200_n03042490.JPEG,1,center,0.9915670737399718
+ImageNet test,CLIP,n03042490_724_n03042490.JPEG,1,center,0.9798419537265145
+ImageNet test,CLIP,n03042490_7569_n03042490.JPEG,1,center,0.991471191389542
+ImageNet test,CLIP,n03042490_7581_n03042490.JPEG,1,center,0.9983992322818466
+ImageNet test,CLIP,n03042490_7583_n03042490.JPEG,1,center,0.977692459775238
+ImageNet test,CLIP,n03042490_7851_n03042490.JPEG,1,center,0.8977403955622203
+ImageNet test,CLIP,n03042490_793_n03042490.JPEG,1,center,0.9956803092389248
+ImageNet test,CLIP,n03042490_8072_n03042490.JPEG,1,center,0.999893459755219
+ImageNet test,CLIP,n03042490_8114_n03042490.JPEG,1,center,0.9213452848684198
+ImageNet test,CLIP,n03042490_8127_n03042490.JPEG,1,center,0.9997565037779191
+ImageNet test,CLIP,n03042490_8196_n03042490.JPEG,1,center,0.9634282458298973
+ImageNet test,CLIP,n03042490_8228_n03042490.JPEG,1,center,0.9890519025605389
+ImageNet test,CLIP,n03042490_8255_n03042490.JPEG,1,center,0.9997923599160906
+ImageNet test,CLIP,n03042490_8405_n03042490.JPEG,1,center,0.9999835518879016
+ImageNet test,CLIP,n03042490_8461_n03042490.JPEG,1,center,0.9781412689581446
+ImageNet test,CLIP,n03042490_850_n03042490.JPEG,1,center,0.999542253161018
+ImageNet test,CLIP,n03042490_8523_n03042490.JPEG,1,center,0.13530196204302775
+ImageNet test,CLIP,n03042490_858_n03042490.JPEG,1,center,0.9882348475981249
+ImageNet test,CLIP,n03042490_8636_n03042490.JPEG,1,center,0.9958921876119876
+ImageNet test,CLIP,n03042490_8690_n03042490.JPEG,1,center,0.8351458599312193
+ImageNet test,CLIP,n03042490_8740_n03042490.JPEG,1,center,0.9997967136496847
+ImageNet test,CLIP,n03042490_8767_n03042490.JPEG,1,center,0.7251189808653551
+ImageNet test,CLIP,n03042490_8840_n03042490.JPEG,1,center,0.9846878913519634
+ImageNet test,CLIP,n03042490_9051_n03042490.JPEG,1,center,0.9998669075810889
+ImageNet test,CLIP,n03042490_963_n03042490.JPEG,1,center,0.8970271285456057
+ImageNet test,CLIP,n03042490_973_n03042490.JPEG,1,center,0.9998368131772302
+ImageNet test,CLIP,n03042490_9886_n03042490.JPEG,1,center,0.9978280835874946
+ImageNet test,CLIP,n03042490_9996_n03042490.JPEG,1,center,0.9974945133411706
+ImageNet test,CLIP,n04326547_10050_n04326547.JPEG,1,center,0.999989064834066
+ImageNet test,CLIP,n04326547_10175_n04326547.JPEG,1,center,0.9999984404339262
+ImageNet test,CLIP,n04326547_10502_n04326547.JPEG,1,center,0.9999994419034698
+ImageNet test,CLIP,n04326547_10656_n04326547.JPEG,1,center,0.08837528803793165
+ImageNet test,CLIP,n04326547_10675_n04326547.JPEG,1,center,0.9820510645789828
+ImageNet test,CLIP,n04326547_11060_n04326547.JPEG,1,center,0.999753739226423
+ImageNet test,CLIP,n04326547_11268_n04326547.JPEG,1,center,0.7357832240064535
+ImageNet test,CLIP,n04326547_11480_n04326547.JPEG,1,center,0.999997874874202
+ImageNet test,CLIP,n04326547_11670_n04326547.JPEG,1,center,0.9999818991016206
+ImageNet test,CLIP,n04326547_11762_n04326547.JPEG,1,center,0.996053089584919
+ImageNet test,CLIP,n04326547_1202_n04326547.JPEG,1,center,0.9967638101114703
+ImageNet test,CLIP,n04326547_1207_n04326547.JPEG,1,center,0.9999407087954039
+ImageNet test,CLIP,n04326547_12132_n04326547.JPEG,1,center,0.9502959640353534
+ImageNet test,CLIP,n04326547_12162_n04326547.JPEG,1,center,0.01033610759027117
+ImageNet test,CLIP,n04326547_12179_n04326547.JPEG,1,center,0.9999985910515904
+ImageNet test,CLIP,n04326547_12240_n04326547.JPEG,1,center,0.9999966465241961
+ImageNet test,CLIP,n04326547_1249_n04326547.JPEG,1,center,0.9977612670664723
+ImageNet test,CLIP,n04326547_1291_n04326547.JPEG,1,center,0.8260996787680096
+ImageNet test,CLIP,n04326547_12932_n04326547.JPEG,1,center,0.9999836973746529
+ImageNet test,CLIP,n04326547_13650_n04326547.JPEG,1,center,0.9999998963720574
+ImageNet test,CLIP,n04326547_1373_n04326547.JPEG,1,center,0.973231488615348
+ImageNet test,CLIP,n04326547_1384_n04326547.JPEG,1,center,0.9373346340778772
+ImageNet test,CLIP,n04326547_14062_n04326547.JPEG,1,center,0.9576263848750687
+ImageNet test,CLIP,n04326547_14234_n04326547.JPEG,1,center,0.9990425208269486
+ImageNet test,CLIP,n04326547_1433_n04326547.JPEG,1,center,0.9983004173442421
+ImageNet test,CLIP,n04326547_14654_n04326547.JPEG,1,center,0.9999796743540165
+ImageNet test,CLIP,n04326547_14734_n04326547.JPEG,1,center,0.9742135851523023
+ImageNet test,CLIP,n04326547_14834_n04326547.JPEG,1,center,0.9994210056861631
+ImageNet test,CLIP,n04326547_14921_n04326547.JPEG,1,center,0.9986157114776417
+ImageNet test,CLIP,n04326547_1589_n04326547.JPEG,1,center,0.9999965549442978
+ImageNet test,CLIP,n04326547_15916_n04326547.JPEG,1,center,0.9997351902928885
+ImageNet test,CLIP,n04326547_1603_n04326547.JPEG,1,center,0.9995837954560026
+ImageNet test,CLIP,n04326547_1630_n04326547.JPEG,1,center,0.9976873192325777
+ImageNet test,CLIP,n04326547_1643_n04326547.JPEG,1,center,0.4482195446265442
+ImageNet test,CLIP,n04326547_16736_n04326547.JPEG,1,center,0.9997168508062663
+ImageNet test,CLIP,n04326547_16924_n04326547.JPEG,1,center,0.9999822275128827
+ImageNet test,CLIP,n04326547_17184_n04326547.JPEG,1,center,0.08634590950248311
+ImageNet test,CLIP,n04326547_1720_n04326547.JPEG,1,center,0.9999880529475741
+ImageNet test,CLIP,n04326547_17225_n04326547.JPEG,1,center,0.999527584924837
+ImageNet test,CLIP,n04326547_17309_n04326547.JPEG,1,center,0.9869262599611431
+ImageNet test,CLIP,n04326547_1827_n04326547.JPEG,1,center,0.9993677293986735
+ImageNet test,CLIP,n04326547_18735_n04326547.JPEG,1,center,0.9991448286998696
+ImageNet test,CLIP,n04326547_19897_n04326547.JPEG,1,center,0.9995805283117845
+ImageNet test,CLIP,n04326547_20120_n04326547.JPEG,1,center,0.9999863455568974
+ImageNet test,CLIP,n04326547_2093_n04326547.JPEG,1,center,0.9997598548531812
+ImageNet test,CLIP,n04326547_21027_n04326547.JPEG,1,center,0.07470777118417113
+ImageNet test,CLIP,n04326547_21125_n04326547.JPEG,1,center,0.8403064355896638
+ImageNet test,CLIP,n04326547_2121_n04326547.JPEG,1,center,0.9999939519571966
+ImageNet test,CLIP,n04326547_21404_n04326547.JPEG,1,center,0.9831519874062423
+ImageNet test,CLIP,n04326547_2153_n04326547.JPEG,1,center,0.9283636225022296
+ImageNet test,CLIP,n04326547_21731_n04326547.JPEG,1,center,0.9999981588943992
+ImageNet test,CLIP,n04326547_2324_n04326547.JPEG,1,center,0.44362168718095807
+ImageNet test,CLIP,n04326547_2450_n04326547.JPEG,1,center,0.9999876813912587
+ImageNet test,CLIP,n04326547_2498_n04326547.JPEG,1,center,0.9998406348134206
+ImageNet test,CLIP,n04326547_25140_n04326547.JPEG,1,center,0.9922377862861101
+ImageNet test,CLIP,n04326547_26373_n04326547.JPEG,1,center,0.24282324347304582
+ImageNet test,CLIP,n04326547_2738_n04326547.JPEG,1,center,0.9994678030254779
+ImageNet test,CLIP,n04326547_2824_n04326547.JPEG,1,center,0.9999935171861299
+ImageNet test,CLIP,n04326547_2915_n04326547.JPEG,1,center,0.9996826150672409
+ImageNet test,CLIP,n04326547_2980_n04326547.JPEG,1,center,0.9999982394597715
+ImageNet test,CLIP,n04326547_3035_n04326547.JPEG,1,center,0.9999999711181851
+ImageNet test,CLIP,n04326547_3094_n04326547.JPEG,1,center,0.999995173898832
+ImageNet test,CLIP,n04326547_3236_n04326547.JPEG,1,center,0.9895349768418338
+ImageNet test,CLIP,n04326547_3301_n04326547.JPEG,1,center,0.999914884545555
+ImageNet test,CLIP,n04326547_3325_n04326547.JPEG,1,center,0.99975045400618
+ImageNet test,CLIP,n04326547_3432_n04326547.JPEG,1,center,0.999660712353602
+ImageNet test,CLIP,n04326547_3656_n04326547.JPEG,1,center,0.9999965519855668
+ImageNet test,CLIP,n04326547_3764_n04326547.JPEG,1,center,0.9999981960526727
+ImageNet test,CLIP,n04326547_3782_n04326547.JPEG,1,center,0.9999989020908894
+ImageNet test,CLIP,n04326547_3952_n04326547.JPEG,1,center,0.9998801990503525
+ImageNet test,CLIP,n04326547_3968_n04326547.JPEG,1,center,0.9999970337166796
+ImageNet test,CLIP,n04326547_398_n04326547.JPEG,1,center,0.9999952866669632
+ImageNet test,CLIP,n04326547_4004_n04326547.JPEG,1,center,0.4060779277727671
+ImageNet test,CLIP,n04326547_4159_n04326547.JPEG,1,center,0.9999890256370322
+ImageNet test,CLIP,n04326547_4421_n04326547.JPEG,1,center,0.9961502751589244
+ImageNet test,CLIP,n04326547_4438_n04326547.JPEG,1,center,0.3934164325802539
+ImageNet test,CLIP,n04326547_4663_n04326547.JPEG,1,center,0.9986420126845804
+ImageNet test,CLIP,n04326547_4669_n04326547.JPEG,1,center,0.3987044932092451
+ImageNet test,CLIP,n04326547_4781_n04326547.JPEG,1,center,0.9999975672300181
+ImageNet test,CLIP,n04326547_5169_n04326547.JPEG,1,center,0.9999999637404122
+ImageNet test,CLIP,n04326547_5335_n04326547.JPEG,1,center,0.9983630256269758
+ImageNet test,CLIP,n04326547_5618_n04326547.JPEG,1,center,0.6723352586220998
+ImageNet test,CLIP,n04326547_5637_n04326547.JPEG,1,center,0.6058215274824543
+ImageNet test,CLIP,n04326547_5793_n04326547.JPEG,1,center,0.9999989968519274
+ImageNet test,CLIP,n04326547_5909_n04326547.JPEG,1,center,0.9994779409005392
+ImageNet test,CLIP,n04326547_5912_n04326547.JPEG,1,center,0.9999944066393158
+ImageNet test,CLIP,n04326547_5948_n04326547.JPEG,1,center,0.9999997844937187
+ImageNet test,CLIP,n04326547_5956_n04326547.JPEG,1,center,0.9116085456947005
+ImageNet test,CLIP,n04326547_610_n04326547.JPEG,1,center,0.9653129643651174
+ImageNet test,CLIP,n04326547_6119_n04326547.JPEG,1,center,0.04397859406373747
+ImageNet test,CLIP,n04326547_6272_n04326547.JPEG,1,center,0.6671483443781494
+ImageNet test,CLIP,n04326547_6314_n04326547.JPEG,1,center,0.9999538732022285
+ImageNet test,CLIP,n04326547_6338_n04326547.JPEG,1,center,0.9999916770676457
+ImageNet test,CLIP,n04326547_6382_n04326547.JPEG,1,center,0.9999122619565335
+ImageNet test,CLIP,n04326547_6491_n04326547.JPEG,1,center,0.7068759994670356
+ImageNet test,CLIP,n04326547_6517_n04326547.JPEG,1,center,0.9077632612341584
+ImageNet test,CLIP,n04326547_6604_n04326547.JPEG,1,center,0.9999444532230467
+ImageNet test,CLIP,n04326547_6793_n04326547.JPEG,1,center,0.9999999492757695
+ImageNet test,CLIP,n04326547_6824_n04326547.JPEG,1,center,0.9999726051598999
+ImageNet test,CLIP,n04326547_6892_n04326547.JPEG,1,center,0.9997084226456573
+ImageNet test,CLIP,n04326547_6934_n04326547.JPEG,1,center,0.010924333927581511
+ImageNet test,CLIP,n04326547_6967_n04326547.JPEG,1,center,0.98085003581539
+ImageNet test,CLIP,n04326547_7034_n04326547.JPEG,1,center,0.36606261955023306
+ImageNet test,CLIP,n04326547_7168_n04326547.JPEG,1,center,0.9999270423790015
+ImageNet test,CLIP,n04326547_7202_n04326547.JPEG,1,center,0.8790757723912643
+ImageNet test,CLIP,n04326547_7230_n04326547.JPEG,1,center,0.8903205545473886
+ImageNet test,CLIP,n04326547_7433_n04326547.JPEG,1,center,0.9996559379378749
+ImageNet test,CLIP,n04326547_757_n04326547.JPEG,1,center,0.9999734475217398
+ImageNet test,CLIP,n04326547_7583_n04326547.JPEG,1,center,0.9999500395589911
+ImageNet test,CLIP,n04326547_7613_n04326547.JPEG,1,center,0.9933517883834709
+ImageNet test,CLIP,n04326547_789_n04326547.JPEG,1,center,0.9823683701718647
+ImageNet test,CLIP,n04326547_7943_n04326547.JPEG,1,center,0.9999999426907751
+ImageNet test,CLIP,n04326547_8065_n04326547.JPEG,1,center,0.843615374800979
+ImageNet test,CLIP,n04326547_8084_n04326547.JPEG,1,center,0.9992534528403338
+ImageNet test,CLIP,n04326547_8233_n04326547.JPEG,1,center,0.9999737807828784
+ImageNet test,CLIP,n04326547_824_n04326547.JPEG,1,center,0.9841435303337727
+ImageNet test,CLIP,n04326547_826_n04326547.JPEG,1,center,0.9992642466449979
+ImageNet test,CLIP,n04326547_8573_n04326547.JPEG,1,center,0.9982216374898509
+ImageNet test,CLIP,n04326547_8897_n04326547.JPEG,1,center,0.999821895328476
+ImageNet test,CLIP,n04326547_896_n04326547.JPEG,1,center,0.999908479889243
+ImageNet test,CLIP,n04326547_8976_n04326547.JPEG,1,center,0.9999923169761139
+ImageNet test,CLIP,n04326547_9469_n04326547.JPEG,1,center,0.9612057346797509
+ImageNet test,CLIP,n04326547_9519_n04326547.JPEG,1,center,0.9998677878530148
+ImageNet test,CLIP,n04326547_9568_n04326547.JPEG,1,center,0.45033168783316063
+ImageNet test,CLIP,n04326547_9704_n04326547.JPEG,1,center,0.9999274827271032
+ImageNet test,CLIP,n04326547_9714_n04326547.JPEG,1,center,0.9663428520306998
+ImageNet test,CLIP,n09246464_10075_n09246464.JPEG,0,center,0.001460448372212225
+ImageNet test,CLIP,n09246464_10152_n09246464.JPEG,0,center,0.005343167476105099
+ImageNet test,CLIP,n09246464_10281_n09246464.JPEG,0,center,0.010341918849846844
+ImageNet test,CLIP,n09246464_10322_n09246464.JPEG,0,center,0.0006061804138221976
+ImageNet test,CLIP,n09246464_11027_n09246464.JPEG,0,center,0.0032126121352078667
+ImageNet test,CLIP,n09246464_11190_n09246464.JPEG,0,center,0.014628625954659165
+ImageNet test,CLIP,n09246464_11234_n09246464.JPEG,0,center,0.018378711605297058
+ImageNet test,CLIP,n09246464_11271_n09246464.JPEG,0,center,0.0002322379322037305
+ImageNet test,CLIP,n09246464_11283_n09246464.JPEG,0,center,6.105264183196115e-05
+ImageNet test,CLIP,n09246464_11831_n09246464.JPEG,0,center,8.346868568670596e-07
+ImageNet test,CLIP,n09246464_11893_n09246464.JPEG,0,center,9.437301503710536e-06
+ImageNet test,CLIP,n09246464_11895_n09246464.JPEG,0,center,0.0031921777088626266
+ImageNet test,CLIP,n09246464_11981_n09246464.JPEG,0,center,0.9788975475116473
+ImageNet test,CLIP,n09246464_11990_n09246464.JPEG,0,center,0.0004901841321551715
+ImageNet test,CLIP,n09246464_12043_n09246464.JPEG,0,center,5.054346921757276e-07
+ImageNet test,CLIP,n09246464_12215_n09246464.JPEG,0,center,0.003794283231792293
+ImageNet test,CLIP,n09246464_12648_n09246464.JPEG,0,center,0.0016607020087761443
+ImageNet test,CLIP,n09246464_13296_n09246464.JPEG,0,center,0.41172709211597036
+ImageNet test,CLIP,n09246464_13404_n09246464.JPEG,0,center,5.197697260032847e-06
+ImageNet test,CLIP,n09246464_13694_n09246464.JPEG,0,center,0.0286941476537936
+ImageNet test,CLIP,n09246464_13723_n09246464.JPEG,0,center,0.9529402380658379
+ImageNet test,CLIP,n09246464_1399_n09246464.JPEG,0,center,4.453677747115826e-05
+ImageNet test,CLIP,n09246464_14003_n09246464.JPEG,0,center,2.903494791021097e-06
+ImageNet test,CLIP,n09246464_14015_n09246464.JPEG,0,center,0.009192561385961749
+ImageNet test,CLIP,n09246464_14265_n09246464.JPEG,0,center,0.007995454031747732
+ImageNet test,CLIP,n09246464_14451_n09246464.JPEG,0,center,0.0004541352890608368
+ImageNet test,CLIP,n09246464_14888_n09246464.JPEG,0,center,3.829908470874966e-05
+ImageNet test,CLIP,n09246464_15271_n09246464.JPEG,0,center,4.0832405468328575e-05
+ImageNet test,CLIP,n09246464_16301_n09246464.JPEG,0,center,0.13010687991406453
+ImageNet test,CLIP,n09246464_16619_n09246464.JPEG,0,center,2.8831159242243844e-05
+ImageNet test,CLIP,n09246464_16699_n09246464.JPEG,0,center,0.0002931389114542175
+ImageNet test,CLIP,n09246464_16941_n09246464.JPEG,0,center,0.000577825281044043
+ImageNet test,CLIP,n09246464_17372_n09246464.JPEG,0,center,3.9948076557276203e-08
+ImageNet test,CLIP,n09246464_17509_n09246464.JPEG,0,center,0.000291158359619855
+ImageNet test,CLIP,n09246464_17626_n09246464.JPEG,0,center,4.058462216225435e-06
+ImageNet test,CLIP,n09246464_17658_n09246464.JPEG,0,center,0.00021890000524984058
+ImageNet test,CLIP,n09246464_18020_n09246464.JPEG,0,center,0.00042049759769576873
+ImageNet test,CLIP,n09246464_18080_n09246464.JPEG,0,center,0.140109430388359
+ImageNet test,CLIP,n09246464_18379_n09246464.JPEG,0,center,0.010431394788997137
+ImageNet test,CLIP,n09246464_19751_n09246464.JPEG,0,center,0.0346809371951718
+ImageNet test,CLIP,n09246464_20009_n09246464.JPEG,0,center,0.00012522056411775394
+ImageNet test,CLIP,n09246464_20108_n09246464.JPEG,0,center,0.0016282460576481975
+ImageNet test,CLIP,n09246464_20157_n09246464.JPEG,0,center,0.002563328487811848
+ImageNet test,CLIP,n09246464_20181_n09246464.JPEG,0,center,2.4180477588970996e-06
+ImageNet test,CLIP,n09246464_20204_n09246464.JPEG,0,center,0.0001899771806868081
+ImageNet test,CLIP,n09246464_2045_n09246464.JPEG,0,center,0.0012523484865786844
+ImageNet test,CLIP,n09246464_20661_n09246464.JPEG,0,center,0.00024963985414385256
+ImageNet test,CLIP,n09246464_21388_n09246464.JPEG,0,center,0.009631112528869506
+ImageNet test,CLIP,n09246464_2139_n09246464.JPEG,0,center,0.028591977022578072
+ImageNet test,CLIP,n09246464_21570_n09246464.JPEG,0,center,0.2975290391402825
+ImageNet test,CLIP,n09246464_21766_n09246464.JPEG,0,center,0.00010699713709548472
+ImageNet test,CLIP,n09246464_21956_n09246464.JPEG,0,center,0.0001296589734609742
+ImageNet test,CLIP,n09246464_22578_n09246464.JPEG,0,center,0.00012207612328690885
+ImageNet test,CLIP,n09246464_22965_n09246464.JPEG,0,center,4.831969207640863e-07
+ImageNet test,CLIP,n09246464_23178_n09246464.JPEG,0,center,0.0005350290277672583
+ImageNet test,CLIP,n09246464_23207_n09246464.JPEG,0,center,6.692499782048222e-06
+ImageNet test,CLIP,n09246464_23234_n09246464.JPEG,0,center,0.001954065562279772
+ImageNet test,CLIP,n09246464_24073_n09246464.JPEG,0,center,0.008761090013725898
+ImageNet test,CLIP,n09246464_24472_n09246464.JPEG,0,center,9.834458709933045e-07
+ImageNet test,CLIP,n09246464_24497_n09246464.JPEG,0,center,0.18989507398398356
+ImageNet test,CLIP,n09246464_2465_n09246464.JPEG,0,center,0.0002999392848470291
+ImageNet test,CLIP,n09246464_24859_n09246464.JPEG,0,center,0.36193388212511535
+ImageNet test,CLIP,n09246464_25382_n09246464.JPEG,0,center,8.787196301892383e-06
+ImageNet test,CLIP,n09246464_25813_n09246464.JPEG,0,center,0.00017665586697124564
+ImageNet test,CLIP,n09246464_25817_n09246464.JPEG,0,center,0.0003602175826868384
+ImageNet test,CLIP,n09246464_2612_n09246464.JPEG,0,center,7.60612973863592e-05
+ImageNet test,CLIP,n09246464_27906_n09246464.JPEG,0,center,0.0010037676138977044
+ImageNet test,CLIP,n09246464_27924_n09246464.JPEG,0,center,0.002818906296649641
+ImageNet test,CLIP,n09246464_30876_n09246464.JPEG,0,center,0.1289787727230786
+ImageNet test,CLIP,n09246464_31478_n09246464.JPEG,0,center,1.9515170172995894e-07
+ImageNet test,CLIP,n09246464_32035_n09246464.JPEG,0,center,9.76341030613157e-05
+ImageNet test,CLIP,n09246464_32386_n09246464.JPEG,0,center,0.0009882451902687775
+ImageNet test,CLIP,n09246464_32387_n09246464.JPEG,0,center,0.007262634119797163
+ImageNet test,CLIP,n09246464_3298_n09246464.JPEG,0,center,0.0018660819845160027
+ImageNet test,CLIP,n09246464_3299_n09246464.JPEG,0,center,0.1391891135804363
+ImageNet test,CLIP,n09246464_33073_n09246464.JPEG,0,center,0.0022940305009752724
+ImageNet test,CLIP,n09246464_33303_n09246464.JPEG,0,center,0.16469713967316166
+ImageNet test,CLIP,n09246464_33516_n09246464.JPEG,0,center,0.018303692338428785
+ImageNet test,CLIP,n09246464_34196_n09246464.JPEG,0,center,0.00010308176934570277
+ImageNet test,CLIP,n09246464_342_n09246464.JPEG,0,center,0.0012679899755184123
+ImageNet test,CLIP,n09246464_34615_n09246464.JPEG,0,center,0.00014127166747498725
+ImageNet test,CLIP,n09246464_34903_n09246464.JPEG,0,center,0.011314052697989347
+ImageNet test,CLIP,n09246464_35444_n09246464.JPEG,0,center,0.025698243904775094
+ImageNet test,CLIP,n09246464_36711_n09246464.JPEG,0,center,0.8200161926321886
+ImageNet test,CLIP,n09246464_3679_n09246464.JPEG,0,center,0.21303849016463158
+ImageNet test,CLIP,n09246464_3681_n09246464.JPEG,0,center,0.09112559843053568
+ImageNet test,CLIP,n09246464_3686_n09246464.JPEG,0,center,4.012607371886432e-07
+ImageNet test,CLIP,n09246464_37196_n09246464.JPEG,0,center,0.013413791339567795
+ImageNet test,CLIP,n09246464_38362_n09246464.JPEG,0,center,0.0143645914075723
+ImageNet test,CLIP,n09246464_38600_n09246464.JPEG,0,center,0.01610343738989525
+ImageNet test,CLIP,n09246464_38741_n09246464.JPEG,0,center,0.02731737146141079
+ImageNet test,CLIP,n09246464_39602_n09246464.JPEG,0,center,0.0003285421892340169
+ImageNet test,CLIP,n09246464_3991_n09246464.JPEG,0,center,0.09164915140394654
+ImageNet test,CLIP,n09246464_41366_n09246464.JPEG,0,center,0.07614363048933129
+ImageNet test,CLIP,n09246464_41370_n09246464.JPEG,0,center,0.003196279839830617
+ImageNet test,CLIP,n09246464_41990_n09246464.JPEG,0,center,0.07038820133044953
+ImageNet test,CLIP,n09246464_43102_n09246464.JPEG,0,center,0.00890252037662039
+ImageNet test,CLIP,n09246464_45925_n09246464.JPEG,0,center,0.00034848337385896014
+ImageNet test,CLIP,n09246464_46217_n09246464.JPEG,0,center,0.12243132538013281
+ImageNet test,CLIP,n09246464_46361_n09246464.JPEG,0,center,0.0006840172603111897
+ImageNet test,CLIP,n09246464_4841_n09246464.JPEG,0,center,0.0006976086300894076
+ImageNet test,CLIP,n09246464_49236_n09246464.JPEG,0,center,9.370583079394713e-05
+ImageNet test,CLIP,n09246464_50611_n09246464.JPEG,0,center,8.094855378219578e-05
+ImageNet test,CLIP,n09246464_5165_n09246464.JPEG,0,center,0.037484848266061944
+ImageNet test,CLIP,n09246464_53230_n09246464.JPEG,0,center,9.816420533448832e-05
+ImageNet test,CLIP,n09246464_5589_n09246464.JPEG,0,center,0.9809378208615901
+ImageNet test,CLIP,n09246464_5780_n09246464.JPEG,0,center,0.7641574781244613
+ImageNet test,CLIP,n09246464_5799_n09246464.JPEG,0,center,0.0024033479191488223
+ImageNet test,CLIP,n09246464_5821_n09246464.JPEG,0,center,0.0148290457380465
+ImageNet test,CLIP,n09246464_5985_n09246464.JPEG,0,center,3.296626905106238e-06
+ImageNet test,CLIP,n09246464_6003_n09246464.JPEG,0,center,2.77560294045663e-05
+ImageNet test,CLIP,n09246464_6189_n09246464.JPEG,0,center,3.291147093098256e-05
+ImageNet test,CLIP,n09246464_66762_n09246464.JPEG,0,center,0.0034198856353880288
+ImageNet test,CLIP,n09246464_69748_n09246464.JPEG,0,center,1.8524162598891684e-06
+ImageNet test,CLIP,n09246464_71128_n09246464.JPEG,0,center,0.06341778257352013
+ImageNet test,CLIP,n09246464_7167_n09246464.JPEG,0,center,0.0010043460908318097
+ImageNet test,CLIP,n09246464_71791_n09246464.JPEG,0,center,0.5154705075108865
+ImageNet test,CLIP,n09246464_72982_n09246464.JPEG,0,center,0.0014648050718277504
+ImageNet test,CLIP,n09246464_73938_n09246464.JPEG,0,center,0.011458860047800806
+ImageNet test,CLIP,n09246464_77687_n09246464.JPEG,0,center,0.17656052170627792
+ImageNet test,CLIP,n09246464_79843_n09246464.JPEG,0,center,0.00019570312461260263
+ImageNet test,CLIP,n09246464_7984_n09246464.JPEG,0,center,0.0001280875206258941
+ImageNet test,CLIP,n09246464_8110_n09246464.JPEG,0,center,0.13117125674520613
+ImageNet test,CLIP,n09246464_8245_n09246464.JPEG,0,center,0.006758116276164296
+ImageNet test,CLIP,n09246464_85133_n09246464.JPEG,0,center,0.004648473011277108
+ImageNet test,CLIP,n09246464_8547_n09246464.JPEG,0,center,0.03838625901203558
+ImageNet test,CLIP,n09246464_8678_n09246464.JPEG,0,center,0.00030828559530504093
+ImageNet test,CLIP,n09246464_8685_n09246464.JPEG,0,center,0.0002472714774434304
+ImageNet test,CLIP,n09246464_8765_n09246464.JPEG,0,center,0.001987034414013035
+ImageNet test,CLIP,n09246464_88053_n09246464.JPEG,0,center,0.00045397213722156204
+ImageNet test,CLIP,n09246464_88788_n09246464.JPEG,0,center,5.187220163532269e-07
+ImageNet test,CLIP,n09246464_9035_n09246464.JPEG,0,center,0.015087580239678192
+ImageNet test,CLIP,n09246464_90861_n09246464.JPEG,0,center,0.0007763263194391477
+ImageNet test,CLIP,n09246464_9151_n09246464.JPEG,0,center,9.654855673933282e-05
+ImageNet test,CLIP,n09246464_9185_n09246464.JPEG,0,center,1.5106843165832935e-07
+ImageNet test,CLIP,n09246464_93314_n09246464.JPEG,0,center,0.002065455812559185
+ImageNet test,CLIP,n09246464_9473_n09246464.JPEG,0,center,0.0001711312363431915
+ImageNet test,CLIP,n09246464_9995_n09246464.JPEG,0,center,0.0002513342488575786
+ImageNet test,CLIP,n09468604_10154_n09468604.JPEG,0,center,0.006401442922105651
+ImageNet test,CLIP,n09468604_1017_n09468604.JPEG,0,center,0.5317217160788207
+ImageNet test,CLIP,n09468604_10320_n09468604.JPEG,0,center,6.571911658658239e-05
+ImageNet test,CLIP,n09468604_11301_n09468604.JPEG,0,center,0.004224563958531122
+ImageNet test,CLIP,n09468604_117_n09468604.JPEG,0,center,0.001442566222154451
+ImageNet test,CLIP,n09468604_1227_n09468604.JPEG,0,center,1.404817221073004e-06
+ImageNet test,CLIP,n09468604_1228_n09468604.JPEG,0,center,2.01016952106795e-06
+ImageNet test,CLIP,n09468604_126601_n09468604.JPEG,0,center,1.5693286023073319e-06
+ImageNet test,CLIP,n09468604_1270_n09468604.JPEG,0,center,0.0027356053458942285
+ImageNet test,CLIP,n09468604_14130_n09468604.JPEG,0,center,4.6322157793878076e-05
+ImageNet test,CLIP,n09468604_1446_n09468604.JPEG,0,center,0.003175251529893076
+ImageNet test,CLIP,n09468604_14516_n09468604.JPEG,0,center,3.5190255315810494e-06
+ImageNet test,CLIP,n09468604_15283_n09468604.JPEG,0,center,0.005669688675487982
+ImageNet test,CLIP,n09468604_15728_n09468604.JPEG,0,center,3.41982607311189e-05
+ImageNet test,CLIP,n09468604_15761_n09468604.JPEG,0,center,0.00021255672943466854
+ImageNet test,CLIP,n09468604_16053_n09468604.JPEG,0,center,3.1518427815569374e-06
+ImageNet test,CLIP,n09468604_16224_n09468604.JPEG,0,center,4.1354243976553056e-05
+ImageNet test,CLIP,n09468604_16289_n09468604.JPEG,0,center,0.0006083941024059771
+ImageNet test,CLIP,n09468604_16628_n09468604.JPEG,0,center,4.993452426443137e-05
+ImageNet test,CLIP,n09468604_17147_n09468604.JPEG,0,center,1.0050378852313037e-05
+ImageNet test,CLIP,n09468604_17164_n09468604.JPEG,0,center,0.01680978771039338
+ImageNet test,CLIP,n09468604_17442_n09468604.JPEG,0,center,0.019854737676187718
+ImageNet test,CLIP,n09468604_18414_n09468604.JPEG,0,center,1.1396155525328163e-06
+ImageNet test,CLIP,n09468604_18448_n09468604.JPEG,0,center,0.00028220077183415684
+ImageNet test,CLIP,n09468604_18945_n09468604.JPEG,0,center,1.7467040600481608e-07
+ImageNet test,CLIP,n09468604_19788_n09468604.JPEG,0,center,0.0003452710453206757
+ImageNet test,CLIP,n09468604_20029_n09468604.JPEG,0,center,0.00041839042539881745
+ImageNet test,CLIP,n09468604_20324_n09468604.JPEG,0,center,8.156494033857714e-05
+ImageNet test,CLIP,n09468604_21132_n09468604.JPEG,0,center,7.729048916578064e-05
+ImageNet test,CLIP,n09468604_21589_n09468604.JPEG,0,center,8.457966003179138e-06
+ImageNet test,CLIP,n09468604_22435_n09468604.JPEG,0,center,0.0006566034296644904
+ImageNet test,CLIP,n09468604_22643_n09468604.JPEG,0,center,0.00041088945858735256
+ImageNet test,CLIP,n09468604_22951_n09468604.JPEG,0,center,3.273697405179292e-06
+ImageNet test,CLIP,n09468604_23259_n09468604.JPEG,0,center,8.10976338411972e-06
+ImageNet test,CLIP,n09468604_23646_n09468604.JPEG,0,center,0.04823012031270299
+ImageNet test,CLIP,n09468604_23813_n09468604.JPEG,0,center,0.00028603556489586193
+ImageNet test,CLIP,n09468604_25498_n09468604.JPEG,0,center,0.00019406458385771218
+ImageNet test,CLIP,n09468604_25771_n09468604.JPEG,0,center,0.0015991106248225838
+ImageNet test,CLIP,n09468604_27147_n09468604.JPEG,0,center,4.579617772856916e-05
+ImageNet test,CLIP,n09468604_27323_n09468604.JPEG,0,center,0.009707517390334047
+ImageNet test,CLIP,n09468604_27727_n09468604.JPEG,0,center,4.4896074081455905e-06
+ImageNet test,CLIP,n09468604_27741_n09468604.JPEG,0,center,0.03808691890473665
+ImageNet test,CLIP,n09468604_30477_n09468604.JPEG,0,center,3.1299154185860104e-05
+ImageNet test,CLIP,n09468604_30559_n09468604.JPEG,0,center,0.0005590518523628613
+ImageNet test,CLIP,n09468604_31832_n09468604.JPEG,0,center,1.40119025251047e-05
+ImageNet test,CLIP,n09468604_32135_n09468604.JPEG,0,center,5.294247475772241e-06
+ImageNet test,CLIP,n09468604_33050_n09468604.JPEG,0,center,0.0004613824184473434
+ImageNet test,CLIP,n09468604_33112_n09468604.JPEG,0,center,3.984361408247631e-05
+ImageNet test,CLIP,n09468604_336_n09468604.JPEG,0,center,1.1210637292731846e-05
+ImageNet test,CLIP,n09468604_35087_n09468604.JPEG,0,center,0.0005378686303099007
+ImageNet test,CLIP,n09468604_3509_n09468604.JPEG,0,center,0.0013192530413148713
+ImageNet test,CLIP,n09468604_35938_n09468604.JPEG,0,center,0.0017639370355590578
+ImageNet test,CLIP,n09468604_35985_n09468604.JPEG,0,center,1.331884170791122e-06
+ImageNet test,CLIP,n09468604_36761_n09468604.JPEG,0,center,0.0020687351570111345
+ImageNet test,CLIP,n09468604_36764_n09468604.JPEG,0,center,8.290069534573935e-06
+ImageNet test,CLIP,n09468604_37803_n09468604.JPEG,0,center,1.2961596495888592e-05
+ImageNet test,CLIP,n09468604_381_n09468604.JPEG,0,center,0.06307276015691606
+ImageNet test,CLIP,n09468604_40602_n09468604.JPEG,0,center,1.37428049732892e-05
+ImageNet test,CLIP,n09468604_43429_n09468604.JPEG,0,center,4.3968471211815773e-07
+ImageNet test,CLIP,n09468604_44631_n09468604.JPEG,0,center,3.303767823234971e-05
+ImageNet test,CLIP,n09468604_46566_n09468604.JPEG,0,center,6.599459087397688e-06
+ImageNet test,CLIP,n09468604_47076_n09468604.JPEG,0,center,7.895038713147582e-08
+ImageNet test,CLIP,n09468604_4718_n09468604.JPEG,0,center,6.036031910711461e-06
+ImageNet test,CLIP,n09468604_48139_n09468604.JPEG,0,center,0.0017619347613440726
+ImageNet test,CLIP,n09468604_49046_n09468604.JPEG,0,center,0.014509798015745997
+ImageNet test,CLIP,n09468604_49077_n09468604.JPEG,0,center,0.0002549339491872862
+ImageNet test,CLIP,n09468604_49987_n09468604.JPEG,0,center,1.0444662655281928e-06
+ImageNet test,CLIP,n09468604_52425_n09468604.JPEG,0,center,6.15614481716414e-05
+ImageNet test,CLIP,n09468604_5259_n09468604.JPEG,0,center,2.1878244885445363e-05
+ImageNet test,CLIP,n09468604_5270_n09468604.JPEG,0,center,0.0002444313469251192
+ImageNet test,CLIP,n09468604_53113_n09468604.JPEG,0,center,0.0005481174900530305
+ImageNet test,CLIP,n09468604_54093_n09468604.JPEG,0,center,6.997805388304086e-05
+ImageNet test,CLIP,n09468604_54551_n09468604.JPEG,0,center,3.0274379408468088e-05
+ImageNet test,CLIP,n09468604_55156_n09468604.JPEG,0,center,0.00016449304994658039
+ImageNet test,CLIP,n09468604_57181_n09468604.JPEG,0,center,0.00047603178966452574
+ImageNet test,CLIP,n09468604_57709_n09468604.JPEG,0,center,0.15714729740195127
+ImageNet test,CLIP,n09468604_57734_n09468604.JPEG,0,center,0.0010861270262518966
+ImageNet test,CLIP,n09468604_57817_n09468604.JPEG,0,center,0.0001579830007441626
+ImageNet test,CLIP,n09468604_58089_n09468604.JPEG,0,center,5.739530556814117e-07
+ImageNet test,CLIP,n09468604_59193_n09468604.JPEG,0,center,3.872791772838164e-05
+ImageNet test,CLIP,n09468604_59348_n09468604.JPEG,0,center,1.5454888990060156e-05
+ImageNet test,CLIP,n09468604_6007_n09468604.JPEG,0,center,1.2486715305268277e-06
+ImageNet test,CLIP,n09468604_607_n09468604.JPEG,0,center,0.0007797084926348466
+ImageNet test,CLIP,n09468604_61717_n09468604.JPEG,0,center,0.00025561188396874774
+ImageNet test,CLIP,n09468604_632_n09468604.JPEG,0,center,0.0029611530080193814
+ImageNet test,CLIP,n09468604_64379_n09468604.JPEG,0,center,4.3312528435409615e-07
+ImageNet test,CLIP,n09468604_65813_n09468604.JPEG,0,center,5.708141978331785e-05
+ImageNet test,CLIP,n09468604_66908_n09468604.JPEG,0,center,0.20886800545858983
+ImageNet test,CLIP,n09468604_67301_n09468604.JPEG,0,center,0.00022541623876935686
+ImageNet test,CLIP,n09468604_68804_n09468604.JPEG,0,center,0.00025496805562151505
+ImageNet test,CLIP,n09468604_69176_n09468604.JPEG,0,center,7.381340940725025e-06
+ImageNet test,CLIP,n09468604_70059_n09468604.JPEG,0,center,7.478913777603381e-07
+ImageNet test,CLIP,n09468604_70072_n09468604.JPEG,0,center,0.006871818972416947
+ImageNet test,CLIP,n09468604_71927_n09468604.JPEG,0,center,0.00017194829789706062
+ImageNet test,CLIP,n09468604_73016_n09468604.JPEG,0,center,0.0014694570608997472
+ImageNet test,CLIP,n09468604_734_n09468604.JPEG,0,center,0.028450034449543683
+ImageNet test,CLIP,n09468604_7454_n09468604.JPEG,0,center,2.5527600493085786e-05
+ImageNet test,CLIP,n09468604_7525_n09468604.JPEG,0,center,0.21294899459232022
+ImageNet test,CLIP,n09468604_7588_n09468604.JPEG,0,center,3.0330593793832104e-06
+ImageNet test,CLIP,n09468604_76400_n09468604.JPEG,0,center,3.825959530684945e-05
+ImageNet test,CLIP,n09468604_7692_n09468604.JPEG,0,center,6.743768578907212e-06
+ImageNet test,CLIP,n09468604_7809_n09468604.JPEG,0,center,8.130147310667467e-05
+ImageNet test,CLIP,n09468604_78919_n09468604.JPEG,0,center,1.4887289484165916e-06
+ImageNet test,CLIP,n09468604_79947_n09468604.JPEG,0,center,0.0002283071829460281
+ImageNet test,CLIP,n09468604_817_n09468604.JPEG,0,center,0.001032826701250701
+ImageNet test,CLIP,n09468604_8265_n09468604.JPEG,0,center,1.8170595020644396e-07
+ImageNet test,CLIP,n09468604_83450_n09468604.JPEG,0,center,0.0001031795209426487
+ImageNet test,CLIP,n09468604_83958_n09468604.JPEG,0,center,0.00016347734414070853
+ImageNet test,CLIP,n09468604_85690_n09468604.JPEG,0,center,2.2521702326421092e-06
+ImageNet test,CLIP,n09468604_85852_n09468604.JPEG,0,center,0.00023926188969568287
+ImageNet test,CLIP,n09468604_8635_n09468604.JPEG,0,center,0.0003102453958010902
+ImageNet test,CLIP,n09468604_88053_n09468604.JPEG,0,center,0.013326804009331653
+ImageNet test,CLIP,n09468604_88070_n09468604.JPEG,0,center,9.206013596095207e-05
+ImageNet test,CLIP,n09468604_88073_n09468604.JPEG,0,center,1.0487978500489104e-05
+ImageNet test,CLIP,n09468604_9703_n09468604.JPEG,0,center,0.00026223507762583646
+ImageNet test,CLIP,n09468604_9856_n09468604.JPEG,0,center,0.0001561580389854673
+ImageNet test,CLIP,n09468604_988_n09468604.JPEG,0,center,5.423629279079123e-05

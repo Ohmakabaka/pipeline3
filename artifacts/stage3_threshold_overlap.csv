@@ -1,0 +1,4 @@
+outcome,positive images (n),mean luma < 0.30,mean gradient < 0.05,luma SD < 0.10
+both_correct,25,11,5,3
+both_wrong,15,8,8,8
+clip_only_correct,22,9,7,6

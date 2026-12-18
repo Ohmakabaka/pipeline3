@@ -1,0 +1,5 @@
+outcome,Negative (y=0),Positive (y=1),total
+both_correct,22,25,47
+clip_only_correct,0,22,22
+dino_only_correct,21,0,21
+both_wrong,2,15,17

@@ -1,0 +1,13 @@
+filename,group,short_label,relative_path,y_true,CLIP,DINOv2
+positive_014.jpg,shared_FN,stone tower on a bright ridge,dataset_merged/train/personal/positive/positive_014.jpg,1,0.0021628784537914,0.0154512187920177
+positive_024.jpg,shared_FN,standing-stone rows on a bright plain,dataset_merged/train/personal/positive/positive_024.jpg,1,0.2455899804101327,0.4093147225606247
+positive_042.jpg,shared_FN,masonry ruin on rock pinnacles in shade,dataset_merged/train/personal/positive/positive_042.jpg,1,0.2886282530737257,0.2810048980685179
+positive_052.jpg,shared_FN,stone wall on a dark slope,dataset_merged/train/personal/positive/positive_052.jpg,1,0.3206092401173781,0.0163360497424043
+positive_002.jpg,clip_only_TP,large stone wall / cliff-side ruin,dataset_merged/train/personal/positive/positive_002.jpg,1,0.9736338513180652,0.3903103920753581
+positive_015.jpg,clip_only_TP,white-and-red stupa group,dataset_merged/train/personal/positive/positive_015.jpg,1,0.9951405146783372,0.3285828132341862
+negative_001.jpg,dino_only_TN,natural rock pillar resembling a tower,dataset_merged/test/personal/negative/negative_001.jpg,0,0.9738097194211052,0.0778708477203971
+negative_012.jpg,dino_only_TN,natural scree resembling masonry,dataset_merged/train/personal/negative/negative_012.jpg,0,0.9713958255436532,0.3098521030289653
+negative_007.jpg,shared_FP,natural boulder pile,dataset_merged/test/personal/negative/negative_007.jpg,0,0.6264478913615485,0.7234332762130246
+negative_043.jpg,shared_FP,cave entrance with railings (boundary case),dataset_merged/train/personal/negative/negative_043.jpg,0,0.9979854973753636,0.5608438338408875
+positive_011.jpg,both_correct,clear stone wall (positive control),dataset_merged/train/personal/positive/positive_011.jpg,1,0.9998129368629324,0.985256863297574
+negative_045.jpg,both_correct,empty valley (negative control),dataset_merged/train/personal/negative/negative_045.jpg,0,0.0647141283957669,0.0046541678090879
